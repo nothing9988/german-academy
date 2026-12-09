@@ -1,46 +1,20 @@
 {
-  "title": "Zero-to-A1 Complete Practical Blueprint (8 Modules)",
-  "philosophy": "Zero assumptions. Every module follows: (1) Watch Video + Hear Native Sounds -> (2) Shadow in Studio (5/5) + Dictation -> (3) Speak 60s Solo -> (4) Pass AI Micro-Quiz before advancing.",
+  "title": "German Mastery Academy — 0 → A1 & A2 Curriculum",
+  "philosophy": "Zero assumptions. Follow every module in order: (1) Watch Video + Hear Native Sounds → (2) Shadow & Speak in Studio (3+2 Blind Recall) → (3) Dictation & Spelling → (4) 60s Solo Talk → (5) Pass AI Check before advancing.",
   "modules": [
     {
-      "id": "mod-0",
-      "name": "Module 0: German Sounds, Alphabet & Spelling Rules",
-      "goal": "Train your ear and mouth first so German spelling and pronunciation click automatically.",
+      "id": "a1-m1",
+      "level": "A1",
+      "number": 1,
+      "name": "A1 · Module 1: First Contact, Numbers 0–100 & Alphabet",
+      "goal": "Greet strangers vs. friends accurately, pronounce core German sounds, and master numbers 0–100 plus alphabet spelling.",
       "shadowing_video": {
         "title": "YourGermanTeacher — German Pronunciation for Beginners A1",
         "url": "https://www.youtube.com/watch?v=nI77g2VWysE"
       },
       "extra_video": {
-        "title": "Easy German — German Alphabet & Pronunciation Guide",
+        "title": "Easy German — Alphabet & Pronunciation + DW Hallo!",
         "url": "https://www.youtube.com/watch?v=hAkxKMlYUI4"
-      },
-      "lessons": [
-        {
-          "num": 5,
-          "title": "L05: The German Alphabet & Buchstabieren",
-          "url": "https://www.youtube.com/watch?v=HCytWm3RC9g",
-          "subtopics": [
-            "Tricky letters: J (yot), V (fow), W (veh), Z (tsett), Q (koo), Y (üpsilon)",
-            "Umlauts: ä / ö / ü (mouth shape vs tongue position)",
-            "Eszett ß & Es/Sch/Sp/St sounds",
-            "Mandatory Noun Capitalization rule (ALL nouns start with Capital letter!)"
-          ],
-          "key_rule": "In German, EVERY noun is capitalized (🔵 der Abend, die Abende; 🔵 der Morgen, die Morgen). 'ei' sounds like 'eye'; 'ie' sounds like long 'ee'.",
-          "practice_target": "Complete Tab 1 (8 Sound Bootcamp groups) + Tab 5 (14 Alphabet Traps + 5 Buchstabieren cards)."
-        }
-      ]
-    },
-    {
-      "id": "mod-1",
-      "name": "Module 1: Greetings, Politeness & Numbers 0–100",
-      "goal": "Greet strangers vs friends accurately and count/spell numbers 0–100 without English spelling traps.",
-      "shadowing_video": {
-        "title": "DW Nicos Weg A1 — Hallo! (Greetings Formal & Informal)",
-        "url": "https://learngerman.dw.com/en/hallo/l-37250531"
-      },
-      "extra_video": {
-        "title": "DW Nicos Weg A1 — Kein Problem! (Basic Words)",
-        "url": "https://learngerman.dw.com/en/kein-problem/l-37251054"
       },
       "lessons": [
         {
@@ -49,11 +23,11 @@
           "url": "https://www.youtube.com/watch?v=RuGmc662HDg",
           "subtopics": [
             "Time greetings: Guten Morgen, Guten Tag, Guten Abend, Gute Nacht",
-            "Casual vs Formal: Hallo / Tschüss vs Guten Tag / Auf Wiedersehen",
-            "Titles: 🔴 die Frau (die Frauen) / 🔵 der Herr (die Herren) — NEVER 'Mrs./Mr.'"
+            "Casual vs. Formal: Hallo / Tschüss vs. Guten Tag / Auf Wiedersehen",
+            "Titles: 🔴 die Frau (die Frauen) / 🔵 der Herr (die Herren) — never 'Mrs./Mr.'"
           ],
-          "key_rule": "Always capitalize Morgen/Tag/Abend/Nacht in greetings. Use Frau/Herr + Surname for formal settings.",
-          "practice_target": "Shadow hallo, Tag, Abend, tschüs in Tab 2 to 5/5."
+          "key_rule": "Capitalize ALL German nouns: 🔵 der Morgen (die Morgen), 🔵 der Tag (die Tage), 🔵 der Abend (die Abende).",
+          "practice_target": "Shadow hallo, Tag, Abend, tschüs in Studio Tab 2 to 5/5."
         },
         {
           "num": 2,
@@ -62,9 +36,9 @@
           "subtopics": [
             "Danke / Bitte / Gern geschehen / Entschuldigung",
             "Ja / Nein / Alles klar / Kein Problem",
-            "Asking for repetition: Wie bitte? / Noch einmal, bitte."
+            "Clarification: Wie bitte? / Noch einmal, bitte."
           ],
-          "key_rule": "🔴 die Entschuldigung (die Entschuldigungen) for 'excuse me' / 'sorry'. Street response to Danke: 'Gerne!' or 'Sehr gerne!'.",
+          "key_rule": "🔴 die Entschuldigung (die Entschuldigungen) for excuse me/sorry. Everyday reply to Danke: 'Gerne!' or 'Sehr gerne!'.",
           "practice_target": "Pass Audio Dictation on bitte, danke, Entschuldigung in Tab 5."
         },
         {
@@ -72,36 +46,50 @@
           "title": "L03: Numbers 0–20 (Zahlen Teil 1)",
           "url": "https://www.youtube.com/watch?v=d54ioeKA-jc",
           "subtopics": [
-            "0–12 base numbers (null, eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf)",
-            "13–19 pattern (-zehn) + contraction traps: sechzehn (drop s!), siebzehn (drop en!)"
+            "0–12 base numbers (null, eins, zwei, drei, vier, fünf... zwölf)",
+            "13–19 (-zehn) + contractions: sechzehn (drop s!), siebzehn (drop en!)"
           ],
           "key_rule": "'vier' starts with V (not F!). 'zwei' and 'drei' use EI (not AI!). 16 = sechzehn, 17 = siebzehn.",
-          "practice_target": "Say 0–20 aloud and pass Tab 5 dictation on vier, zwei, fünf, zwanzig."
+          "practice_target": "Say 0–20 aloud and pass Tab 5 dictation on vier, zwei, fünf."
         },
         {
           "num": 4,
           "title": "L04: Numbers 21–100 (Zahlen Teil 2)",
           "url": "https://www.youtube.com/watch?v=IaerX0Y6wmE",
           "subtopics": [
-            "Flipped Tens Rule: ones + und + tens (21 = einundzwanzig — drop -s from eins!)",
-            "Tens endings: -zig (20, 40, 50, 60, 70, 80, 90) vs 30 = dreißig (ß!)",
+            "Flipped Tens: ones + und + tens (21 = einundzwanzig — drop -s from eins!)",
+            "Tens: -zig (20, 40, 50, 60, 70, 80, 90) vs. 30 = dreißig (ß!)",
             "Contractions: sechzig (no s), siebzig (no en)"
           ],
-          "key_rule": "🔴 die Zahl (die Zahlen): Write numbers as ONE single word. 47 = siebenundvierzig, 64 = vierundsechzig, 30 = dreißig.",
-          "practice_target": "Pass 5 random 2-digit number dictations + AI rapid check."
+          "key_rule": "🔴 die Zahl (die Zahlen): Write 2-digit numbers as ONE word. 47 = siebenundvierzig, 64 = vierundsechzig.",
+          "practice_target": "Pass 5 random 2-digit number dictations + AI quick check."
+        },
+        {
+          "num": 5,
+          "title": "L05: The German Alphabet & Buchstabieren",
+          "url": "https://www.youtube.com/watch?v=HCytWm3RC9g",
+          "subtopics": [
+            "Tricky letters: J (yot), V (fow), W (veh), Z (tsett), Q (koo), Y (üpsilon)",
+            "Umlauts: ä / ö / ü + Eszett ß + ch (Ich-Laut vs. Ach-Laut)",
+            "Mandatory Noun Capitalization rule (ALL nouns capitalized)"
+          ],
+          "key_rule": "'ei' = 'eye', 'ie' = long 'ee'. Every noun starts with a capital letter.",
+          "practice_target": "Complete Tab 1 Sound Bootcamp + 5 Buchstabieren drills in Tab 5."
         }
       ]
     },
     {
-      "id": "mod-2",
-      "name": "Module 2: Introducing Yourself, Pronouns, sein/haben & Sentence Order",
-      "goal": "Build real German sentences on your own with correct V2 verb placement and verb conjugation.",
+      "id": "a1-m2",
+      "level": "A1",
+      "number": 2,
+      "name": "A1 · Module 2: Self-Introduction, Pronouns, sein/haben & V2 Order",
+      "goal": "Introduce yourself naturally, conjugate sein/haben/regular/irregular verbs, and place verbs in Position 2.",
       "shadowing_video": {
-        "title": "DW Nicos Weg A1 — Tschüss! & Von A bis Z",
+        "title": "DW Nicos Weg A1 — Von A bis Z & Ch. 1 Meeting People",
         "url": "https://learngerman.dw.com/en/von-a-bis-z/l-37256418"
       },
       "extra_video": {
-        "title": "DW Nicos Weg A1 — Full Course Hub (Ch. 1 Meeting People)",
+        "title": "DW Nicos Weg A1 — Full Course Hub",
         "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
       },
       "lessons": [
@@ -110,8 +98,8 @@
           "title": "L06: Introducing Yourself (sich vorstellen)",
           "url": "https://www.youtube.com/watch?v=RElBVZ1Wke0",
           "subtopics": [
-            "Name: Ich heiße ... / Mein Name ist ... (🔵 der Name, die Namen)",
-            "Origin & Home: Ich komme aus ... / Ich wohne in ...",
+            "🔵 der Name (die Namen): Ich heiße ... / Mein Name ist ...",
+            "Origin & City: Ich komme aus ... / Ich wohne in ...",
             "Age Trap: Ich bin 25 Jahre alt (NEVER 'Ich habe 25 Jahre'!)"
           ],
           "key_rule": "Age uses SEIN ('Ich bin ... Jahre alt'), NOT haben! Languages: Ich spreche Englisch und Deutsch.",
@@ -119,12 +107,12 @@
         },
         {
           "num": 7,
-          "title": "L07: Getting to Know Someone (jemanden kennenlernen)",
+          "title": "L07: Getting to Know Someone",
           "url": "https://www.youtube.com/watch?v=KDkQOXcEr4o",
           "subtopics": [
-            "du vs Sie questions: Wie heißt du? vs Wie heißen Sie?",
-            "Woher kommst du? vs Woher kommen Sie?",
-            "Wo wohnst du? vs Wo wohnen Sie?"
+            "du vs. Sie questions: Wie heißt du? vs. Wie heißen Sie?",
+            "Woher kommst du? vs. Woher kommen Sie?",
+            "Wo wohnst du? vs. Wo wohnen Sie?"
           ],
           "key_rule": "'Woher' = where FROM (origin -> aus); 'Wo' = where AT (location -> in).",
           "practice_target": "Speak both sides of a 4-line dialogue out loud in Tab 4."
@@ -134,22 +122,22 @@
           "title": "L08: Asking 'How are you?' (Wie geht's?)",
           "url": "https://www.youtube.com/watch?v=iWyOKwIf_94",
           "subtopics": [
-            "Informal: Wie geht's? / Wie geht es dir? -> Gut, danke! Und dir?",
-            "Formal: Wie geht es Ihnen? -> Danke, gut! Und Ihnen?",
-            "Responses: Sehr gut / Es geht / Nicht so gut"
+            "Informal street: Wie geht's? / Wie geht es dir? -> Gut, danke!",
+            "Formal Goethe: Wie geht es Ihnen? -> Danke, gut! Und Ihnen?",
+            "States: Sehr gut / Es geht / Nicht so gut"
           ],
-          "key_rule": "Use 'Wie geht es Ihnen?' (formal) with elders/strangers/Goethe examiners; 'Wie geht's?' (street) with friends.",
-          "practice_target": "Drill formal vs informal greetings with AI."
+          "key_rule": "Use 'Wie geht es Ihnen?' (formal) with strangers/elders/examiners; 'Wie geht's?' with friends.",
+          "practice_target": "Drill formal vs. informal greetings with AI."
         },
         {
           "num": 9,
           "title": "L09: Sentence Structure Part 1 (V2 Rule)",
           "url": "https://www.youtube.com/watch?v=n6db5VSUm2o",
           "subtopics": [
-            "Position 1 = Subject OR Time/Place; Position 2 = ALWAYS Conjugated Verb!",
+            "Pos 1 = Subject OR Time/Place; Pos 2 = ALWAYS Conjugated Verb!",
             "Inversion: Heute lernen wir Deutsch (NOT 'Heute wir lernen...')"
           ],
-          "key_rule": "In EVERY normal statement, the conjugated verb sits strictly at Position 2 — never Position 3!",
+          "key_rule": "In EVERY normal statement, the conjugated verb sits strictly at Position 2.",
           "practice_target": "Build 5 inverted sentences starting with Heute / Jetzt / In Berlin."
         },
         {
@@ -181,10 +169,10 @@
           "subtopics": [
             "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind",
             "haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben",
-            "Trap: 'I am tired/hungry' -> Ich bin müde (NOT 'ich habe müde'!)"
+            "Trap: 'I am tired' -> Ich bin müde (NEVER 'ich habe müde'!)"
           ],
-          "key_rule": "Memorize 'ich bin, du bist, er ist, wir sind, ihr seid, sie sind' and 'du hast / er hat' until instant reflex!",
-          "practice_target": "Pass 10/10 rapid pronoun+sein/haben sprint before moving to L13."
+          "key_rule": "Drill 'bin, bist, ist, sind, seid, sind' and 'habe, hast, hat, haben, habt, haben' until instant reflex!",
+          "practice_target": "Pass 10/10 rapid pronoun + sein/haben sprint before L13."
         },
         {
           "num": 13,
@@ -192,9 +180,9 @@
           "url": "https://www.youtube.com/watch?v=07WCBZRchY0",
           "subtopics": [
             "Infinitive = Stem + -en/-n (lern-en, wohn-en)",
-            "Finding the stem to conjugate any verb"
+            "Finding the stem to conjugate any German verb"
           ],
-          "key_rule": "Drop '-en' to get the verb stem (komm-en -> komm-), then attach the person ending.",
+          "key_rule": "Drop '-en' to get the stem (komm-en -> komm-), then add the ending.",
           "practice_target": "Split 6 A1 infinitives into stem + ending."
         },
         {
@@ -205,7 +193,7 @@
             "E-ST-T-EN-T-EN pattern: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en",
             "Extra -e- after -t/-d stems (arbeiten -> du arbeitest, er arbeitet)"
           ],
-          "key_rule": "Remember 'ich -e, du -st, er -t, wir -en, ihr -t, sie -en' (and extra -e- for arbeiten/finden).",
+          "key_rule": "Remember 'ich -e, du -st, er -t, wir -en, ihr -t, sie -en' (extra -e- for arbeiten/finden).",
           "practice_target": "Conjugate kommen, wohnen, lernen, arbeiten aloud + write 4 sentences."
         },
         {
@@ -213,7 +201,7 @@
           "title": "L15: Irregular Stem-Changing Verbs",
           "url": "https://www.youtube.com/watch?v=15hmmpt15ag",
           "subtopics": [
-            "e -> i: sprechen (du sprichst, er spricht), essen (isst), geben (gibt), nehmen (nimmst/nimmt)",
+            "e -> i: sprechen (sprichst/spricht), essen (isst), geben (gibt), nehmen (nimmst/nimmt)",
             "e -> ie: lesen (liest), sehen (sieht)",
             "a -> ä: fahren (fährst/fährt), schlafen (schläfst/schläft)"
           ],
@@ -223,98 +211,501 @@
       ]
     },
     {
-      "id": "mod-3",
-      "name": "Module 3: Numbers >100, Adjectives, Articles & Family",
-      "goal": "Handle prices, years, noun genders (der/die/das), negation (kein), and possessive family words.",
+      "id": "a1-m3",
+      "level": "A1",
+      "number": 3,
+      "name": "A1 · Module 3: Numbers >100, Adjectives & Noun Articles",
+      "goal": "Master prices, birth years, descriptive opposites, and noun genders (der/die/das, ein/eine, kein/keine).",
       "shadowing_video": {
         "title": "DW Nicos Weg A1 — Ch. 5 Things (Articles & kein)",
         "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
       },
       "lessons": [
-        {"num": 16, "title": "L16: Numbers above 100 & Years (Zahlen Teil 3)", "url": "https://www.youtube.com/watch?v=BISRFfjDKfY", "subtopics": ["Hundreds & thousands", "Years 1100–1999 split in hundreds (1997 = neunzehnhundertsiebenundneunzig)", "Prices in Euro/Cent"], "key_rule": "Years before 2000 NEVER use tausend — split into hundreds! Always flip the last 2 digits.", "practice_target": "Shadow einhundert, tausend, Euro in Tab 3."},
-        {"num": 17, "title": "L17: Adjectives & Opposites (Adjektive)", "url": "https://www.youtube.com/watch?v=PARun113NuA", "subtopics": ["groß/klein, alt/jung/neu, gut/schlecht, teuer/billig, schnell/langsam, heiß/kalt"], "key_rule": "Predicate adjectives after 'sein' take NO ending (Das Haus ist groß).", "practice_target": "Shadow groß, klein, alt, neu, gut in Tab 3."},
-        {"num": 18, "title": "L18: Introducing Someone Else", "url": "https://www.youtube.com/watch?v=zNh1CmEP-B0", "subtopics": ["Das ist mein Freund / meine Freundin", "Er/Sie heißt... Er/Sie kommt aus..."], "key_rule": "🔵 der Freund (die Freunde) vs 🔴 die Freundin (die Freundinnen).", "practice_target": "Introduce a friend in 4 spoken sentences."},
-        {"num": 19, "title": "L19: Definite Articles (der, die, das)", "url": "https://www.youtube.com/watch?v=b2feLAJX9gI", "subtopics": ["Masculine der, Feminine die, Neuter das, Plural die", "Why you MUST learn article + plural together"], "key_rule": "Every noun has a fixed gender: 🔵 der Tisch (die Tische), 🔴 die Lampe (die Lampen), 🟢 das Buch (die Bücher).", "practice_target": "Drill 10 noun genders with color codes."},
-        {"num": 20, "title": "L20: Indefinite Articles (ein, eine)", "url": "https://www.youtube.com/watch?v=4M6PN4yfwgI", "subtopics": ["ein (der/das) vs eine (die)", "No indefinite article in plural"], "key_rule": "Nominative: der/das -> ein, die -> eine, Plural -> (no ein).", "practice_target": "Convert 6 der/die/das nouns to ein/eine."},
-        {"num": 21, "title": "L21: Negation with kein / keine", "url": "https://www.youtube.com/watch?v=LULFzldtkyk", "subtopics": ["kein (der/das) vs keine (die/Plural)", "kein (negates nouns) vs nicht (negates verbs/adjectives)"], "key_rule": "Use 'kein/keine' before nouns (Ich habe keine Zeit), 'nicht' for adjectives/verbs (Das ist nicht gut).", "practice_target": "Negate 5 sentences with kein vs nicht."},
-        {"num": 24, "title": "L24: Possessive Articles (mein, dein, sein, ihr...)", "url": "https://www.youtube.com/watch?v=sBUR0Q9ZTN4", "subtopics": ["mein/meine, dein/deine, sein/seine, ihr/ihre, unser, euer, Ihr"], "key_rule": "Same endings as ein/kein: add -e for feminine (die) and plural nouns!", "practice_target": "Describe 4 belongings with mein/meine."},
-        {"num": 25, "title": "L25: The Family (Meine Familie)", "url": "https://www.youtube.com/watch?v=VuCqbaBXiQs", "subtopics": ["🔵 der Vater, 🔴 die Mutter, 🔵 der Bruder, 🔴 die Schwester, 🟡 die Eltern (Pl.)"], "key_rule": "Always pair family nouns with possessive + plural: meine Geschwister (Pl.).", "practice_target": "60s Selbstgespräch about your family."}
+        {
+          "num": 16,
+          "title": "L16: Numbers above 100 & Years (Zahlen Teil 3)",
+          "url": "https://www.youtube.com/watch?v=BISRFfjDKfY",
+          "subtopics": ["Hundreds & thousands", "Years 1100–1999 split into hundreds (1997 = neunzehnhundertsiebenundneunzig)", "Prices in 🔵 der Euro (die Euro) / 🔵 der Cent (die Cent)"],
+          "key_rule": "Years before 2000 NEVER use tausend — split into hundreds! Always flip the last 2 digits.",
+          "practice_target": "Shadow einhundert, tausend, Euro in Tab 3."
+        },
+        {
+          "num": 17,
+          "title": "L17: Adjectives & Opposites (Adjektive und Gegenteile)",
+          "url": "https://www.youtube.com/watch?v=PARun113NuA",
+          "subtopics": ["groß/klein, alt/jung/neu, gut/schlecht, teuer/billig, schnell/langsam, heiß/kalt"],
+          "key_rule": "Adjectives after 'sein' take NO ending (🟢 das Haus (die Häuser) ist groß).",
+          "practice_target": "Shadow groß, klein, alt, neu, gut in Tab 3."
+        },
+        {
+          "num": 18,
+          "title": "L18: Introducing Someone Else",
+          "url": "https://www.youtube.com/watch?v=zNh1CmEP-B0",
+          "subtopics": ["Das ist mein Freund / meine Freundin", "Er/Sie heißt... Er/Sie kommt aus..."],
+          "key_rule": "🔵 der Freund (die Freunde) vs. 🔴 die Freundin (die Freundinnen).",
+          "practice_target": "Introduce a friend in 4 spoken sentences."
+        },
+        {
+          "num": 19,
+          "title": "L19: Definite Articles (der, die, das)",
+          "url": "https://www.youtube.com/watch?v=b2feLAJX9gI",
+          "subtopics": ["Masculine der, Feminine die, Neuter das, Plural die", "Always memorize noun + article + plural together"],
+          "key_rule": "🔵 der Tisch (die Tische), 🔴 die Lampe (die Lampen), 🟢 das Buch (die Bücher).",
+          "practice_target": "Drill 10 noun genders with color codes."
+        },
+        {
+          "num": 20,
+          "title": "L20: Indefinite Articles (ein, eine)",
+          "url": "https://www.youtube.com/watch?v=4M6PN4yfwgI",
+          "subtopics": ["ein (der/das) vs. eine (die)", "No indefinite article in plural"],
+          "key_rule": "Nominative: der/das -> ein, die -> eine, Plural -> (no ein).",
+          "practice_target": "Convert 6 der/die/das nouns to ein/eine."
+        },
+        {
+          "num": 21,
+          "title": "L21: Negation with kein / keine",
+          "url": "https://www.youtube.com/watch?v=LULFzldtkyk",
+          "subtopics": ["kein (der/das) vs. keine (die/Plural)", "kein (negates nouns) vs. nicht (negates verbs/adjectives)"],
+          "key_rule": "Use 'kein/keine' before nouns (Ich habe keine Zeit), 'nicht' for adjectives/verbs (Das ist nicht gut).",
+          "practice_target": "Negate 5 sentences with kein vs. nicht."
+        }
       ]
     },
     {
-      "id": "mod-4",
-      "name": "Module 4: Telling Time, Dates & Question Words",
-      "goal": "Ace Goethe A1 Hören time traps (24h official vs casual half/quarter) and ask any W-question.",
-      "shadowing_video": {"title": "DW Nicos Weg A1 — Ch. 7 Days and Times", "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"},
+      "id": "a1-m4",
+      "level": "A1",
+      "number": 4,
+      "name": "A1 · Module 4: Telling Time, Possessives & Family",
+      "goal": "Tell both official 24h and casual German time cleanly, and describe your family with mein/dein/sein/ihr.",
+      "shadowing_video": {
+        "title": "DW Nicos Weg A1 — Ch. 7 Days and Times",
+        "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
+      },
       "lessons": [
-        {"num": 22, "title": "L22: Official 24h Time (Zeit offiziell)", "url": "https://www.youtube.com/watch?v=MQhR0AMNr_U", "subtopics": ["Wie spät ist es? / Wie viel Uhr ist es?", "14:30 = vierzehn Uhr dreißig", "um + time"], "key_rule": "Official schedules/exams use 24h clock: Hour + Uhr + Minutes.", "practice_target": "Read 6 train/exam times in 24h format."},
-        {"num": 23, "title": "L23: Unofficial Casual Time (Uhrzeit inoffiziell)", "url": "https://www.youtube.com/watch?v=svbe7Q0FJlI", "subtopics": ["Viertel nach / Viertel vor", "TRAP: halb drei = 2:30 (half BEFORE 3, NOT 3:30!)"], "key_rule": "'halb + NEXT hour' (halb fünf = 4:30)! Street Germans use casual time daily.", "practice_target": "Convert 6 official times to casual German."},
-        {"num": 29, "title": "L29: W-Questions (W-Fragen)", "url": "https://www.youtube.com/watch?v=jKTtQb6qJgY", "subtopics": ["Wer, Was, Wo, Woher, Wohin, Wann, Warum, Wie, Wie viel, Welche"], "key_rule": "W-word Pos 1 + Verb Pos 2. Critical for Goethe Sprechen Teil 2!", "practice_target": "Form 6 Sprechen Teil 2 questions on random topics."},
-        {"num": 33, "title": "L33: Ordinal Numbers & Dates (Ordinalzahlen)", "url": "https://www.youtube.com/watch?v=l_KjteqzRqE", "subtopics": ["1.–19. (-te) vs 20.+ (-ste)", "Exceptions: erste, dritte, siebte, achte", "Dates: am 1. Mai (am ersten Mai)"], "key_rule": "Say 'am ersten / dritten / zwanzigsten...' when giving dates after 'am'.", "practice_target": "Say your birthday & Feb 1 exam date in German."},
-        {"num": 34, "title": "L34: Time Questions (wann, wie lange, bis wann)", "url": "https://www.youtube.com/watch?v=FnLx4nV3_fs", "subtopics": ["Wann? (when), Wie lange? (how long), Von wann bis wann?, Um wie viel Uhr?"], "key_rule": "Match preposition to question: Um 9 Uhr / Am Montag / Von Montag bis Freitag.", "practice_target": "Ask & answer 4 appointment questions."},
-        {"num": 57, "title": "L57: Adverbs of Time (Zeitadverbien)", "url": "https://www.youtube.com/watch?v=nFBOwzDCzrg", "subtopics": ["immer, oft, manchmal, selten, nie, morgens, abends, heute, morgen, gestern"], "key_rule": "Time adverbs at Pos 1 trigger V2 inversion: Morgens trinke ich Kaffee.", "practice_target": "Speak 4 daily-habit sentences starting with time adverbs."}
+        {
+          "num": 22,
+          "title": "L22: Official 24h Time (Zeit offiziell)",
+          "url": "https://www.youtube.com/watch?v=MQhR0AMNr_U",
+          "subtopics": ["Wie spät ist es? / Wie viel Uhr ist es?", "14:30 = vierzehn Uhr dreißig", "um + time"],
+          "key_rule": "Official schedules/exams use 24h clock: Hour + Uhr + Minutes.",
+          "practice_target": "Read 6 train/exam times in 24h format."
+        },
+        {
+          "num": 23,
+          "title": "L23: Unofficial Casual Time (Uhrzeit inoffiziell)",
+          "url": "https://www.youtube.com/watch?v=svbe7Q0FJlI",
+          "subtopics": ["Viertel nach / Viertel vor", "TRAP: halb drei = 2:30 (half BEFORE 3, NOT 3:30!)"],
+          "key_rule": "'halb + NEXT hour' (halb fünf = 4:30)! Street Germans use casual time daily.",
+          "practice_target": "Convert 6 official times to casual German."
+        },
+        {
+          "num": 24,
+          "title": "L24: Possessive Articles (mein, dein, sein, ihr...)",
+          "url": "https://www.youtube.com/watch?v=sBUR0Q9ZTN4",
+          "subtopics": ["mein/meine, dein/deine, sein/seine, ihr/ihre, unser, euer, Ihr"],
+          "key_rule": "Same endings as ein/kein: add -e for feminine (die) and plural nouns!",
+          "practice_target": "Describe 4 belongings with mein/meine."
+        },
+        {
+          "num": 25,
+          "title": "L25: The Family (Meine Familie)",
+          "url": "https://www.youtube.com/watch?v=VuCqbaBXiQs",
+          "subtopics": ["🔵 der Vater (die Väter), 🔴 die Mutter (die Mütter), 🔵 der Bruder (die Brüder), 🔴 die Schwester (die Schwestern), 🟡 die Eltern (Pl.)"],
+          "key_rule": "Always pair family nouns with possessive + plural: meine Geschwister (Pl.).",
+          "practice_target": "60s Selbstgespräch about your family."
+        }
       ]
     },
     {
-      "id": "mod-5",
-      "name": "Module 5: Akkusativ, Modal Verbs, Dativ & Polite Requests",
-      "goal": "Order food, ask politely with modal verbs, and handle Akkusativ (den/einen) + Dativ (mir/dir/dem/der).",
-      "shadowing_video": {"title": "DW Nicos Weg A1 — Ch. 11 Eating and Drinking", "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"},
+      "id": "a1-m5",
+      "level": "A1",
+      "number": 5,
+      "name": "A1 · Module 5: Accusative Case, Modal 'möchten', W-Questions & Café",
+      "goal": "Use Accusative direct objects (den/einen/mich), order food naturally, and frame modal sentences with Satzklammer.",
+      "shadowing_video": {
+        "title": "DW Nicos Weg A1 — Ch. 11 Eating and Drinking",
+        "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
+      },
       "lessons": [
-        {"num": 26, "title": "L26: The Accusative Case (Akkusativ)", "url": "https://www.youtube.com/watch?v=p4whuXE_f94", "subtopics": ["Direct object (Wen?/Was?)", "ONLY masculine changes: der -> den, ein -> einen, kein -> keinen!"], "key_rule": "Feminine, Neuter & Plural stay identical in Akkusativ — ONLY masculine changes (einen Kaffee!).", "practice_target": "Drill haben/brauchen/kaufen + Akkusativ nouns."},
-        {"num": 27, "title": "L27: Possessive Articles in Accusative", "url": "https://www.youtube.com/watch?v=6w-HrxZcIBU", "subtopics": ["mein -> meinen (masculine Akkusativ)"], "key_rule": "Ich besuche meinen Vater (masculine) vs meine Mutter (feminine).", "practice_target": "5 Akkusativ possessive transformations."},
-        {"num": 28, "title": "L28: Modal Verb 'möchten' & Satzklammer", "url": "https://www.youtube.com/watch?v=aS5ZdypKsZE", "subtopics": ["ich möchte, du möchtest, er möchte...", "Verb Kick: Modal Pos 2 + Infinitive AT THE END!"], "key_rule": "Ich möchte heute einen Kaffee trinken (NEVER put trinken next to möchte!).", "practice_target": "Say 5 modal sentences aloud without breaking the bracket."},
-        {"num": 30, "title": "L30: Ordering in a Restaurant or Café", "url": "https://www.youtube.com/watch?v=jJiE4Rfcl9w", "subtopics": ["Ich hätte gern... / Ich möchte...", "Die Rechnung, bitte! / Stimmt so / Zusammen oder getrennt?"], "key_rule": "Street German: 'Ich hätte gern...' sounds much warmer than 'Ich will...'.", "practice_target": "Run Café Roleplay via /test-me."},
-        {"num": 31, "title": "L31: Personal Pronouns in Accusative", "url": "https://www.youtube.com/watch?v=_pQICJjSB-c", "subtopics": ["mich, dich, ihn, sie, es, uns, euch, sie, Sie"], "key_rule": "Verbs like sehen/fragen/kennen/besuchen take Accusative pronouns (Ich sehe dich).", "practice_target": "Swap 6 noun objects into Accusative pronouns."},
-        {"num": 32, "title": "L32: Dative Articles (Dativ-Artikel)", "url": "https://www.youtube.com/watch?v=ywhdo-UQjBM", "subtopics": ["der -> dem, die -> der, das -> dem, Plural -> den (+n on noun!)", "Dativ prepositions: mit, zu, bei, nach, aus, von, seit"], "key_rule": "Remember 'm-r-m-n' for Dativ (dem, der, dem, den+n). 'mit dem Bus', 'zum Bahnhof'.", "practice_target": "Drill mit/zu/bei + 6 nouns."},
-        {"num": 35, "title": "L35: Possessive Articles in Dative", "url": "https://www.youtube.com/watch?v=-rU7DBOPGXg", "subtopics": ["meinem (m/n), meiner (f), meinen (pl + n)"], "key_rule": "Mit meinem Bruder / mit meiner Schwester.", "practice_target": "4 Dativ family sentences."},
-        {"num": 36, "title": "L36: Personal Pronouns in Dative (mir, dir, Ihnen...)", "url": "https://www.youtube.com/watch?v=_EvcUxsmE6k", "subtopics": ["mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen", "Dativ verbs: helfen, danken, gefallen, schmecken, gehören"], "key_rule": "Es geht mir gut / Können Sie mir helfen? / Das schmeckt mir!", "practice_target": "6 Dativ pronoun reactions."},
-        {"num": 39, "title": "L39: Imperative Sentences (Imperativ)", "url": "https://www.youtube.com/watch?v=2b44fRJYg5Y", "subtopics": ["Formal Sie: Sprechen Sie bitte...! / Geben Sie mir...!", "Informal du / ihr"], "key_rule": "Goethe A1 Sprechen Teil 3 goldmine: 'Geben Sie mir bitte...' / 'Wiederholen Sie bitte...'.", "practice_target": "Practice 5 Sprechen Teil 3 request cards."}
+        {
+          "num": 26,
+          "title": "L26: The Accusative Case (Akkusativ)",
+          "url": "https://www.youtube.com/watch?v=p4whuXE_f94",
+          "subtopics": ["Direct object (Wen?/Was?)", "ONLY masculine changes: der -> den, ein -> einen, kein -> keinen!"],
+          "key_rule": "Feminine, Neuter & Plural stay identical in Akkusativ — ONLY masculine changes (🔵 der Kaffee -> einen Kaffee!).",
+          "practice_target": "Drill haben/brauchen/kaufen + Akkusativ nouns."
+        },
+        {
+          "num": 27,
+          "title": "L27: Possessive Articles in Accusative",
+          "url": "https://www.youtube.com/watch?v=6w-HrxZcIBU",
+          "subtopics": ["mein -> meinen (masculine Akkusativ)"],
+          "key_rule": "Ich besuche meinen Vater (masculine) vs. meine Mutter (feminine).",
+          "practice_target": "5 Akkusativ possessive transformations."
+        },
+        {
+          "num": 28,
+          "title": "L28: Modal Verb 'möchten' & Satzklammer",
+          "url": "https://www.youtube.com/watch?v=aS5ZdypKsZE",
+          "subtopics": ["ich möchte, du möchtest, er möchte...", "Verb Kick: Modal Pos 2 + Infinitive AT THE END!"],
+          "key_rule": "Ich möchte heute einen Kaffee trinken (NEVER put trinken next to möchte!).",
+          "practice_target": "Say 5 modal sentences aloud without breaking the bracket."
+        },
+        {
+          "num": 29,
+          "title": "L29: W-Questions (W-Fragen)",
+          "url": "https://www.youtube.com/watch?v=jKTtQb6qJgY",
+          "subtopics": ["Wer, Was, Wo, Woher, Wohin, Wann, Warum, Wie, Wie viel, Welche"],
+          "key_rule": "W-word Pos 1 + Verb Pos 2. Critical for Goethe Sprechen Teil 2!",
+          "practice_target": "Form 6 Sprechen Teil 2 questions on random topics."
+        },
+        {
+          "num": 30,
+          "title": "L30: Ordering in a Restaurant or Café",
+          "url": "https://www.youtube.com/watch?v=jJiE4Rfcl9w",
+          "subtopics": ["Ich hätte gern... / Ich möchte...", "🔴 die Rechnung (die Rechnungen), bitte! / Stimmt so / Zusammen oder getrennt?"],
+          "key_rule": "Street German: 'Ich hätte gern...' sounds much warmer than 'Ich will...'.",
+          "practice_target": "Run Café Roleplay via /test-me."
+        },
+        {
+          "num": 31,
+          "title": "L31: Personal Pronouns in Accusative",
+          "url": "https://www.youtube.com/watch?v=_pQICJjSB-c",
+          "subtopics": ["mich, dich, ihn, sie, es, uns, euch, sie, Sie"],
+          "key_rule": "Verbs like sehen/fragen/kennen/besuchen take Accusative pronouns (Ich sehe dich).",
+          "practice_target": "Swap 6 noun objects into Accusative pronouns."
+        }
       ]
     },
     {
-      "id": "mod-6",
-      "name": "Module 6: Separable Verbs, Daily Routine & Past Tense (Perfekt)",
-      "goal": "Talk about your daily routine and say what you did yesterday or on vacation.",
-      "shadowing_video": {"title": "DW Nicos Weg A1 — Ch. 8 Appointments & Past Intro", "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"},
+      "id": "a1-m6",
+      "level": "A1",
+      "number": 6,
+      "name": "A1 · Module 6: Dative Case, Dates, Separable Verbs & Directions",
+      "goal": "Unlock Dative articles & pronouns, ordinal dates, separable verbs, polite requests (Imperativ), and directions.",
+      "shadowing_video": {
+        "title": "DW Nicos Weg A1 — Ch. 10 Orientation",
+        "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
+      },
       "lessons": [
-        {"num": 37, "title": "L37: Separable Verbs (Trennbare Verben)", "url": "https://www.youtube.com/watch?v=le-mSvX_Ekk", "subtopics": ["aufstehen, einkaufen, anrufen, anfangen, mitkommen, abfahren", "Prefix kicks to the VERY END!"], "key_rule": "Ich stehe um 7 Uhr AUF. Prefix goes to the end (unless preceded by a modal verb!).", "practice_target": "Speak 5 daily routine sentences."},
-        {"num": 38, "title": "L38: Daily Routine (Tagesablauf)", "url": "https://www.youtube.com/watch?v=L7-SK1cA1kQ", "subtopics": ["aufwachen, frühstücken, arbeiten, nach Hause gehen, schlafen"], "key_rule": "Chain time + V2 + separable prefix cleanly.", "practice_target": "60s Selbstgespräch about your full day."},
-        {"num": 41, "title": "L41: war oder hatte (Simple Past of sein/haben)", "url": "https://www.youtube.com/watch?v=nmyEEsPEv-k", "subtopics": ["ich war / hatte (ALWAYS use these for past of sein/haben!)"], "key_rule": "In spoken German, use 'ich war' and 'ich hatte' instead of Perfekt for sein/haben.", "practice_target": "Say 4 yesterday sentences with war/hatte."},
-        {"num": 42, "title": "L42: Non-Separable Verbs (Untrennbare Verben)", "url": "https://www.youtube.com/watch?v=SkEBKVWh94Y", "subtopics": ["be-, emp-, ent-, er-, ge-, ver-, zer- (verstehen, bezahlen, besuchen)", "NO separation + NO 'ge-' in Perfekt!"], "key_rule": "Unstressed prefixes NEVER split (Ich verstehe dich) and NEVER take 'ge-' (bezahlt, verstanden).", "practice_target": "Contrast 4 separable vs 4 non-separable verbs."},
-        {"num": 43, "title": "L43: Being Unwell (krank sein)", "url": "https://www.youtube.com/watch?v=NIrQgPq6C8I", "subtopics": ["Body parts + Ich habe Kopfschmerzen / Fieber / mir tut ... weh"], "key_rule": "🔵 der Kopf, 🔵 der Bauch, 🔵 der Termin (beim Arzt).", "practice_target": "Say 3 symptoms aloud."},
-        {"num": 44, "title": "L44: Perfekt Part 1 (Structure)", "url": "https://www.youtube.com/watch?v=qX4aVgbD6YY", "subtopics": ["haben/sein (Pos 2) + ... + Partizip II (END!)"], "key_rule": "Ich habe gestern Deutsch gelernt. Partizip II ALWAYS sits at the end!", "practice_target": "Convert 5 present sentences to Perfekt."},
-        {"num": 45, "title": "L45: Perfekt Part 2 (haben vs sein)", "url": "https://www.youtube.com/watch?v=4XXtiNfuwhY", "subtopics": ["sein = movement A->B (gehen, fahren, fliegen) + state change (aufwachen) + bleiben/sein", "haben = everything else!"], "key_rule": "Ich BIN nach Berlin gefahren (movement) vs Ich HABE Kaffee getrunken.", "practice_target": "Sort 10 common verbs into haben vs sein."},
-        {"num": 46, "title": "L46: Perfekt Part 3 (Partizip II Forms)", "url": "https://www.youtube.com/watch?v=PqboPq6pSUU", "subtopics": ["ge- + stem + -t (regular) vs -en (irregular) vs separable (ein-ge-kauft) vs -iert (studiert)"], "key_rule": "Master the top 25 A1 Partizip II forms (gemacht, gekauft, gegessen, getrunken, gefahren, gewesen).", "practice_target": "Rapid Partizip II recall quiz."},
-        {"num": 47, "title": "L47: What did you do on vacation?", "url": "https://www.youtube.com/watch?v=CUjRSS7R8Yc", "subtopics": ["Combining war/hatte + Perfekt in natural conversation"], "key_rule": "60s storytelling about last weekend or vacation.", "practice_target": "60s Selbstgespräch in past tense."}
+        {
+          "num": 32,
+          "title": "L32: Dative Articles (Dativ-Artikel)",
+          "url": "https://www.youtube.com/watch?v=ywhdo-UQjBM",
+          "subtopics": ["der -> dem, die -> der, das -> dem, Plural -> den (+n on noun!)", "Dativ prepositions: mit, zu, bei, nach, aus, von, seit"],
+          "key_rule": "Remember 'm-r-m-n' for Dativ (dem, der, dem, den+n). 'mit dem Bus', 'zum Bahnhof'.",
+          "practice_target": "Drill mit/zu/bei + 6 nouns."
+        },
+        {
+          "num": 33,
+          "title": "L33: Ordinal Numbers & Dates (Ordinalzahlen)",
+          "url": "https://www.youtube.com/watch?v=l_KjteqzRqE",
+          "subtopics": ["1.–19. (-te) vs. 20.+ (-ste)", "Exceptions: erste, dritte, siebte, achte", "Dates: am 1. Mai (am ersten Mai)"],
+          "key_rule": "Say 'am ersten / dritten / zwanzigsten...' when giving dates after 'am'.",
+          "practice_target": "Say your birthday & Feb 1 exam date in German."
+        },
+        {
+          "num": 34,
+          "title": "L34: Time Questions (wann, wie lange, bis wann)",
+          "url": "https://www.youtube.com/watch?v=FnLx4nV3_fs",
+          "subtopics": ["Wann? (when), Wie lange? (how long), Von wann bis wann?, Um wie viel Uhr?"],
+          "key_rule": "Match preposition to question: Um 9 Uhr / Am Montag / Von Montag bis Freitag.",
+          "practice_target": "Ask & answer 4 appointment questions."
+        },
+        {
+          "num": 35,
+          "title": "L35: Possessive Articles in Dative",
+          "url": "https://www.youtube.com/watch?v=-rU7DBOPGXg",
+          "subtopics": ["meinem (m/n), meiner (f), meinen (pl + n)"],
+          "key_rule": "Mit meinem Bruder / mit meiner Schwester.",
+          "practice_target": "4 Dativ family sentences."
+        },
+        {
+          "num": 36,
+          "title": "L36: Personal Pronouns in Dative (mir, dir, Ihnen...)",
+          "url": "https://www.youtube.com/watch?v=_EvcUxsmE6k",
+          "subtopics": ["mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen", "Dativ verbs: helfen, danken, gefallen, schmecken, gehören"],
+          "key_rule": "Es geht mir gut / Können Sie mir helfen? / Das schmeckt mir!",
+          "practice_target": "6 Dativ pronoun reactions."
+        },
+        {
+          "num": 37,
+          "title": "L37: Separable Verbs (Trennbare Verben)",
+          "url": "https://www.youtube.com/watch?v=le-mSvX_Ekk",
+          "subtopics": ["aufstehen, einkaufen, anrufen, anfangen, mitkommen, abfahren", "Prefix kicks to the VERY END!"],
+          "key_rule": "Ich stehe um 7 Uhr AUF. Prefix goes to the end (unless preceded by a modal verb!).",
+          "practice_target": "Speak 5 daily routine sentences."
+        },
+        {
+          "num": 38,
+          "title": "L38: Daily Routine (Tagesablauf)",
+          "url": "https://www.youtube.com/watch?v=L7-SK1cA1kQ",
+          "subtopics": ["aufwachen, frühstücken, arbeiten, nach Hause gehen, schlafen"],
+          "key_rule": "Chain time + V2 + separable prefix cleanly.",
+          "practice_target": "60s Selbstgespräch about your full day."
+        },
+        {
+          "num": 39,
+          "title": "L39: Imperative Sentences (Imperativ)",
+          "url": "https://www.youtube.com/watch?v=2b44fRJYg5Y",
+          "subtopics": ["Formal Sie: Sprechen Sie bitte...! / Geben Sie mir...!", "Informal du / ihr"],
+          "key_rule": "Goethe A1 Sprechen Teil 3 goldmine: 'Geben Sie mir bitte...' / 'Wiederholen Sie bitte...'.",
+          "practice_target": "Practice 5 Sprechen Teil 3 request cards."
+        },
+        {
+          "num": 40,
+          "title": "L40: Giving Directions (Wegbeschreibung)",
+          "url": "https://www.youtube.com/watch?v=JsH6DAh0Pqw",
+          "subtopics": ["links, rechts, geradeaus, Wie komme ich zum Bahnhof?"],
+          "key_rule": "zu + dem = zum / zu + der = zur. 🔵 der Bahnhof (die Bahnhöfe).",
+          "practice_target": "Ask & give directions to 3 places."
+        }
       ]
     },
     {
-      "id": "mod-7",
-      "name": "Module 7: Real-Life Germany Scenes, Goethe Exam Templates & Phase 1B",
-      "goal": "Master every everyday scene, Schreiben form/letter templates, and transition to DW Nicos Weg + Goethe Mocks.",
-      "shadowing_video": {"title": "Goethe-Zertifikat A1 Official Practice Materials", "url": "https://www.goethe.de/de/spr/prf/tam/gzsd1/ubg.html"},
+      "id": "a1-m7",
+      "level": "A1",
+      "number": 7,
+      "name": "A1 · Module 7: Past Tense (war/hatte & Perfekt) + Everyday Topics",
+      "goal": "Talk about yesterday/vacation in Perfekt, handle health/supermarket/weather, and master appointments.",
+      "shadowing_video": {
+        "title": "DW Nicos Weg A1 — Ch. 8 Appointments & Ch. 17 At the Doctor",
+        "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
+      },
       "lessons": [
-        {"num": 40, "title": "L40: Giving Directions (Wegbeschreibung)", "url": "https://www.youtube.com/watch?v=JsH6DAh0Pqw", "subtopics": ["links, rechts, geradeaus, Wie komme ich zum Bahnhof?"], "key_rule": "zu + dem = zum / zu + der = zur.", "practice_target": "Ask & give directions to 3 places."},
-        {"num": 48, "title": "L48: In the Supermarket (Im Supermarkt)", "url": "https://www.youtube.com/watch?v=B_muZm2XT8M", "subtopics": ["Food vocab, weights, Mit Karte/Bar, Kassenbon, Pfand"], "key_rule": "Zahlen Sie bar oder mit Karte?", "practice_target": "Supermarket dialogue practice."},
-        {"num": 49, "title": "L49: How's the Weather? (Wie ist das Wetter?)", "url": "https://www.youtube.com/watch?v=5pIb0epkyAk", "subtopics": ["Es regnet, es schneit, die Sonne scheint, warm/kalt"], "key_rule": "Use 'Mir ist kalt' (NOT 'Ich bin kalt'!).", "practice_target": "Describe today's weather aloud."},
-        {"num": 50, "title": "L50: Appointments (Verabredungen)", "url": "https://www.youtube.com/watch?v=bIUOSQZGVZ8", "subtopics": ["Am Montag um 10 Uhr / Hast du Zeit?"], "key_rule": "am + day/date, um + clock time, im + month/season.", "practice_target": "Arrange a meeting via voice/text."},
-        {"num": 51, "title": "L51: Informal Letter — Invitation (Goethe Schreiben)", "url": "https://www.youtube.com/watch?v=5alTxRuLvdM", "subtopics": ["Lieber/Liebe ..., 3 bullet points, Bis bald / Viele Grüße"], "key_rule": "Cover ALL 3 bullet points in ~30 clear words + greeting + closing!", "practice_target": "Write a timed 30-word invitation email."},
-        {"num": 52, "title": "L52: Likes & Dislikes (gern / mögen / gefallen)", "url": "https://www.youtube.com/watch?v=ClJUVsjoDM8", "subtopics": ["verb + gern, mögen (+Akk), gefallen (+Dat)"], "key_rule": "Ich trinke gern Kaffee / Das gefällt mir gut.", "practice_target": "Express 4 likes & dislikes."},
-        {"num": 53, "title": "L53: Interrogative 'welch-' (welcher, welche, welches)", "url": "https://www.youtube.com/watch?v=VI3VNRWKHiw", "subtopics": ["Which one? matching der/die/das/den endings"], "key_rule": "Welcher Tag / Welche Farbe / Welches Buch / Welchen Zug?", "practice_target": "Ask 4 'Which...' shopping questions."},
-        {"num": 54, "title": "L54: Demonstrative 'dies-' (dieser, diese, dieses)", "url": "https://www.youtube.com/watch?v=w_LJT0FZTYE", "subtopics": ["This one matching der/die/das/den endings"], "key_rule": "Ich nehme diesen Pullover / diese Jacke / dieses Hemd.", "practice_target": "Point & choose items in a shop."},
-        {"num": 55, "title": "L55: Buying Clothes (Im Kaufhaus)", "url": "https://www.youtube.com/watch?v=trzgP5-zy84", "subtopics": ["Sizes, colors, anprobieren, passen (Dativ!)"], "key_rule": "Die Jacke passt mir gut (Dativ!).", "practice_target": "Clothes shopping mini-roleplay."},
-        {"num": 56, "title": "L56: Hiring a Taxi (Mit dem Taxi fahren)", "url": "https://www.youtube.com/watch?v=L9fzpvT3Ops", "subtopics": ["Zum Flughafen bitte / Wie viel kostet...?"], "key_rule": "🔵 der Flughafen (die Flughäfen), 🔴 die Straße (die Straßen).", "practice_target": "2-turn taxi request."},
-        {"num": 58, "title": "L58: Telephone Conversation (am Telefon sprechen)", "url": "https://www.youtube.com/watch?v=YhURm1cnQww", "subtopics": ["Hier ist..., Könnte ich mit ... sprechen?, Auf Wiederhören"], "key_rule": "Say 'Auf Wiederhören!' (not Wiedersehen) when hanging up a phone call.", "practice_target": "Phone call opener & closer."},
-        {"num": 59, "title": "L59: At the Doctor's (Beim Arzt)", "url": "https://www.youtube.com/watch?v=JybuldB6q5M", "subtopics": ["Einen Termin beim Arzt vereinbaren, Sprechstunde, Rezept"], "key_rule": "Ich möchte einen Termin vereinbaren.", "practice_target": "Doctor appointment roleplay."},
-        {"num": 60, "title": "L60: Formal Letter — Hotel Reservation (Goethe Schreiben)", "url": "https://www.youtube.com/watch?v=ATLnq06AfrA", "subtopics": ["Sehr geehrte Damen und Herren, Sie, Mit freundlichen Grüßen"], "key_rule": "Always use formal 'Sie' + 'Mit freundlichen Grüßen' for hotels/offices.", "practice_target": "Write a timed 30-word hotel booking email."},
-        {"num": 61, "title": "L61: Filling in a Form (Goethe Schreiben Teil 1)", "url": "https://www.youtube.com/watch?v=ZdBp66rzA0o", "subtopics": ["Vorname, Nachname, Geburtsdatum, PLZ, Zahlungsart, Unterschrift"], "key_rule": "Practice 5-gap Goethe forms (watch for 'Unterschrift' & 'Bar/Überweisung').", "practice_target": "Complete 1 timed Goethe Schreiben Teil 1 form."},
-        {"num": 62, "title": "L62: The Post Office (Die Post)", "url": "https://www.youtube.com/watch?v=8vLRrKgOkD0", "subtopics": ["🔵 der Brief, 🟢 das Paket, 🔴 die Briefmarke, 🔵 der Absender"], "key_rule": "Briefmarken kaufen / Ein Paket abholen.", "practice_target": "Post office mini-roleplay."},
-        {"num": 63, "title": "L63: The Bank (die Bank)", "url": "https://www.youtube.com/watch?v=b8lHjfAklgM", "subtopics": ["🟢 das Konto, 🔴 die Karte, Geld abheben / überweisen"], "key_rule": "Ich möchte ein Konto eröffnen.", "practice_target": "Bank counter request."},
-        {"num": 64, "title": "L64: Apartment-Hunting (Wohnungssuche)", "url": "https://www.youtube.com/watch?v=JphfVvja3Bs", "subtopics": ["🔴 die Wohnung, 🔴 die Miete, 🟢 das Zimmer, Küche, Bad, Kaution"], "key_rule": "Wie hoch ist die Miete? Hat die Wohnung einen Balkon?", "practice_target": "Ask 4 apartment questions."},
-        {"num": 65, "title": "L65: Buying a Train Ticket (eine Fahrkarte kaufen)", "url": "https://www.youtube.com/watch?v=1_WSkHySOqs", "subtopics": ["einfach oder hin und zurück, 🟢 das Gleis, umsteigen, Abfahrt/Ankunft"], "key_rule": "Eine Fahrkarte nach Berlin, einfach bitte. Auf welchem Gleis fährt der Zug ab?", "practice_target": "Train station roleplay + start DW Nicos Weg A1 & Mock Exams!"},
-        {"num": 66, "title": "L66: Test Your German | Level A1 Final Quiz", "url": "https://www.youtube.com/watch?v=-3TFXzLlJ38", "subtopics": ["Full Playlist Self-Test before entering Phase 1B (DW Nicos Weg + Goethe Mocks)"], "key_rule": "Finish this review, then run /test-me goethe-a1-full!", "practice_target": "Unlock Phase 1B & Mock Exam Sprint!"}
+        {
+          "num": 41,
+          "title": "L41: war oder hatte (Simple Past of sein/haben)",
+          "url": "https://www.youtube.com/watch?v=nmyEEsPEv-k",
+          "subtopics": ["ich war / hatte (ALWAYS use these for past of sein/haben!)"],
+          "key_rule": "In spoken German, use 'ich war' and 'ich hatte' instead of Perfekt for sein/haben.",
+          "practice_target": "Say 4 yesterday sentences with war/hatte."
+        },
+        {
+          "num": 42,
+          "title": "L42: Non-Separable Verbs (Untrennbare Verben)",
+          "url": "https://www.youtube.com/watch?v=SkEBKVWh94Y",
+          "subtopics": ["be-, emp-, ent-, er-, ge-, ver-, zer- (verstehen, bezahlen, besuchen)", "NO separation + NO 'ge-' in Perfekt!"],
+          "key_rule": "Unstressed prefixes NEVER split (Ich verstehe dich) and NEVER take 'ge-' (bezahlt, verstanden).",
+          "practice_target": "Contrast 4 separable vs. 4 non-separable verbs."
+        },
+        {
+          "num": 43,
+          "title": "L43: Being Unwell (krank sein)",
+          "url": "https://www.youtube.com/watch?v=NIrQgPq6C8I",
+          "subtopics": ["Body parts + Ich habe Kopfschmerzen / Fieber / mir tut ... weh"],
+          "key_rule": "🔵 der Kopf (die Köpfe), 🔵 der Bauch (die Bäuche), 🔵 der Termin (die Termine).",
+          "practice_target": "Say 3 symptoms aloud."
+        },
+        {
+          "num": 44,
+          "title": "L44: Perfekt Part 1 (Structure)",
+          "url": "https://www.youtube.com/watch?v=qX4aVgbD6YY",
+          "subtopics": ["haben/sein (Pos 2) + ... + Partizip II (END!)"],
+          "key_rule": "Ich habe gestern Deutsch gelernt. Partizip II ALWAYS sits at the end!",
+          "practice_target": "Convert 5 present sentences to Perfekt."
+        },
+        {
+          "num": 45,
+          "title": "L45: Perfekt Part 2 (haben vs. sein)",
+          "url": "https://www.youtube.com/watch?v=4XXtiNfuwhY",
+          "subtopics": ["sein = movement A->B (gehen, fahren, fliegen) + state change (aufwachen) + bleiben/sein", "haben = everything else!"],
+          "key_rule": "Ich BIN nach Berlin gefahren (movement) vs. Ich HABE Kaffee getrunken.",
+          "practice_target": "Sort 10 common verbs into haben vs. sein."
+        },
+        {
+          "num": 46,
+          "title": "L46: Perfekt Part 3 (Partizip II Forms)",
+          "url": "https://www.youtube.com/watch?v=PqboPq6pSUU",
+          "subtopics": ["ge- + stem + -t (regular) vs. -en (irregular) vs. separable (ein-ge-kauft) vs. -iert (studiert)"],
+          "key_rule": "Master the top 25 A1 Partizip II forms (gemacht, gekauft, gegessen, getrunken, gefahren, gewesen).",
+          "practice_target": "Rapid Partizip II recall quiz."
+        },
+        {
+          "num": 47,
+          "title": "L47: What did you do on vacation?",
+          "url": "https://www.youtube.com/watch?v=CUjRSS7R8Yc",
+          "subtopics": ["Combining war/hatte + Perfekt in natural conversation"],
+          "key_rule": "🔵 der Urlaub (die Urlaube): Tell short past stories fluently.",
+          "practice_target": "60s Selbstgespräch in past tense."
+        },
+        {
+          "num": 48,
+          "title": "L48: In the Supermarket (Im Supermarkt)",
+          "url": "https://www.youtube.com/watch?v=B_muZm2XT8M",
+          "subtopics": ["Food vocab, weights, Mit Karte/Bar, 🔵 der Kassenbon (die Kassenbons), 🟢 das Pfand (Sg.)"],
+          "key_rule": "Zahlen Sie bar oder mit 🔴 der Karte (die Karten)?",
+          "practice_target": "Supermarket dialogue practice."
+        },
+        {
+          "num": 49,
+          "title": "L49: How's the Weather? (Wie ist das Wetter?)",
+          "url": "https://www.youtube.com/watch?v=5pIb0epkyAk",
+          "subtopics": ["Es regnet, es schneit, 🔴 die Sonne (die Sonnen) scheint, warm/kalt"],
+          "key_rule": "Use 'Mir ist kalt' (NOT 'Ich bin kalt'!). 🟢 das Wetter (Sg.).",
+          "practice_target": "Describe today's weather aloud."
+        },
+        {
+          "num": 50,
+          "title": "L50: Appointments (Verabredungen)",
+          "url": "https://www.youtube.com/watch?v=bIUOSQZGVZ8",
+          "subtopics": ["Am Montag um 10 Uhr / Hast du Zeit?"],
+          "key_rule": "am + day/date, um + clock time, im + month/season.",
+          "practice_target": "Arrange a meeting via voice/text."
+        }
+      ]
+    },
+    {
+      "id": "a1-m8",
+      "level": "A1",
+      "number": 8,
+      "name": "A1 · Module 8: Goethe Exam Writing, Real-Life Germany & Final Check",
+      "goal": "Master Goethe Schreiben letters/forms, everyday bureaucracy (post, bank, housing, DB trains), and unlock Phase 1B Mocks.",
+      "shadowing_video": {
+        "title": "Goethe-Zertifikat A1 Official Practice Materials",
+        "url": "https://www.goethe.de/de/spr/prf/tam/gzsd1/ubg.html"
+      },
+      "lessons": [
+        {
+          "num": 51,
+          "title": "L51: Informal Letter — Invitation (Goethe Schreiben)",
+          "url": "https://www.youtube.com/watch?v=5alTxRuLvdM",
+          "subtopics": ["Lieber/Liebe ..., 3 bullet points, Bis bald / Viele Grüße"],
+          "key_rule": "Cover ALL 3 bullet points in ~30 clear words + greeting + closing!",
+          "practice_target": "Write a timed 30-word invitation email."
+        },
+        {
+          "num": 52,
+          "title": "L52: Likes & Dislikes (gern / mögen / gefallen)",
+          "url": "https://www.youtube.com/watch?v=ClJUVsjoDM8",
+          "subtopics": ["verb + gern, mögen (+Akk), gefallen (+Dat)"],
+          "key_rule": "Ich trinke gern Kaffee / Das gefällt mir gut.",
+          "practice_target": "Express 4 likes & dislikes."
+        },
+        {
+          "num": 53,
+          "title": "L53: Interrogative 'welch-' (welcher, welche, welches)",
+          "url": "https://www.youtube.com/watch?v=VI3VNRWKHiw",
+          "subtopics": ["Which one? matching der/die/das/den endings"],
+          "key_rule": "Welcher Tag / Welche Farbe / Welches Buch / Welchen Zug?",
+          "practice_target": "Ask 4 'Which...' shopping questions."
+        },
+        {
+          "num": 54,
+          "title": "L54: Demonstrative 'dies-' (dieser, diese, dieses)",
+          "url": "https://www.youtube.com/watch?v=w_LJT0FZTYE",
+          "subtopics": ["This one matching der/die/das/den endings"],
+          "key_rule": "Ich nehme diesen Pullover / diese Jacke / dieses Hemd.",
+          "practice_target": "Point & choose items in a shop."
+        },
+        {
+          "num": 55,
+          "title": "L55: Buying Clothes (Im Kaufhaus)",
+          "url": "https://www.youtube.com/watch?v=trzgP5-zy84",
+          "subtopics": ["Sizes, colors, anprobieren, passen (Dativ!)"],
+          "key_rule": "🔴 die Jacke (die Jacken) passt mir gut (Dativ!).",
+          "practice_target": "Clothes shopping mini-roleplay."
+        },
+        {
+          "num": 56,
+          "title": "L56: Hiring a Taxi (Mit dem Taxi fahren)",
+          "url": "https://www.youtube.com/watch?v=L9fzpvT3Ops",
+          "subtopics": ["Zum Flughafen bitte / Wie viel kostet...?"],
+          "key_rule": "🔵 der Flughafen (die Flughäfen), 🔴 die Straße (die Straßen).",
+          "practice_target": "2-turn taxi request."
+        },
+        {
+          "num": 57,
+          "title": "L57: Adverbs of Time (Zeitadverbien)",
+          "url": "https://www.youtube.com/watch?v=nFBOwzDCzrg",
+          "subtopics": ["immer, oft, manchmal, selten, nie, morgens, abends, heute, morgen, gestern"],
+          "key_rule": "Time adverbs at Pos 1 trigger V2 inversion: Morgens trinke ich Kaffee.",
+          "practice_target": "Speak 4 daily-habit sentences starting with time adverbs."
+        },
+        {
+          "num": 58,
+          "title": "L58: Telephone Conversation (am Telefon sprechen)",
+          "url": "https://www.youtube.com/watch?v=YhURm1cnQww",
+          "subtopics": ["Hier ist..., Könnte ich mit ... sprechen?, Auf Wiederhören"],
+          "key_rule": "Say 'Auf Wiederhören!' (not Wiedersehen) when hanging up a phone call.",
+          "practice_target": "Phone call opener & closer."
+        },
+        {
+          "num": 59,
+          "title": "L59: At the Doctor's (Beim Arzt)",
+          "url": "https://www.youtube.com/watch?v=JybuldB6q5M",
+          "subtopics": ["Einen Termin beim Arzt vereinbaren, Sprechstunde, 🟢 das Rezept (die Rezepte)"],
+          "key_rule": "Ich möchte einen Termin vereinbaren.",
+          "practice_target": "Doctor appointment roleplay."
+        },
+        {
+          "num": 60,
+          "title": "L60: Formal Letter — Hotel Reservation (Goethe Schreiben)",
+          "url": "https://www.youtube.com/watch?v=ATLnq06AfrA",
+          "subtopics": ["Sehr geehrte Damen und Herren, Sie, Mit freundlichen Grüßen"],
+          "key_rule": "Always use formal 'Sie' + 'Mit freundlichen Grüßen' for hotels/offices.",
+          "practice_target": "Write a timed 30-word hotel booking email."
+        },
+        {
+          "num": 61,
+          "title": "L61: Filling in a Form (Goethe Schreiben Teil 1)",
+          "url": "https://www.youtube.com/watch?v=ZdBp66rzA0o",
+          "subtopics": ["Vorname, Nachname, Geburtsdatum, PLZ, Zahlungsart, Unterschrift"],
+          "key_rule": "Practice 5-gap Goethe forms (🔴 die Unterschrift, die Unterschriften).",
+          "practice_target": "Complete 1 timed Goethe Schreiben Teil 1 form."
+        },
+        {
+          "num": 62,
+          "title": "L62: The Post Office (Die Post)",
+          "url": "https://www.youtube.com/watch?v=8vLRrKgOkD0",
+          "subtopics": ["🔵 der Brief (die Briefe), 🟢 das Paket (die Pakete), 🔴 die Briefmarke (die Briefmarken), 🔵 der Absender (die Absender)"],
+          "key_rule": "Briefmarken kaufen / Ein Paket abholen.",
+          "practice_target": "Post office mini-roleplay."
+        },
+        {
+          "num": 63,
+          "title": "L63: The Bank (die Bank)",
+          "url": "https://www.youtube.com/watch?v=b8lHjfAklgM",
+          "subtopics": ["🟢 das Konto (die Konten), 🔴 die Karte (die Karten), Geld abheben / überweisen"],
+          "key_rule": "Ich möchte ein Konto eröffnen.",
+          "practice_target": "Bank counter request."
+        },
+        {
+          "num": 64,
+          "title": "L64: Apartment-Hunting (Wohnungssuche)",
+          "url": "https://www.youtube.com/watch?v=JphfVvja3Bs",
+          "subtopics": ["🔴 die Wohnung (die Wohnungen), 🔴 die Miete (die Mieten), 🟢 das Zimmer (die Zimmer), Kaution"],
+          "key_rule": "Wie hoch ist die Miete? Hat die Wohnung einen Balkon?",
+          "practice_target": "Ask 4 apartment questions."
+        },
+        {
+          "num": 65,
+          "title": "L65: Buying a Train Ticket (eine Fahrkarte kaufen)",
+          "url": "https://www.youtube.com/watch?v=1_WSkHySOqs",
+          "subtopics": ["einfach oder hin und zurück, 🟢 das Gleis (die Gleise), umsteigen, Abfahrt/Ankunft"],
+          "key_rule": "🔴 die Fahrkarte (die Fahrkarten): Auf welchem Gleis fährt der Zug ab?",
+          "practice_target": "Train station roleplay + start DW Nicos Weg A1 & Mock Exams!"
+        },
+        {
+          "num": 66,
+          "title": "L66: Test Your German | Level A1 Final Quiz",
+          "url": "https://www.youtube.com/watch?v=-3TFXzLlJ38",
+          "subtopics": ["Full Playlist Self-Test before Phase 1B (DW Nicos Weg + Goethe Mocks)"],
+          "key_rule": "Finish this review, then run /test-me goethe-a1-full!",
+          "practice_target": "Unlock Phase 1B & Mock Exam Sprint!"
+        }
       ]
     }
-  ]
+  ],
+  "a2_preview": {
+    "title": "CEFR Level A2 — Unlocks Early via A2 Gate (or Feb 2, 2027)",
+    "url": "https://learngerman.dw.com/en/nicos-weg-a2/c-38051791",
+    "topics": [
+      "Nebensätze (weil, dass, wenn, ob, obwohl — verb goes to end)",
+      "Wechselpräpositionen (Wo? Dativ vs. Wohin? Akkusativ)",
+      "Reflexive Verbs & Verbs with Fixed Prepositions",
+      "Modal Verbs in Präteritum (konnte, musste, wollte) & Konjunktiv II (könnte, hätte, wäre)",
+      "Comparisons (Komparativ/Superlativ) & Germany Integration Bootcamp (Bürgeramt, DB, Bank, Arzt, WG)"
+    ]
+  }
 }
