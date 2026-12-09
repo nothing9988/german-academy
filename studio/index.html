@@ -1,0 +1,1356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <title>German Speaking &amp; Shadowing Studio</title>
+  <style>
+    :root {
+      --bg: #0f141c;
+      --card: #18202c;
+      --card-2: #202a39;
+      --border: #2c394d;
+      --text: #eef3f9;
+      --muted: #9aa9be;
+      --accent: #3b82f6;
+      --accent-2: #22c55e;
+      --warn: #f59e0b;
+      --danger: #ef4444;
+      --der: #42a5f5;
+      --die: #ef5350;
+      --das: #66bb6a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(15, 20, 28, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand h1 { margin: 0; font-size: 1.12rem; }
+    .brand p { margin: 2px 0 0; color: var(--muted); font-size: 0.83rem; }
+    .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .speed-group {
+      display: inline-flex;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .speed-btn {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      padding: 7px 10px;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+    .speed-btn.active { background: var(--accent); color: #fff; font-weight: 600; }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 14px 22px 0;
+      max-width: 1220px;
+      margin: 0 auto;
+    }
+    .tab-btn {
+      background: var(--card);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 10px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 0.89rem;
+      font-weight: 600;
+    }
+    .tab-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    main { max-width: 1220px; margin: 0 auto; padding: 16px 22px 60px; }
+    .panel { display: none; }
+    .panel.active { display: block; }
+    .banner {
+      background: linear-gradient(135deg, #1b283b, #172130);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 15px 18px;
+      margin-bottom: 16px;
+    }
+    .banner h2 { margin: 0 0 6px; font-size: 1.03rem; }
+    .banner p { margin: 0; color: var(--muted); font-size: 0.9rem; }
+    .warn-banner {
+      background: rgba(245, 158, 11, 0.14);
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      border-radius: 10px;
+      padding: 12px 16px;
+      margin-bottom: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.88rem;
+    }
+    .stats-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .core-strip {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 14px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.85rem;
+    }
+    .core-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      padding: 4px 8px;
+      border-radius: 6px;
+      background: var(--card-2);
+      border: 1px solid var(--border);
+    }
+    .core-item.checked {
+      border-color: var(--accent-2);
+      color: #86efac;
+    }
+    .status-pill {
+      font-size: 0.8rem;
+      color: var(--muted);
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+    }
+    .status-pill.ok { color: #86efac; border-color: rgba(34, 197, 94, 0.4); }
+    .video-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .video-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 13px 15px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(59, 130, 246, 0.16);
+      color: #93c5fd;
+      width: fit-content;
+    }
+    .tag.gold { background: rgba(245, 158, 11, 0.18); color: #fcd34d; }
+    .tag.done { background: rgba(34, 197, 94, 0.18); color: #86efac; }
+    .btn {
+      background: var(--card-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 11px;
+      cursor: pointer;
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .btn:hover:not(:disabled) { border-color: var(--accent); }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .btn.green { background: #15803d; border-color: #16a34a; color: #fff; }
+    .btn.speak { background: #6d28d9; border-color: #7c3aed; color: #fff; }
+    .btn.speak.listening { background: #dc2626; border-color: #ef4444; animation: pulse 1s infinite; }
+    .btn.rec { background: #991b1b; border-color: #dc2626; color: #fff; }
+    .btn.recording { background: #dc2626; animation: pulse 1s infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.65; } }
+    .group-block {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 18px;
+    }
+    .group-block h3 { margin: 0 0 4px; font-size: 1.02rem; }
+    .group-rule { color: #cbd5e1; font-size: 0.89rem; margin: 0 0 12px; }
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 12px;
+    }
+    .word-card {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .word-card.playing { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+    .word-card.mastered { border-color: var(--accent-2); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0.55); }
+    .word-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .word-title { font-size: 1.1rem; font-weight: 700; }
+    .rep-badge {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      white-space: nowrap;
+    }
+    .rep-badge.done { background: rgba(34, 197, 94, 0.2); border-color: var(--accent-2); color: #86efac; }
+    .rep-badge.blind { background: rgba(245, 158, 11, 0.18); border-color: var(--warn); color: #fcd34d; }
+    .art-der { color: var(--der); }
+    .art-die { color: var(--die); }
+    .art-das { color: var(--das); }
+    .plural { font-size: 0.78rem; color: var(--muted); font-weight: 500; }
+    .trans { color: #cbd5e1; font-size: 0.89rem; }
+    .ex-box {
+      background: rgba(15, 20, 28, 0.65);
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 0.85rem;
+    }
+    .ex-en { color: var(--muted); font-size: 0.79rem; margin-top: 2px; }
+    .blurred { filter: blur(6px); user-select: none; transition: filter 0.2s; }
+    .speech-box {
+      background: rgba(15, 20, 28, 0.82);
+      border: 1px dashed var(--border);
+      border-radius: 8px;
+      padding: 7px 10px;
+      font-size: 0.82rem;
+      min-height: 36px;
+    }
+    .w-ok { color: #86efac; font-weight: 600; }
+    .w-miss { color: #fca5a5; text-decoration: underline wavy; }
+    .actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 14px; }
+    input[type="text"], select {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 0.9rem;
+    }
+    .dict-input { width: 100%; max-width: 520px; font-size: 1.05rem; padding: 10px 14px; }
+    .umlaut-bar { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+    .alpha-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .alpha-pill {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 0.85rem;
+    }
+    .timer-box {
+      font-size: 2.2rem;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      color: var(--accent-2);
+      margin: 8px 0;
+    }
+    .starter-list { margin: 8px 0 12px; padding-left: 20px; }
+    .starter-list li { margin-bottom: 5px; font-size: 0.94rem; }
+    .playlist-table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+    .playlist-table th, .playlist-table td {
+      border-bottom: 1px solid var(--border);
+      padding: 8px 10px;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>🇩🇪 German Speaking &amp; Shadowing Studio</h1>
+      <p id="headerSub">Loading live state...</p>
+    </div>
+    <div class="controls">
+      <div class="speed-group" title="Native playback speed">
+        <button class="speed-btn" data-speed="0.7">0.70x Slow</button>
+        <button class="speed-btn active" data-speed="0.85">0.85x Shadow</button>
+        <button class="speed-btn" data-speed="1">1.00x Native</button>
+      </div>
+      <button id="openStudioChromeBtn" class="btn primary">🌐 Open Studio in Chrome</button>
+    </div>
+  </header>
+
+  <nav>
+    <button class="tab-btn active" data-tab="coursemap">📚 0. Course Map (0→A1)</button>
+    <button class="tab-btn" data-tab="bootcamp">🔊 1. Sound Bootcamp</button>
+    <button class="tab-btn" data-tab="l15">🗣️ 2. L01–L15 + Chunks</button>
+    <button class="tab-btn" data-tab="videos">🎬 3. Playlist &amp; 826 Cards</button>
+    <button class="tab-btn" data-tab="solo">⏱️ 4. 60s Selbstgespräch</button>
+    <button class="tab-btn" data-tab="spelling">✍️ 5. Spelling &amp; Dictation</button>
+  </nav>
+
+  <main>
+    <div id="speechWarning" class="warn-banner" style="display:none;">
+      <span>⚠️ <b>Live German Speech Detection (`de-DE`) needs Google Chrome!</b> Open this Studio in Chrome so your microphone transcribes &amp; checks your German automatically (and keeps your logged-in YouTube history).</span>
+      <button class="btn primary" onclick="openInChrome('http://127.0.0.1:8765/')">🌐 Launch in My Chrome</button>
+    </div>
+
+    <div id="liveStatsBar" class="stats-bar"></div>
+    <div id="coreStrip" class="core-strip"></div>
+
+    <!-- TAB 0: 0 -> A1 COMPLETE COURSE MAP -->
+    <section id="tab-coursemap" class="panel active">
+      <div class="banner">
+        <h2>Complete 0 → A1 Curriculum (Every Topic, Subtopic, Rule &amp; Shadowing Video)</h2>
+        <p id="courseMapIntro">Loading structured 0→A1 blueprint...</p>
+      </div>
+      <div id="courseMapModules"></div>
+    </section>
+
+    <!-- TAB 1: SOUND BOOTCAMP -->
+    <section id="tab-bootcamp" class="panel">
+      <div class="banner">
+        <h2>Muscle-Memory Method: 5 Spoken Reps (3 Shadow + 2 Blind Recall 🔒)</h2>
+        <p>Click <b>🗣️ Speak &amp; Check</b> and say the German sentence aloud. Reps <b>1–3</b> keep text visible; Reps <b>4–5 hide the German text</b> so your brain retrieves &amp; speaks it from memory! Hit <b>5/5</b> to mark Mastered.</p>
+      </div>
+      <div id="pronVideos" class="video-strip"></div>
+      <div id="soundGroups"></div>
+    </section>
+
+    <!-- TAB 2: L01-L15 SPEAK NOW + LIVE CHUNK BANK -->
+    <section id="tab-l15" class="panel">
+      <div class="banner">
+        <h2>Speak What You Already Know (L01–L15) + Live Survival Chunks</h2>
+        <p>Use <b>▶ Guided Session</b> to flow hands-free, or launch a <b>🔀 5-Card Blind Recall Sprint</b> to test random retrieval with zero reading!</p>
+        <div class="actions" style="margin-top: 10px;">
+          <button id="playL15SessionBtn" class="btn green">▶ Guided 40-Card Shadow Session</button>
+          <button id="stopSessionBtn" class="btn">⏹ Stop</button>
+          <button id="shuffleL15Btn" class="btn speak">🔀 5-Card Blind Recall Sprint</button>
+          <span id="sessionProgress" class="status-pill">Idle</span>
+        </div>
+      </div>
+      <div id="shuffleArea" class="group-block" style="display:none;"></div>
+      <div id="l15Grid" class="cards-grid"></div>
+
+      <div class="group-block" style="margin-top: 22px;">
+        <h3>Live Survival Chunks (Synced from CHUNK_BANK.md)</h3>
+        <p class="group-rule">As we add new real-life chunks in daily lessons &amp; <code>/end-day</code>, they automatically appear here.</p>
+        <div id="chunksGrid" class="cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: DYNAMIC PLAYLIST & FULL 826-WORD SHADOWING DECK -->
+    <section id="tab-videos" class="panel">
+      <div class="banner">
+        <h2>Playlist-First Mode (0–3 Videos/Day by Mood) — Syncs Directly to Syllabus!</h2>
+        <p>Watch videos in your logged-in Google Chrome, then click <b>✓ Mark Completed</b> — it automatically checks off <code>SYLLABUS_A1_A2.md</code>, updates <code>STATE.md</code>, and advances your Next Videos queue!</p>
+      </div>
+      <h3>Next Unfinished Videos in Your Plan</h3>
+      <div id="todayVideos" class="video-strip"></div>
+
+      <h3>Chapter 1–12 Native Audio Shadowing Deck (<span id="vocabCount">826</span> Cards)</h3>
+      <div class="toolbar">
+        <input id="vocabSearch" type="text" placeholder="Search German or English word..." />
+        <select id="chapterFilter">
+          <option value="all">All Chapters (Sorted Easy → Hard)</option>
+          <option value="1">Chapter 1 (Starter Basics)</option>
+          <option value="2">Chapter 2</option>
+          <option value="3">Chapter 3</option>
+          <option value="4">Chapter 4</option>
+          <option value="5">Chapter 5</option>
+          <option value="6">Chapter 6</option>
+          <option value="7">Chapter 7</option>
+          <option value="8">Chapter 8</option>
+          <option value="9">Chapter 9</option>
+          <option value="10">Chapter 10</option>
+          <option value="11">Chapter 11</option>
+          <option value="12">Chapter 12</option>
+        </select>
+        <button id="prevPage" class="btn">◀ Prev</button>
+        <span id="pageLabel" class="status-pill">Page 1</span>
+        <button id="nextPage" class="btn">Next ▶</button>
+      </div>
+      <div id="vocabGrid" class="cards-grid"></div>
+
+      <div class="group-block" style="margin-top: 24px;">
+        <h3>Full Verified Playlist: @LearnGermanOriginal A1 (Lessons 16–66)</h3>
+        <table class="playlist-table">
+          <thead><tr><th>#</th><th>Lesson Topic</th><th>Phase</th><th>Watch in Chrome</th><th>Sync Syllabus</th></tr></thead>
+          <tbody id="playlistBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- TAB 4: 60s SELBSTGESPRÄCH -->
+    <section id="tab-solo" class="panel">
+      <div class="banner">
+        <h2>Lara's + FSI Method: 60-Second <i>Selbstgespräch</i> (Live German Transcript!)</h2>
+        <p>Speak non-stop in German for 60 seconds (or summarize the video you just watched in 3 sentences!). In Chrome, your spoken German appears live below so you can copy it straight into <code>/end-day</code>.</p>
+      </div>
+      <div id="soloPrompts"></div>
+    </section>
+
+    <!-- TAB 5: SPELLING, AUDIO DICTATION & BUCHSTABIEREN -->
+    <section id="tab-spelling" class="panel">
+      <div class="banner">
+        <h2>Goethe A1 Spelling &amp; Ear Gym: <i>Hör-Diktat</i> + <i>Buchstabieren</i></h2>
+        <p>Train what every beginner struggles with: hearing native audio and typing exact umlauts (<code>ä/ö/ü/ß</code>), noun capitalization, and spelling names out loud (required in Goethe A1 <b>Sprechen Teil 1</b>!).</p>
+      </div>
+
+      <div class="group-block">
+        <h3>Part A — Audio Dictation (<i>Hör-Diktat</i>)</h3>
+        <p class="group-rule">Listen WITHOUT seeing the German text. Type exactly what you hear (remember: Capitalize ALL German nouns!).</p>
+        <div class="toolbar">
+          <select id="dictPool">
+            <option value="ch1_3">Beginner Words (Chapters 1–3)</option>
+            <option value="all_words">All 826 A1 Words</option>
+            <option value="sentences">Full Example Sentences (Harder!)</option>
+          </select>
+          <button id="dictPlayBtn" class="btn primary">🔊 Play Audio</button>
+          <button id="dictSlowBtn" class="btn">🐢 0.70x Slow</button>
+          <button id="dictNextBtn" class="btn green">→ Next Word / Sentence</button>
+          <span id="dictScorePill" class="status-pill ok">Solved: 0</span>
+        </div>
+        <div id="dictHint" class="trans" style="margin-bottom:8px;">English hint loading...</div>
+        <input id="dictInput" class="dict-input" type="text" placeholder="Type the exact German you hear..." autocomplete="off" />
+        <div class="umlaut-bar">
+          <button class="btn umlaut-btn" data-ch="ä">ä</button>
+          <button class="btn umlaut-btn" data-ch="ö">ö</button>
+          <button class="btn umlaut-btn" data-ch="ü">ü</button>
+          <button class="btn umlaut-btn" data-ch="ß">ß</button>
+          <button class="btn umlaut-btn" data-ch="Ä">Ä</button>
+          <button class="btn umlaut-btn" data-ch="Ö">Ö</button>
+          <button class="btn umlaut-btn" data-ch="Ü">Ü</button>
+          <button id="dictCheckBtn" class="btn green">✓ Check Spelling</button>
+          <button id="dictRevealBtn" class="btn">👁️ Show Answer</button>
+        </div>
+        <div id="dictFeedback" class="speech-box">Click <b>🔊 Play Audio</b> to start your dictation drill.</div>
+      </div>
+
+      <div class="group-block">
+        <h3>Part B — Tricky German Alphabet Sounds (For <i>Buchstabieren</i>)</h3>
+        <p class="group-rule">Watch out for J (<i>yot</i>), V (<i>fow</i>), W (<i>veh</i>), Z (<i>tsett</i>), E (<i>eh</i>) vs I (<i>ee</i>), and Q/Y/ß!</p>
+        <div id="alphaGrid" class="alpha-grid"></div>
+      </div>
+
+      <div class="group-block">
+        <h3>Part C — Goethe A1 <i>Buchstabieren</i> Sprint (Spell Out Loud!)</h3>
+        <p class="group-rule">Look at each name/city, spell every letter aloud in German, then click <b>🔊 Show Spoken Letters</b> to check yourself!</p>
+        <div id="buchGrid" class="cards-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    let SPEED = 0.85;
+    let CURRICULUM = null;
+    let COURSE_MAP = null;
+    let VOCAB = [];
+    let TODAY = null;
+    let PROGRESS = { reps: {}, videos_watched: {}, dictation_correct: 0, daily_checklist: {} };
+    let currentPage = 1;
+    const PAGE_SIZE = 24;
+    let currentAudio = null;
+    let sessionAbort = false;
+    let activeRecognition = null;
+    let dictCurrent = null;
+
+    const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition || null;
+    const IS_LOCAL = ['127.0.0.1', 'localhost'].includes(window.location.hostname);
+    const LS_KEY = 'german_studio_progress_v1';
+    const micStore = {};
+
+    const NUM_MAP = {
+      '0': 'null', '1': 'eins', '2': 'zwei', '3': 'drei', '4': 'vier', '5': 'fünf',
+      '6': 'sechs', '7': 'sieben', '8': 'acht', '9': 'neun', '10': 'zehn',
+      '11': 'elf', '12': 'zwölf', '13': 'dreizehn', '14': 'vierzehn', '15': 'fünfzehn',
+      '16': 'sechzehn', '17': 'siebzehn', '18': 'achtzehn', '19': 'neunzehn', '20': 'zwanzig',
+      '100': 'einhundert', '1000': 'eintausend'
+    };
+
+    function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
+
+    async function openInChrome(url) {
+      const isIdeWebview = /Electron|Antigravity/i.test(navigator.userAgent);
+      if (!isIdeWebview) {
+        window.open(url, '_blank', 'noopener');
+        return;
+      }
+      try {
+        const ctrl = new AbortController();
+        const tid = setTimeout(() => ctrl.abort(), 1500);
+        const res = await fetch('/api/open-chrome', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ url }),
+          signal: ctrl.signal
+        });
+        clearTimeout(tid);
+        if (!res.ok) window.open(url, '_blank', 'noopener');
+      } catch {
+        window.open(url, '_blank', 'noopener');
+      }
+    }
+
+    async function saveProgress() {
+      try { localStorage.setItem(LS_KEY, JSON.stringify(PROGRESS)); } catch {}
+      if (IS_LOCAL) {
+        try {
+          await fetch('./api/progress', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(PROGRESS)
+          });
+        } catch {}
+      }
+      renderStatsBar();
+    }
+
+    function recomputeStaticToday() {
+      const checkedSet = new Set(TODAY.checked_lessons || []);
+      const doneCount = [...checkedSet].filter(n => n >= 1 && n <= 65).length;
+      if (!TODAY.state) TODAY.state = {};
+      TODAY.state.playlist_a1_progress = `${doneCount} / 65`;
+      if (CURRICULUM?.videos?.playlist) {
+        TODAY.next_lessons = CURRICULUM.videos.playlist
+          .filter(v => !checkedSet.has(v.num))
+          .slice(0, 3)
+          .map(v => ({ num: v.num, title: v.title, url: v.url }));
+      }
+    }
+
+    async function toggleSyllabusLesson(lessonNum, done) {
+      if (IS_LOCAL) {
+        try {
+          const res = await fetch('./api/toggle-lesson', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ lesson: lessonNum, done })
+          });
+          if (res.ok) {
+            const tRes = await fetch('./api/today');
+            TODAY = await tRes.json();
+            renderStatsBar();
+            renderCourseMap();
+            renderVideosAndPlaylist();
+            return;
+          }
+        } catch {}
+      }
+      const set = new Set(TODAY.checked_lessons || []);
+      if (done) set.add(lessonNum); else set.delete(lessonNum);
+      TODAY.checked_lessons = [...set].sort((a, b) => a - b);
+      PROGRESS.checked_lessons = TODAY.checked_lessons;
+      recomputeStaticToday();
+      await saveProgress();
+      renderCourseMap();
+      renderVideosAndPlaylist();
+    }
+
+    function normalizeGerman(str) {
+      return (str || '')
+        .toLowerCase()
+        .replace(/ß/g, 'ss')
+        .replace(/tschüss/g, 'tschüs')
+        .replace(/[.,!?;:"'„“‚‘()\-–—]/g, ' ')
+        .split(/\s+/)
+        .filter(Boolean)
+        .map(w => NUM_MAP[w] || w);
+    }
+
+    function scoreGermanMatch(targetText, spokenText) {
+      const tWords = normalizeGerman(targetText);
+      const sWords = normalizeGerman(spokenText);
+      if (!tWords.length) return { pct: 0, html: '' };
+      const sSet = new Set(sWords);
+      let hits = 0;
+      const html = tWords.map(w => {
+        const matched = sSet.has(w) || (w === 'einhundert' && sSet.has('hundert'));
+        if (matched) hits++;
+        return `<span class="${matched ? 'w-ok' : 'w-miss'}">${w}</span>`;
+      }).join(' ');
+      return { pct: Math.round((hits / tWords.length) * 100), html };
+    }
+
+    function speakGermanTTS(text, speed = SPEED) {
+      return new Promise((resolve) => {
+        if (!text || !('speechSynthesis' in window)) return resolve();
+        try {
+          window.speechSynthesis.cancel();
+          const utter = new SpeechSynthesisUtterance(text);
+          utter.lang = 'de-DE';
+          utter.rate = speed;
+          const voices = window.speechSynthesis.getVoices();
+          const deVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith('de'));
+          if (deVoice) utter.voice = deVoice;
+          utter.onend = () => resolve();
+          utter.onerror = () => resolve();
+          window.speechSynthesis.speak(utter);
+        } catch { resolve(); }
+      });
+    }
+
+    function playFile(filename, speed = SPEED, fallbackText = '') {
+      return new Promise((resolve) => {
+        const canUseLocalMedia = IS_LOCAL && TODAY?.media_available !== false && !!filename;
+        if (!canUseLocalMedia) {
+          return speakGermanTTS(fallbackText, speed).then(resolve);
+        }
+        if (currentAudio) { currentAudio.pause(); currentAudio = null; }
+        const audio = new Audio('./media/' + encodeURIComponent(filename));
+        audio.playbackRate = speed;
+        currentAudio = audio;
+        audio.onended = () => resolve();
+        audio.onerror = () => speakGermanTTS(fallbackText, speed).then(resolve);
+        audio.play().catch(() => speakGermanTTS(fallbackText, speed).then(resolve));
+      });
+    }
+
+    async function shadowCard(item, cardEl) {
+      if (cardEl) cardEl.classList.add('playing');
+      await playFile(item.word_audio, SPEED, item.article ? `${item.article} ${item.word}` : item.word);
+      await sleep(1200);
+      if (item.example_audio || item.example_de) {
+        await playFile(item.example_audio, SPEED, item.example_de);
+        await sleep(1800);
+      }
+      if (cardEl) cardEl.classList.remove('playing');
+    }
+
+    async function toggleRecord(key, btn, playBtn, cmpBtn, defaultLabel = '🎤 Record Mirror') {
+      if (micStore[key]?.recording) {
+        micStore[key].recorder.stop();
+        micStore[key].recording = false;
+        btn.classList.remove('recording');
+        btn.textContent = defaultLabel;
+        return;
+      }
+      try {
+        const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        const recorder = new MediaRecorder(stream);
+        const chunks = [];
+        recorder.ondataavailable = (e) => { if (e.data.size > 0) chunks.push(e.data); };
+        recorder.onstop = () => {
+          stream.getTracks().forEach(t => t.stop());
+          const blob = new Blob(chunks, { type: recorder.mimeType || 'audio/webm' });
+          micStore[key] = { blobUrl: URL.createObjectURL(blob), recording: false };
+          if (playBtn) playBtn.disabled = false;
+          if (cmpBtn) cmpBtn.disabled = false;
+        };
+        micStore[key] = { recorder, recording: true };
+        recorder.start();
+        btn.classList.add('recording');
+        btn.textContent = '⏹ Stop Rec';
+      } catch {
+        alert('Microphone blocked — please open Studio in Google Chrome and allow mic access.');
+      }
+    }
+
+    function playRecorded(key) {
+      return new Promise((resolve) => {
+        const url = micStore[key]?.blobUrl;
+        if (!url) return resolve();
+        const a = new Audio(url);
+        a.onended = () => resolve();
+        a.onerror = () => resolve();
+        a.play().catch(() => resolve());
+      });
+    }
+
+    function formatTitle(item) {
+      if (item.article === 'der') return `<span class="art-der">🔵 der</span> ${item.word} <span class="plural">(${item.plural ? 'die ' + item.plural : 'Sg.'})</span>`;
+      if (item.article === 'die') return `<span class="art-die">🔴 die</span> ${item.word} <span class="plural">(${item.plural ? 'die ' + item.plural : 'Sg.'})</span>`;
+      if (item.article === 'das') return `<span class="art-das">🟢 das</span> ${item.word} <span class="plural">(${item.plural ? 'die ' + item.plural : 'Sg.'})</span>`;
+      return item.word;
+    }
+
+    function updateRepBadge(el, reps) {
+      const badge = el.querySelector('.rep-badge');
+      const titleEl = el.querySelector('.word-title');
+      const exEl = el.querySelector('.ex-de');
+      const peekBtn = el.querySelector('.act-peek');
+      const capped = Math.min(5, reps);
+      el.classList.toggle('mastered', capped >= 5);
+      if (capped >= 5) {
+        badge.className = 'rep-badge done';
+        badge.textContent = '✅ Mastered (5/5)';
+      } else if (capped >= 3) {
+        badge.className = 'rep-badge blind';
+        badge.textContent = `🔒 Blind Recall (${capped}/5)`;
+      } else {
+        badge.className = 'rep-badge';
+        badge.textContent = `Reps: ${capped}/5`;
+      }
+      const hideGerman = (capped === 3 || capped === 4);
+      if (titleEl) titleEl.classList.toggle('blurred', hideGerman);
+      if (exEl) exEl.classList.toggle('blurred', hideGerman);
+      if (peekBtn) peekBtn.style.display = hideGerman ? 'inline-flex' : 'none';
+    }
+
+    function startSpeechCheck(item, key, el, btn, feedbackEl, forceBlind = false) {
+      if (!SpeechRec) {
+        feedbackEl.innerHTML = `<span style="color:#fcd34d;">Speech detection needs Chrome. Click <b>🌐 Open Studio in Chrome</b> at top.</span>`;
+        return;
+      }
+      if (activeRecognition) {
+        try { activeRecognition.stop(); } catch {}
+        activeRecognition = null;
+      }
+      const targetSentence = item.example_de || (item.article ? `${item.article} ${item.word}` : item.word);
+      const rec = new SpeechRec();
+      rec.lang = 'de-DE';
+      rec.interimResults = true;
+      rec.maxAlternatives = 3;
+      activeRecognition = rec;
+      btn.classList.add('listening');
+      btn.textContent = '🎙️ Listening (German)...';
+      feedbackEl.innerHTML = `<span style="color:#93c5fd;">Speak now: <i>${forceBlind || (PROGRESS.reps[key] || 0) >= 3 ? '(from memory!)' : targetSentence}</i></span>`;
+
+      let settled = false;
+      rec.onresult = async (ev) => {
+        const res = ev.results[ev.results.length - 1];
+        const alts = Array.from(res).map(a => a.transcript);
+        let best = { pct: 0, html: '', text: alts[0] || '' };
+        for (const t of alts) {
+          const s = scoreGermanMatch(targetSentence, t);
+          if (s.pct >= best.pct) best = { ...s, text: t };
+        }
+        const wordOnly = item.article ? `${item.article} ${item.word}` : item.word;
+        const wordScore = scoreGermanMatch(wordOnly, best.text);
+
+        if (!res.isFinal) {
+          feedbackEl.innerHTML = `Hearing: <i>${best.text}</i>`;
+          return;
+        }
+        settled = true;
+        btn.classList.remove('listening');
+        btn.textContent = '🗣️ Speak & Check';
+
+        if (best.pct >= 75) {
+          const prev = PROGRESS.reps[key] || 0;
+          PROGRESS.reps[key] = Math.min(5, prev + 1);
+          await saveProgress();
+          updateRepBadge(el, PROGRESS.reps[key]);
+          feedbackEl.innerHTML = `✅ <b>Match ${best.pct}%!</b> (${PROGRESS.reps[key]}/5) — Heard: "<i>${best.text}</i>"<br>${best.html}`;
+        } else if (item.example_de && wordScore.pct === 100) {
+          feedbackEl.innerHTML = `🟡 Heard word "<i>${best.text}</i>" (${best.pct}% of full sentence). Say the <b>full sentence</b> for muscle memory!<br>${best.html}`;
+        } else {
+          feedbackEl.innerHTML = `❌ <b>${best.pct}% match</b> — Heard: "<i>${best.text}</i>". Try again!<br>${best.html}`;
+        }
+      };
+
+      rec.onerror = (e) => {
+        btn.classList.remove('listening');
+        btn.textContent = '🗣️ Speak & Check';
+        feedbackEl.innerHTML = `<span style="color:#fca5a5;">Mic/Speech error (${e.error}). Ensure you're in Chrome with mic allowed.</span>`;
+      };
+
+      rec.onend = () => {
+        btn.classList.remove('listening');
+        btn.textContent = '🗣️ Speak & Check';
+        if (!settled && feedbackEl.textContent.includes('Speak now')) {
+          feedbackEl.innerHTML = `<span style="color:var(--muted);">No speech detected — click 🗣️ Speak &amp; Check and speak clearly.</span>`;
+        }
+        activeRecognition = null;
+      };
+
+      rec.start();
+    }
+
+    function createWordCard(item, keyPrefix) {
+      const key = `${keyPrefix}:${item.word}`;
+      const reps = PROGRESS.reps[key] || 0;
+      const el = document.createElement('div');
+      el.className = 'word-card';
+      el.innerHTML = `
+        <div class="word-head">
+          <div class="word-title">${formatTitle(item)}</div>
+          <span class="rep-badge">Reps: 0/5</span>
+        </div>
+        <div class="trans">${item.translation}</div>
+        ${item.example_de ? `<div class="ex-box"><div class="ex-de"><b>${item.example_de}</b></div><div class="ex-en">${item.example_en || ''}</div></div>` : ''}
+        <div class="speech-box">Click <b>🗣️ Speak &amp; Check</b> and say the German sentence aloud.</div>
+        <div class="actions">
+          <button class="btn primary act-word">▶ Word</button>
+          ${item.example_audio ? '<button class="btn primary act-ex">▶ Sentence</button>' : ''}
+          <button class="btn green act-shadow">🔁 Shadow</button>
+          <button class="btn speak act-speak">🗣️ Speak &amp; Check</button>
+          <button class="btn act-peek" style="display:none;">👁️ Peek</button>
+          <button class="btn rec act-rec">🎤 Record Mirror</button>
+          <button class="btn act-playme" disabled>▶ My Voice</button>
+          <button class="btn act-cmp" disabled>⚡ A/B Compare</button>
+        </div>
+      `;
+      updateRepBadge(el, reps);
+      el.querySelector('.act-word').onclick = () => playFile(item.word_audio, SPEED, item.article ? `${item.article} ${item.word}` : item.word);
+      const exBtn = el.querySelector('.act-ex');
+      if (exBtn) exBtn.onclick = () => playFile(item.example_audio, SPEED, item.example_de);
+      el.querySelector('.act-shadow').onclick = () => shadowCard(item, el);
+      const speakBtn = el.querySelector('.act-speak');
+      const feedbackEl = el.querySelector('.speech-box');
+      speakBtn.onclick = () => startSpeechCheck(item, key, el, speakBtn, feedbackEl);
+      const peekBtn = el.querySelector('.act-peek');
+      peekBtn.onclick = () => {
+        el.querySelector('.word-title')?.classList.toggle('blurred');
+        el.querySelector('.ex-de')?.classList.toggle('blurred');
+      };
+      const recBtn = el.querySelector('.act-rec');
+      const playMeBtn = el.querySelector('.act-playme');
+      const cmpBtn = el.querySelector('.act-cmp');
+      recBtn.onclick = () => toggleRecord(key, recBtn, playMeBtn, cmpBtn);
+      playMeBtn.onclick = () => playRecorded(key);
+      cmpBtn.onclick = async () => {
+        await playFile(item.example_audio || item.word_audio, SPEED, item.example_de || item.word);
+        await sleep(300);
+        await playRecorded(key);
+      };
+      return el;
+    }
+
+    function renderStatsBar() {
+      const masteredCount = Object.values(PROGRESS.reps || {}).filter(v => v >= 5).length;
+      const inProgress = Object.values(PROGRESS.reps || {}).filter(v => v > 0 && v < 5).length;
+      const dictCount = PROGRESS.dictation_correct || 0;
+      const st = TODAY?.state || {};
+      const dateStr = TODAY?.server_date || st.last_verified_date || '2026-12-09';
+      document.getElementById('headerSub').textContent =
+        `${dateStr} · ${st.current_mode || 'A1_FOUNDATION'} · Playlist ${st.playlist_a1_progress || '0 / 65'} · Anki ${st.anki_a1_words || '0 / 650'}`;
+      document.getElementById('liveStatsBar').innerHTML = `
+        <span class="status-pill ok">✅ Spoken 5/5: ${masteredCount}</span>
+        <span class="status-pill">🔥 Practicing (1–4/5): ${inProgress}</span>
+        <span class="status-pill ok">✍️ Dictations Solved: ${dictCount}</span>
+        <span class="status-pill">🎬 Next: ${TODAY?.next_lessons?.[0] ? 'L' + String(TODAY.next_lessons[0].num).padStart(2, '0') : 'Done'}</span>
+        <span class="status-pill">${SpeechRec ? '🎙️ Speech Check Ready (Chrome)' : '⚠️ Open in Chrome for Speech Check'}</span>
+      `;
+      document.getElementById('dictScorePill').textContent = `Solved: ${dictCount}`;
+      renderCoreChecklist(dateStr);
+    }
+
+    function renderCoreChecklist(dateStr) {
+      const strip = document.getElementById('coreStrip');
+      if (!PROGRESS.daily_checklist) PROGRESS.daily_checklist = {};
+      if (!PROGRESS.daily_checklist[dateStr]) PROGRESS.daily_checklist[dateStr] = {};
+      const dayMap = PROGRESS.daily_checklist[dateStr];
+      const tasks = [
+        { id: 'anki', label: 'Anki FSRS (aloud)' },
+        { id: 'shadow', label: '5+ Shadow Cards (5/5)' },
+        { id: 'dictation', label: '5 Audio Dictations' },
+        { id: 'solo', label: '60s Selbstgespräch' },
+        { id: 'video', label: 'Video(s) per mood (0–3)' }
+      ];
+      strip.innerHTML = `<b>Today's Core Floor (${dateStr}):</b> `;
+      tasks.forEach(t => {
+        const done = !!dayMap[t.id];
+        const btn = document.createElement('button');
+        btn.className = 'core-item' + (done ? ' checked' : '');
+        btn.textContent = (done ? '☑ ' : '☐ ') + t.label;
+        btn.onclick = async () => {
+          dayMap[t.id] = !dayMap[t.id];
+          await saveProgress();
+        };
+        strip.appendChild(btn);
+      });
+    }
+
+    function renderBootcamp() {
+      const pv = document.getElementById('pronVideos');
+      pv.innerHTML = CURRICULUM.videos.pronunciation.map(v => `
+        <div class="video-card">
+          <span class="tag">${v.tag}</span>
+          <div><b>${v.title}</b></div>
+          <a class="btn primary" href="${v.url}" target="_blank" rel="noopener">▶ Watch in Chrome</a>
+        </div>
+      `).join('');
+
+      const sg = document.getElementById('soundGroups');
+      sg.innerHTML = '';
+      CURRICULUM.sound_bootcamp.forEach(group => {
+        const block = document.createElement('div');
+        block.className = 'group-block';
+        block.innerHTML = `<h3>${group.title}</h3><p class="group-rule">${group.rule}</p>`;
+        const grid = document.createElement('div');
+        grid.className = 'cards-grid';
+        group.words.forEach(w => grid.appendChild(createWordCard(w, group.id)));
+        block.appendChild(grid);
+        sg.appendChild(block);
+      });
+    }
+
+    function renderL15() {
+      const grid = document.getElementById('l15Grid');
+      grid.innerHTML = '';
+      CURRICULUM.l1_15_words.forEach(w => grid.appendChild(createWordCard(w, 'l15')));
+
+      const cg = document.getElementById('chunksGrid');
+      cg.innerHTML = '';
+      (TODAY?.chunks || []).forEach((ch, idx) => {
+        const cleanDe = ch.german.replace(/\.\.\./g, '').trim();
+        const key = 'chunk:' + idx;
+        const card = document.createElement('div');
+        card.className = 'word-card';
+        card.innerHTML = `
+          <div class="word-head">
+            <div class="word-title">${ch.german}</div>
+            <span class="rep-badge">Reps: 0/5</span>
+          </div>
+          <div class="trans">${ch.english}</div>
+          <div class="ex-box"><div class="ex-en">${ch.note}</div></div>
+          <div class="speech-box">Click <b>🗣️ Speak &amp; Check</b> and say this survival chunk aloud!</div>
+          <div class="actions">
+            <button class="btn speak act-speak">🗣️ Speak &amp; Check</button>
+            <button class="btn act-peek" style="display:none;">👁️ Peek</button>
+          </div>
+        `;
+        updateRepBadge(card, PROGRESS.reps[key] || 0);
+        const speakBtn = card.querySelector('.act-speak');
+        const fb = card.querySelector('.speech-box');
+        speakBtn.onclick = () => startSpeechCheck({ word: cleanDe, example_de: cleanDe, article: '' }, key, card, speakBtn, fb);
+        card.querySelector('.act-peek').onclick = () => card.querySelector('.word-title')?.classList.toggle('blurred');
+        cg.appendChild(card);
+      });
+    }
+
+    function renderVideosAndPlaylist() {
+      const tv = document.getElementById('todayVideos');
+      const nextLessons = (TODAY?.next_lessons?.length ? TODAY.next_lessons : CURRICULUM.videos.playlist.slice(0, 3));
+      const checked = new Set(TODAY?.checked_lessons || []);
+
+      tv.innerHTML = '';
+      nextLessons.forEach(v => {
+        const url = v.url || CURRICULUM.videos.playlist.find(x => x.num === v.num)?.url || '';
+        const isDone = checked.has(v.num);
+        const el = document.createElement('div');
+        el.className = 'video-card';
+        el.innerHTML = `
+          <span class="tag ${isDone ? 'done' : 'gold'}">${isDone ? '✓ Completed' : `Up Next: L${v.num}`}</span>
+          <div><b>L${v.num}: ${v.title}</b></div>
+          <div class="actions">
+            <a class="btn primary" href="${url}" target="_blank" rel="noopener">▶ Watch in Chrome</a>
+            <button class="btn green act-mark">${isDone ? '✓ Completed' : '✓ Mark Completed'}</button>
+          </div>
+        `;
+        el.querySelector('.act-mark').onclick = () => toggleSyllabusLesson(v.num, !isDone);
+        tv.appendChild(el);
+      });
+
+      const tbody = document.getElementById('playlistBody');
+      tbody.innerHTML = '';
+      CURRICULUM.videos.playlist.forEach(v => {
+        const tr = document.createElement('tr');
+        const isDone = checked.has(v.num);
+        tr.innerHTML = `
+          <td><b>L${String(v.num).padStart(2, '0')}</b></td>
+          <td>${v.title}</td>
+          <td>${v.block}</td>
+          <td><a class="btn primary" href="${v.url}" target="_blank" rel="noopener">▶ Watch in Chrome</a></td>
+          <td><button class="btn ${isDone ? 'green' : ''} act-sync">${isDone ? '✓ Done' : 'Mark Done'}</button></td>
+        `;
+        tr.querySelector('.act-sync').onclick = () => toggleSyllabusLesson(v.num, !isDone);
+        tbody.appendChild(tr);
+      });
+    }
+
+    function renderVocabPage() {
+      const q = document.getElementById('vocabSearch').value.trim().toLowerCase();
+      const ch = document.getElementById('chapterFilter').value;
+      const filtered = VOCAB.filter(v => {
+        const matchQ = !q || v.word.toLowerCase().includes(q) || v.translation.toLowerCase().includes(q) || v.example_de.toLowerCase().includes(q);
+        const matchCh = ch === 'all' || String(v.chapter) === ch;
+        return matchQ && matchCh;
+      });
+      document.getElementById('vocabCount').textContent = filtered.length;
+      const maxPage = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+      if (currentPage > maxPage) currentPage = maxPage;
+      document.getElementById('pageLabel').textContent = `Page ${currentPage} / ${maxPage}`;
+      const slice = filtered.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE);
+      const grid = document.getElementById('vocabGrid');
+      grid.innerHTML = '';
+      slice.forEach(w => grid.appendChild(createWordCard(w, 'vocab')));
+    }
+
+    function renderSoloPrompts() {
+      const container = document.getElementById('soloPrompts');
+      container.innerHTML = '';
+      CURRICULUM.selbstgespraech.forEach(p => {
+        const block = document.createElement('div');
+        block.className = 'group-block';
+        let seconds = 60;
+        let interval = null;
+        let soloRec = null;
+        const key = 'solo:' + p.id;
+        block.innerHTML = `
+          <span class="tag">${p.level}</span>
+          <h3 style="margin-top:8px;">${p.title}</h3>
+          <p class="group-rule">${p.goal}</p>
+          <ul class="starter-list">${p.starters.map(s => `<li>${s}</li>`).join('')}</ul>
+          <div class="timer-box">01:00</div>
+          <div class="speech-box solo-transcript" style="margin-bottom:10px;">Live German transcript will appear here as you speak (in Chrome)...</div>
+          <div class="actions">
+            <button class="btn rec act-start">🎤 Start 60s + Transcribe</button>
+            <button class="btn act-stop" disabled>⏹ Stop</button>
+            <button class="btn primary act-play" disabled>▶ Replay Audio</button>
+          </div>
+          <div style="margin-top:12px;">
+            <small style="color:var(--muted);">Quick native sound check:</small>
+            <div class="actions ref-words" style="margin-top:6px;"></div>
+          </div>
+        `;
+        const timerEl = block.querySelector('.timer-box');
+        const transcriptEl = block.querySelector('.solo-transcript');
+        const startBtn = block.querySelector('.act-start');
+        const stopBtn = block.querySelector('.act-stop');
+        const playBtn = block.querySelector('.act-play');
+        const refBox = block.querySelector('.ref-words');
+
+        p.reference_words.forEach(rw => {
+          const b = document.createElement('button');
+          b.className = 'btn';
+          b.textContent = `🔊 ${rw.word}`;
+          b.onclick = () => playFile(rw.word_audio, SPEED, rw.word);
+          refBox.appendChild(b);
+        });
+
+        function updateTimer() {
+          const m = String(Math.floor(seconds / 60)).padStart(2, '0');
+          const s = String(seconds % 60).padStart(2, '0');
+          timerEl.textContent = `${m}:${s}`;
+        }
+
+        startBtn.onclick = async () => {
+          seconds = 60;
+          updateTimer();
+          let finalTranscript = '';
+          if (SpeechRec) {
+            soloRec = new SpeechRec();
+            soloRec.lang = 'de-DE';
+            soloRec.continuous = true;
+            soloRec.interimResults = true;
+            soloRec.onresult = (ev) => {
+              let interim = '';
+              finalTranscript = '';
+              for (let i = 0; i < ev.results.length; i++) {
+                if (ev.results[i].isFinal) finalTranscript += ev.results[i][0].transcript + ' ';
+                else interim += ev.results[i][0].transcript;
+              }
+              transcriptEl.innerHTML = `<b>Spoken German:</b> ${finalTranscript}<span style="color:var(--muted);">${interim}</span>`;
+            };
+            try { soloRec.start(); } catch {}
+          }
+          await toggleRecord(key, startBtn, playBtn, null, '🎤 Start 60s + Transcribe');
+          stopBtn.disabled = false;
+          startBtn.disabled = true;
+          clearInterval(interval);
+          interval = setInterval(() => {
+            seconds--;
+            updateTimer();
+            if (seconds <= 0) { clearInterval(interval); stopBtn.click(); }
+          }, 1000);
+        };
+
+        stopBtn.onclick = () => {
+          clearInterval(interval);
+          if (soloRec) { try { soloRec.stop(); } catch {} soloRec = null; }
+          if (micStore[key]?.recording) {
+            micStore[key].recorder.stop();
+            micStore[key].recording = false;
+          }
+          startBtn.classList.remove('recording');
+          startBtn.textContent = '🎤 Start 60s + Transcribe';
+          startBtn.disabled = false;
+          stopBtn.disabled = true;
+        };
+
+        playBtn.onclick = () => playRecorded(key);
+        container.appendChild(block);
+      });
+    }
+
+    function pickNextDictation() {
+      const mode = document.getElementById('dictPool').value;
+      let pool = VOCAB;
+      if (mode === 'ch1_3') pool = VOCAB.filter(v => v.chapter >= 1 && v.chapter <= 3);
+      if (mode === 'sentences') pool = VOCAB.filter(v => v.example_audio && v.example_de);
+      dictCurrent = pool[Math.floor(Math.random() * pool.length)];
+      const isSentence = (mode === 'sentences');
+      document.getElementById('dictHint').innerHTML = isSentence
+        ? `<b>Hint (Sentence):</b> ${dictCurrent.example_en}`
+        : `<b>Hint (Word):</b> ${dictCurrent.translation}${dictCurrent.article ? ` <i>(${dictCurrent.article === 'der' ? '🔵 der' : dictCurrent.article === 'die' ? '🔴 die' : '🟢 das'} + noun!)</i>` : ''}`;
+      document.getElementById('dictInput').value = '';
+      document.getElementById('dictFeedback').innerHTML = 'Listen carefully and type the exact German...';
+      document.getElementById('dictInput').focus();
+    }
+
+    function renderSpellingTab() {
+      const ag = document.getElementById('alphaGrid');
+      ag.innerHTML = (CURRICULUM.alphabet_traps || []).map(a => `
+        <div class="alpha-pill">
+          <b>${a.letter}</b> → <span style="color:#93c5fd;">"${a.sound}"</span><br>
+          <small style="color:var(--muted);">e.g. ${a.example}</small>
+        </div>
+      `).join('');
+
+      const bg = document.getElementById('buchGrid');
+      bg.innerHTML = '';
+      (CURRICULUM.buchstabieren || []).forEach((b, idx) => {
+        const card = document.createElement('div');
+        card.className = 'word-card';
+        card.innerHTML = `
+          <div class="word-head">
+            <div class="word-title">${b.word}</div>
+            <span class="tag">${b.hint}</span>
+          </div>
+          <div class="ex-box phon" style="display:none;"><b>Spoken German Letters:</b><br>${b.phonetic}</div>
+          <div class="actions">
+            <button class="btn primary act-show">🔊 Show Spoken Letters</button>
+          </div>
+        `;
+        card.querySelector('.act-show').onclick = () => {
+          const box = card.querySelector('.phon');
+          box.style.display = box.style.display === 'none' ? 'block' : 'none';
+        };
+        bg.appendChild(card);
+      });
+
+      pickNextDictation();
+    }
+
+    document.getElementById('dictPool').onchange = pickNextDictation;
+    document.getElementById('dictNextBtn').onclick = () => { pickNextDictation(); document.getElementById('dictPlayBtn').click(); };
+    document.getElementById('dictPlayBtn').onclick = () => {
+      if (!dictCurrent) return;
+      const mode = document.getElementById('dictPool').value;
+      playFile(mode === 'sentences' ? dictCurrent.example_audio : dictCurrent.word_audio, SPEED, mode === 'sentences' ? dictCurrent.example_de : dictCurrent.word);
+    };
+    document.getElementById('dictSlowBtn').onclick = () => {
+      if (!dictCurrent) return;
+      const mode = document.getElementById('dictPool').value;
+      playFile(mode === 'sentences' ? dictCurrent.example_audio : dictCurrent.word_audio, 0.7, mode === 'sentences' ? dictCurrent.example_de : dictCurrent.word);
+    };
+    document.querySelectorAll('.umlaut-btn').forEach(b => {
+      b.onclick = () => {
+        const inp = document.getElementById('dictInput');
+        inp.value += b.dataset.ch;
+        inp.focus();
+      };
+    });
+    document.getElementById('dictCheckBtn').onclick = async () => {
+      if (!dictCurrent) return;
+      const mode = document.getElementById('dictPool').value;
+      const expected = (mode === 'sentences' ? dictCurrent.example_de : dictCurrent.word).trim();
+      const typed = document.getElementById('dictInput').value.trim();
+      const fb = document.getElementById('dictFeedback');
+      const norm = s => s.replace(/[.,!?]/g, '').trim();
+      if (norm(typed) === norm(expected)) {
+        PROGRESS.dictation_correct = (PROGRESS.dictation_correct || 0) + 1;
+        await saveProgress();
+        fb.innerHTML = `✅ <b>Exact Spelling Match!</b> — ${formatTitle(dictCurrent)}<br><small>${dictCurrent.example_de || ''}</small>`;
+      } else if (norm(typed).toLowerCase() === norm(expected).toLowerCase()) {
+        fb.innerHTML = `🟡 <b>Close — Capitalization Trap!</b> Remember ALL German nouns start with a Capital letter:<br>Expected: <b>${expected}</b> (You typed: <i>${typed}</i>)`;
+      } else {
+        fb.innerHTML = `❌ <b>Check Umlauts/Spelling:</b><br>Expected: <b>${expected}</b> (${formatTitle(dictCurrent)})<br>You typed: <i>${typed || '(empty)'}</i>`;
+      }
+    };
+    document.getElementById('dictRevealBtn').onclick = () => {
+      if (!dictCurrent) return;
+      const mode = document.getElementById('dictPool').value;
+      const expected = mode === 'sentences' ? dictCurrent.example_de : dictCurrent.word;
+      document.getElementById('dictFeedback').innerHTML = `👁️ Answer: <b>${expected}</b> — ${formatTitle(dictCurrent)}`;
+    };
+    document.getElementById('dictInput').addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') document.getElementById('dictCheckBtn').click();
+    });
+
+    document.getElementById('openStudioChromeBtn').onclick = () => openInChrome('http://127.0.0.1:8765/');
+
+    document.querySelectorAll('.speed-btn').forEach(btn => {
+      btn.onclick = () => {
+        document.querySelectorAll('.speed-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        SPEED = parseFloat(btn.dataset.speed);
+      };
+    });
+
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.onclick = () => {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+      };
+    });
+
+    document.getElementById('playL15SessionBtn').onclick = async () => {
+      sessionAbort = false;
+      const cards = document.getElementById('l15Grid').children;
+      const prog = document.getElementById('sessionProgress');
+      for (let i = 0; i < CURRICULUM.l1_15_words.length; i++) {
+        if (sessionAbort) break;
+        prog.textContent = `Shadowing ${i + 1} / ${CURRICULUM.l1_15_words.length}: ${CURRICULUM.l1_15_words[i].word}`;
+        cards[i].scrollIntoView({ behavior: 'smooth', block: 'center' });
+        await shadowCard(CURRICULUM.l1_15_words[i], cards[i]);
+      }
+      prog.textContent = sessionAbort ? 'Stopped' : 'Completed 40 / 40!';
+    };
+    document.getElementById('stopSessionBtn').onclick = () => {
+      sessionAbort = true;
+      if (currentAudio) currentAudio.pause();
+    };
+
+    document.getElementById('shuffleL15Btn').onclick = () => {
+      const box = document.getElementById('shuffleArea');
+      box.style.display = 'block';
+      const pool = [...CURRICULUM.l1_15_words].sort(() => Math.random() - 0.5).slice(0, 5);
+      box.innerHTML = `<h3>🔀 Blind Recall Sprint (German Hidden — Retrieve Cold!)</h3><p class="group-rule">Speak each English meaning in German from memory using <b>🗣️ Speak &amp; Check</b>.</p><div class="cards-grid"></div>`;
+      const g = box.querySelector('.cards-grid');
+      pool.forEach(w => {
+        const card = createWordCard(w, 'l15');
+        card.querySelector('.word-title')?.classList.add('blurred');
+        card.querySelector('.ex-de')?.classList.add('blurred');
+        card.querySelector('.act-peek').style.display = 'inline-flex';
+        g.appendChild(card);
+      });
+    };
+
+    document.getElementById('vocabSearch').oninput = () => { currentPage = 1; renderVocabPage(); };
+    document.getElementById('chapterFilter').onchange = () => { currentPage = 1; renderVocabPage(); };
+    document.getElementById('prevPage').onclick = () => { if (currentPage > 1) { currentPage--; renderVocabPage(); } };
+    document.getElementById('nextPage').onclick = () => { currentPage++; renderVocabPage(); };
+
+    function renderCourseMap() {
+      if (!COURSE_MAP) return;
+      document.getElementById('courseMapIntro').textContent = COURSE_MAP.philosophy;
+      const root = document.getElementById('courseMapModules');
+      root.innerHTML = '';
+      const checked = new Set(TODAY?.checked_lessons || []);
+
+      COURSE_MAP.modules.forEach(mod => {
+        const doneInMod = mod.lessons.filter(l => checked.has(l.num)).length;
+        const block = document.createElement('div');
+        block.className = 'group-block';
+        block.innerHTML = `
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px;">
+            <h3>${mod.name}</h3>
+            <span class="tag ${doneInMod === mod.lessons.length ? 'done' : ''}">${doneInMod} / ${mod.lessons.length} Lessons Done</span>
+          </div>
+          <p class="group-rule">${mod.goal}</p>
+          <div class="actions" style="margin-bottom: 12px;">
+            ${mod.shadowing_video ? `<a class="btn green" href="${mod.shadowing_video.url}" target="_blank" rel="noopener">🎧 Shadowing / Native Video: ${mod.shadowing_video.title}</a>` : ''}
+            ${mod.extra_video ? `<a class="btn primary" href="${mod.extra_video.url}" target="_blank" rel="noopener">📺 Extra Guide: ${mod.extra_video.title}</a>` : ''}
+          </div>
+          <div class="cards-grid mod-lessons"></div>
+        `;
+        const grid = block.querySelector('.mod-lessons');
+        mod.lessons.forEach(l => {
+          const isDone = checked.has(l.num);
+          const card = document.createElement('div');
+          card.className = 'word-card' + (isDone ? ' mastered' : '');
+          card.innerHTML = `
+            <div class="word-head">
+              <div class="word-title" style="font-size:1rem;">${l.title}</div>
+              <span class="rep-badge ${isDone ? 'done' : ''}">${isDone ? '✓ Done' : 'Pending'}</span>
+            </div>
+            <ul class="starter-list" style="margin:4px 0; font-size:0.84rem; padding-left:18px;">
+              ${l.subtopics.map(st => `<li>${st}</li>`).join('')}
+            </ul>
+            <div class="ex-box"><b>Rule:</b> ${l.key_rule}</div>
+            <div class="ex-en"><b>Practice:</b> ${l.practice_target}</div>
+            <div class="actions">
+              <a class="btn primary" href="${l.url}" target="_blank" rel="noopener">▶ Watch in Chrome</a>
+              <button class="btn ${isDone ? 'green' : ''} act-chk">${isDone ? '✓ Completed' : '✓ Mark Completed'}</button>
+            </div>
+          `;
+          card.querySelector('.act-chk').onclick = () => toggleSyllabusLesson(l.num, !isDone);
+          grid.appendChild(card);
+        });
+        root.appendChild(block);
+      });
+    }
+
+    async function init() {
+      if (!SpeechRec) {
+        document.getElementById('speechWarning').style.display = 'flex';
+      }
+      if (!IS_LOCAL) {
+        const chromeBtn = document.getElementById('openStudioChromeBtn');
+        chromeBtn.textContent = '☁️ GitHub Pages Live Mode';
+        chromeBtn.classList.remove('primary');
+        chromeBtn.onclick = () => alert('Running live on the web! Your spoken reps, dictations, and checkboxes auto-save in this browser.');
+      }
+
+      const [cRes, cmRes, vRes] = await Promise.all([
+        fetch('./data/curriculum.json'),
+        fetch('./data/course_map.json'),
+        fetch('./data/vocab.json')
+      ]);
+      CURRICULUM = await cRes.json();
+      COURSE_MAP = await cmRes.json();
+      VOCAB = await vRes.json();
+
+      if (IS_LOCAL) {
+        try { TODAY = await (await fetch('./api/today')).json(); } catch {}
+        try { PROGRESS = await (await fetch('./api/progress')).json(); } catch {}
+      }
+      if (!TODAY) {
+        TODAY = await (await fetch('./data/today_snapshot.json')).json();
+      }
+      if (!PROGRESS || (!IS_LOCAL && localStorage.getItem(LS_KEY))) {
+        try {
+          const saved = localStorage.getItem(LS_KEY);
+          if (saved) PROGRESS = JSON.parse(saved);
+        } catch {}
+      }
+      if (!PROGRESS) PROGRESS = {};
+      if (!PROGRESS.reps) PROGRESS.reps = {};
+      if (!PROGRESS.videos_watched) PROGRESS.videos_watched = {};
+      if (!PROGRESS.daily_checklist) PROGRESS.daily_checklist = {};
+      if (!IS_LOCAL && Array.isArray(PROGRESS.checked_lessons)) {
+        TODAY.checked_lessons = PROGRESS.checked_lessons;
+        recomputeStaticToday();
+      }
+
+      renderStatsBar();
+      renderCourseMap();
+      renderBootcamp();
+      renderL15();
+      renderVideosAndPlaylist();
+      renderVocabPage();
+      renderSoloPrompts();
+      renderSpellingTab();
+    }
+    init();
+  </script>
+</body>
+</html>

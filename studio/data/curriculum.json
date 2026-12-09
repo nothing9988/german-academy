@@ -1,0 +1,1622 @@
+{
+  "sound_bootcamp": [
+    {
+      "id": "ch-ich-ach",
+      "title": "1. The Two 'CH' Sounds (Ich-Laut vs. Ach-Laut)",
+      "rule": "After e, i, ä, ö, ü -> soft forward hiss like a cat ('ich'). After a, o, u, au -> deep throat friction ('Buch', 'auch').",
+      "words": [
+        {
+          "word": "ich",
+          "article": "",
+          "plural": "",
+          "translation": "I",
+          "example_de": "Ich trinke morgens Tee.",
+          "example_en": "I drink tea in the morning.",
+          "word_audio": "kd_ich-052a3a0a.mp3",
+          "example_audio": "kd_ich-example-f95e7fb9.mp3"
+        },
+        {
+          "word": "sprechen",
+          "article": "",
+          "plural": "",
+          "translation": "to speak, talk",
+          "example_de": "Ich spreche mit Anna über die Arbeit.",
+          "example_en": "I talk with Anna about work.",
+          "word_audio": "kd_sprechen-17e9ed79.mp3",
+          "example_audio": "kd_sprechen-example-987daeff.mp3"
+        },
+        {
+          "word": "Buch",
+          "article": "das",
+          "plural": "Bücher",
+          "translation": "book",
+          "example_de": "Ich lese ein Buch im Zug.",
+          "example_en": "I’m reading a book on the train.",
+          "word_audio": "kd_buch-singular-293b1ae9.mp3",
+          "example_audio": "kd_buch-example-c98867c6.mp3"
+        },
+        {
+          "word": "auch",
+          "article": "",
+          "plural": "",
+          "translation": "also, too",
+          "example_de": "Ich komme auch zum Essen.",
+          "example_en": "I’m coming to dinner too.",
+          "word_audio": "kd_auch-d146cdd9.mp3",
+          "example_audio": "kd_auch-example-a67ae8bf.mp3"
+        },
+        {
+          "word": "acht",
+          "article": "",
+          "plural": "",
+          "translation": "eight",
+          "example_de": "Ich kaufe acht Brötchen.",
+          "example_en": "I’m buying eight rolls.",
+          "word_audio": "kd_acht-9a6ff129.mp3",
+          "example_audio": "kd_acht-example-ef934a8c.mp3"
+        }
+      ]
+    },
+    {
+      "id": "umlauts",
+      "title": "2. Rounded Umlauts (ä / ö / ü)",
+      "rule": "For 'ö': shape tongue for 'e' and round lips like 'o'. For 'ü': shape tongue for 'ee' and pucker lips tightly like whistling!",
+      "words": [
+        {
+          "word": "schön",
+          "article": "",
+          "plural": "",
+          "translation": "beautiful, nice",
+          "example_de": "Wir sehen eine schöne Burg an der Mosel.",
+          "example_en": "We see a beautiful castle on the Moselle.",
+          "word_audio": "kd_schoen-c94c1a1e.mp3",
+          "example_audio": "kd_schoen-example-74cb98bc.mp3"
+        },
+        {
+          "word": "fünf",
+          "article": "",
+          "plural": "",
+          "translation": "five",
+          "example_de": "Ich kaufe fünf Brötchen.",
+          "example_en": "I buy five rolls.",
+          "word_audio": "kd_fuenf-3c6ff07e.mp3",
+          "example_audio": "kd_fuenf-example-a628efcb.mp3"
+        },
+        {
+          "word": "Brötchen",
+          "article": "das",
+          "plural": "Brötchen",
+          "translation": "roll, bun",
+          "example_de": "Ich kaufe zwei Brötchen beim Bäcker.",
+          "example_en": "I am buying two rolls at the bakery.",
+          "word_audio": "kd_broetchen-singular-6c7308f5.mp3",
+          "example_audio": "kd_broetchen-example-083ce757.mp3"
+        },
+        {
+          "word": "Mädchen",
+          "article": "das",
+          "plural": "Mädchen",
+          "translation": "girl",
+          "example_de": "Ich sehe das Mädchen im Park.",
+          "example_en": "I see the girl in the park.",
+          "word_audio": "kd_maedchen-singular-3b18ba0b.mp3",
+          "example_audio": "kd_maedchen-example-4e3864ed.mp3"
+        },
+        {
+          "word": "Bäckerei",
+          "article": "die",
+          "plural": "Bäckereien",
+          "translation": "bakery",
+          "example_de": "Ich kaufe Brot in der Bäckerei.",
+          "example_en": "I buy bread at the bakery.",
+          "word_audio": "kd_baeckerei-singular-87752dac.mp3",
+          "example_audio": "kd_baeckerei-example-913089bc.mp3"
+        }
+      ]
+    },
+    {
+      "id": "ei-vs-ie",
+      "title": "3. 'EI' vs. 'IE' (Always Pronounce the SECOND Letter!)",
+      "rule": "'ei' = 'eye' (drei, heißen). 'ie' = long 'ee' (vier, Bier, Sie). Look at the second vowel to hear the sound!",
+      "words": [
+        {
+          "word": "drei",
+          "article": "",
+          "plural": "",
+          "translation": "three",
+          "example_de": "Ich kaufe drei Brötchen.",
+          "example_en": "I'm buying three rolls.",
+          "word_audio": "kd_drei-bb1f8a3c.mp3",
+          "example_audio": "kd_drei-example-e2ee83c2.mp3"
+        },
+        {
+          "word": "heißen",
+          "article": "",
+          "plural": "",
+          "translation": "to be called",
+          "example_de": "Ich heiße Anna.",
+          "example_en": "My name is Anna.",
+          "word_audio": "kd_heissen-028b660c.mp3",
+          "example_audio": "kd_heissen-example-cb1105e2.mp3"
+        },
+        {
+          "word": "vier",
+          "article": "",
+          "plural": "",
+          "translation": "four",
+          "example_de": "Ich kaufe vier Brötchen.",
+          "example_en": "I’m buying four rolls.",
+          "word_audio": "kd_vier-2adee933.mp3",
+          "example_audio": "kd_vier-example-10686f66.mp3"
+        },
+        {
+          "word": "Bier",
+          "article": "das",
+          "plural": "Biere",
+          "translation": "beer",
+          "example_de": "Mein Vater trinkt ein Bier zum Abendessen.",
+          "example_en": "My father drinks a beer with dinner.",
+          "word_audio": "kd_bier-singular-96de5649.mp3",
+          "example_audio": "kd_bier-example-36eb1eb4.mp3"
+        },
+        {
+          "word": "sie",
+          "article": "",
+          "plural": "",
+          "translation": "she, they",
+          "example_de": "Sie kommt heute mit dem Bus.",
+          "example_en": "She is coming by bus today.",
+          "word_audio": "kd_sie-bf1ed30d.mp3",
+          "example_audio": "kd_sie-example-02792e25.mp3"
+        }
+      ]
+    },
+    {
+      "id": "z-sp-st",
+      "title": "4. Sharp 'Z' (/ts/) & 'SP / ST' (/shp, sht/)",
+      "rule": "German 'z' NEVER buzzes like English 'zoo' — it is always crisp 'ts' (like 'cats'). 'sp/st' at the start of a syllable sound like 'shp/sht'.",
+      "words": [
+        {
+          "word": "Zug",
+          "article": "der",
+          "plural": "Züge",
+          "translation": "train, pull, attraction",
+          "example_de": "Ich nehme den Zug nach Berlin.",
+          "example_en": "I’m taking the train to Berlin.",
+          "word_audio": "kd_zug-singular-48879ecc.mp3",
+          "example_audio": "kd_zug-example-9b149d2d.mp3"
+        },
+        {
+          "word": "zwanzig",
+          "article": "",
+          "plural": "",
+          "translation": "twenty",
+          "example_de": "Der Bus kommt um zwanzig Uhr.",
+          "example_en": "The bus comes at eight p.m.",
+          "word_audio": "kd_zwanzig-98b5b983.mp3",
+          "example_audio": "kd_zwanzig-example-15141538.mp3"
+        },
+        {
+          "word": "Zeit",
+          "article": "die",
+          "plural": "Zeiten",
+          "translation": "time, period",
+          "example_de": "Ich habe heute keine Zeit.",
+          "example_en": "I don’t have time today.",
+          "word_audio": "kd_zeit-singular-a7f6ee94.mp3",
+          "example_audio": "kd_zeit-example-df917722.mp3"
+        },
+        {
+          "word": "sprechen",
+          "article": "",
+          "plural": "",
+          "translation": "to speak, talk",
+          "example_de": "Ich spreche mit Anna über die Arbeit.",
+          "example_en": "I talk with Anna about work.",
+          "word_audio": "kd_sprechen-17e9ed79.mp3",
+          "example_audio": "kd_sprechen-example-987daeff.mp3"
+        },
+        {
+          "word": "Straße",
+          "article": "die",
+          "plural": "Straßen",
+          "translation": "street",
+          "example_de": "Ich gehe über die Straße.",
+          "example_en": "I cross the street.",
+          "word_audio": "kd_strasse-singular-1c085305.mp3",
+          "example_audio": "kd_strasse-example-5bffc96a.mp3"
+        }
+      ]
+    },
+    {
+      "id": "v-vs-w",
+      "title": "5. 'V' (= English F) vs. 'W' (= English V)",
+      "rule": "German 'V' usually sounds like English 'F' (Vater, vier). German 'W' always sounds like English 'V' (Wasser, wohnen, wie).",
+      "words": [
+        {
+          "word": "Vater",
+          "article": "der",
+          "plural": "Väter",
+          "translation": "father",
+          "example_de": "Ich helfe meinem Vater.",
+          "example_en": "I help my father.",
+          "word_audio": "kd_vater-singular-dfca7a69.mp3",
+          "example_audio": "kd_vater-example-65e07394.mp3"
+        },
+        {
+          "word": "vier",
+          "article": "",
+          "plural": "",
+          "translation": "four",
+          "example_de": "Ich kaufe vier Brötchen.",
+          "example_en": "I’m buying four rolls.",
+          "word_audio": "kd_vier-2adee933.mp3",
+          "example_audio": "kd_vier-example-10686f66.mp3"
+        },
+        {
+          "word": "Wasser",
+          "article": "das",
+          "plural": "Wasser",
+          "translation": "water",
+          "example_de": "Ich trinke Wasser zum Essen.",
+          "example_en": "I drink water with my meal.",
+          "word_audio": "kd_wasser-singular-3fd329e3.mp3",
+          "example_audio": "kd_wasser-example-33cd4e8e.mp3"
+        },
+        {
+          "word": "wohnen",
+          "article": "",
+          "plural": "",
+          "translation": "to live, to reside",
+          "example_de": "Wir wohnen in Berlin.",
+          "example_en": "We live in Berlin.",
+          "word_audio": "kd_wohnen-9efed457.mp3",
+          "example_audio": "kd_wohnen-example-aade9bd3.mp3"
+        },
+        {
+          "word": "wie",
+          "article": "",
+          "plural": "",
+          "translation": "how",
+          "example_de": "Wie komme ich zum Bahnhof?",
+          "example_en": "How do I get to the train station?",
+          "word_audio": "kd_wie-d634d1ba.mp3",
+          "example_audio": "kd_wie-example-e9c44a80.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sz-sch",
+      "title": "6. Eszett 'ß' (Sharp S) & 'SCH' (/sh/)",
+      "rule": "'ß' is always a voiceless sharp 'ss' after a long vowel (Straße, groß). 'sch' sounds like English 'sh' (schön, Entschuldigung).",
+      "words": [
+        {
+          "word": "Straße",
+          "article": "die",
+          "plural": "Straßen",
+          "translation": "street",
+          "example_de": "Ich gehe über die Straße.",
+          "example_en": "I cross the street.",
+          "word_audio": "kd_strasse-singular-1c085305.mp3",
+          "example_audio": "kd_strasse-example-5bffc96a.mp3"
+        },
+        {
+          "word": "groß",
+          "article": "",
+          "plural": "",
+          "translation": "big, large",
+          "example_de": "Wir besichtigen ein großes Schloss.",
+          "example_en": "We are visiting a big castle.",
+          "word_audio": "kd_gross-8a5662a7.mp3",
+          "example_audio": "kd_gross-example-f8a2b62d.mp3"
+        },
+        {
+          "word": "heißen",
+          "article": "",
+          "plural": "",
+          "translation": "to be called",
+          "example_de": "Ich heiße Anna.",
+          "example_en": "My name is Anna.",
+          "word_audio": "kd_heissen-028b660c.mp3",
+          "example_audio": "kd_heissen-example-cb1105e2.mp3"
+        },
+        {
+          "word": "Entschuldigung",
+          "article": "die",
+          "plural": "Entschuldigungen",
+          "translation": "apology, excuse",
+          "example_de": "Ich sage Entschuldigung im Bus.",
+          "example_en": "I say sorry on the bus.",
+          "word_audio": "kd_entschuldigung-singular-e9b99e33.mp3",
+          "example_audio": "kd_entschuldigung-example-49fd16c6.mp3"
+        },
+        {
+          "word": "schön",
+          "article": "",
+          "plural": "",
+          "translation": "beautiful, nice",
+          "example_de": "Wir sehen eine schöne Burg an der Mosel.",
+          "example_en": "We see a beautiful castle on the Moselle.",
+          "word_audio": "kd_schoen-c94c1a1e.mp3",
+          "example_audio": "kd_schoen-example-74cb98bc.mp3"
+        }
+      ]
+    },
+    {
+      "id": "german-r",
+      "title": "7. German 'R' (Back Throat & Final '-er' = '-a')",
+      "rule": "At the start, 'r' is a soft gargle in the back (rot, Brot). At the end of words, '-er' relaxes into a soft 'ah' (Wasser, Vater).",
+      "words": [
+        {
+          "word": "rot",
+          "article": "",
+          "plural": "",
+          "translation": "red",
+          "example_de": "Ich kaufe rote Äpfel.",
+          "example_en": "I’m buying red apples.",
+          "word_audio": "kd_rot-cd418b76.mp3",
+          "example_audio": "kd_rot-example-b432fb76.mp3"
+        },
+        {
+          "word": "Brot",
+          "article": "das",
+          "plural": "Brote",
+          "translation": "bread",
+          "example_de": "Wir kaufen frisches Brot.",
+          "example_en": "We buy fresh bread.",
+          "word_audio": "kd_brot-singular-08c00410.mp3",
+          "example_audio": "kd_brot-example-3e8c50d0.mp3"
+        },
+        {
+          "word": "Wasser",
+          "article": "das",
+          "plural": "Wasser",
+          "translation": "water",
+          "example_de": "Ich trinke Wasser zum Essen.",
+          "example_en": "I drink water with my meal.",
+          "word_audio": "kd_wasser-singular-3fd329e3.mp3",
+          "example_audio": "kd_wasser-example-33cd4e8e.mp3"
+        },
+        {
+          "word": "Vater",
+          "article": "der",
+          "plural": "Väter",
+          "translation": "father",
+          "example_de": "Ich helfe meinem Vater.",
+          "example_en": "I help my father.",
+          "word_audio": "kd_vater-singular-dfca7a69.mp3",
+          "example_audio": "kd_vater-example-65e07394.mp3"
+        },
+        {
+          "word": "Uhr",
+          "article": "die",
+          "plural": "Uhren",
+          "translation": "clock, watch, time",
+          "example_de": "Ich schaue auf die Uhr.",
+          "example_en": "I look at the clock.",
+          "word_audio": "kd_uhr-singular-87751e9f.mp3",
+          "example_audio": "kd_uhr-example-ba270336.mp3"
+        }
+      ]
+    },
+    {
+      "id": "numbers-rhythm",
+      "title": "8. Numbers Rhythm (1–100+ Flipped Tens)",
+      "rule": "From 21–99 say the ONES first + 'und' + TENS (ein-und-zwanzig). Above 100: einhundert... Keep 'z' sharp!",
+      "words": [
+        {
+          "word": "eins",
+          "article": "",
+          "plural": "",
+          "translation": "one",
+          "example_de": "Ich nehme eins von den Brötchen.",
+          "example_en": "I'll take one of the rolls.",
+          "word_audio": "kd_eins-738b8435.mp3",
+          "example_audio": "kd_eins-example-777086eb.mp3"
+        },
+        {
+          "word": "zwei",
+          "article": "",
+          "plural": "",
+          "translation": "two",
+          "example_de": "Ich kaufe zwei Brötchen.",
+          "example_en": "I buy two bread rolls.",
+          "word_audio": "kd_zwei-395ebb34.mp3",
+          "example_audio": "kd_zwei-example-5adbdaaa.mp3"
+        },
+        {
+          "word": "zwanzig",
+          "article": "",
+          "plural": "",
+          "translation": "twenty",
+          "example_de": "Der Bus kommt um zwanzig Uhr.",
+          "example_en": "The bus comes at eight p.m.",
+          "word_audio": "kd_zwanzig-98b5b983.mp3",
+          "example_audio": "kd_zwanzig-example-15141538.mp3"
+        },
+        {
+          "word": "einhundert",
+          "article": "",
+          "plural": "",
+          "translation": "one hundred",
+          "example_de": "Ich zahle einhundert Euro für das Fahrrad.",
+          "example_en": "I pay one hundred euros for the bike.",
+          "word_audio": "kd_einhundert-3be5745c.mp3",
+          "example_audio": "kd_einhundert-example-6249eeb6.mp3"
+        },
+        {
+          "word": "eintausend",
+          "article": "",
+          "plural": "",
+          "translation": "one thousand",
+          "example_de": "Die Miete kostet eintausend Euro.",
+          "example_en": "The rent costs one thousand euros.",
+          "word_audio": "kd_eintausend-dd7be922.mp3",
+          "example_audio": "kd_eintausend-example-ddca2678.mp3"
+        }
+      ]
+    }
+  ],
+  "l1_15_words": [
+    {
+      "word": "hallo",
+      "article": "",
+      "plural": "",
+      "translation": "hello, hi",
+      "example_de": "Hallo, ich bin Anna.",
+      "example_en": "Hello, I’m Anna.",
+      "word_audio": "kd_hallo-d781a6ea.mp3",
+      "example_audio": "kd_hallo-example-ccd17396.mp3"
+    },
+    {
+      "word": "gut",
+      "article": "",
+      "plural": "",
+      "translation": "good, well",
+      "example_de": "Ich wünsche dir einen guten Tag.",
+      "example_en": "I wish you a good day.",
+      "word_audio": "kd_gut-7da4d8b0.mp3",
+      "example_audio": "kd_gut-example-c768c16c.mp3"
+    },
+    {
+      "word": "danke",
+      "article": "",
+      "plural": "",
+      "translation": "thank you",
+      "example_de": "Danke, das hilft mir.",
+      "example_en": "Thanks, that helps me.",
+      "word_audio": "kd_danke-f8ae729b.mp3",
+      "example_audio": "kd_danke-example-ce1fc127.mp3"
+    },
+    {
+      "word": "bitte",
+      "article": "",
+      "plural": "",
+      "translation": "please",
+      "example_de": "Ein Wasser, bitte.",
+      "example_en": "A water, please.",
+      "word_audio": "kd_bitte-61921681.mp3",
+      "example_audio": "kd_bitte-example-d2960de8.mp3"
+    },
+    {
+      "word": "Entschuldigung",
+      "article": "die",
+      "plural": "Entschuldigungen",
+      "translation": "apology, excuse",
+      "example_de": "Ich sage Entschuldigung im Bus.",
+      "example_en": "I say sorry on the bus.",
+      "word_audio": "kd_entschuldigung-singular-e9b99e33.mp3",
+      "example_audio": "kd_entschuldigung-example-49fd16c6.mp3"
+    },
+    {
+      "word": "ja",
+      "article": "",
+      "plural": "",
+      "translation": "yes",
+      "example_de": "Ja, ich komme um acht.",
+      "example_en": "Yes, I’m coming at eight.",
+      "word_audio": "kd_ja-f78a4a76.mp3",
+      "example_audio": "kd_ja-example-fe759b63.mp3"
+    },
+    {
+      "word": "nein",
+      "article": "",
+      "plural": "",
+      "translation": "no",
+      "example_de": "Nein, ich trinke keinen Kaffee.",
+      "example_en": "No, I don’t drink coffee.",
+      "word_audio": "kd_nein-55e7319d.mp3",
+      "example_audio": "kd_nein-example-7b2780c2.mp3"
+    },
+    {
+      "word": "tschüs",
+      "article": "",
+      "plural": "",
+      "translation": "bye",
+      "example_de": "Tschüs, ich gehe jetzt nach Hause.",
+      "example_en": "Bye, I’m going home now.",
+      "word_audio": "kd_tschues-3d85e6d2.mp3",
+      "example_audio": "kd_tschues-example-66227326.mp3"
+    },
+    {
+      "word": "ich",
+      "article": "",
+      "plural": "",
+      "translation": "I",
+      "example_de": "Ich trinke morgens Tee.",
+      "example_en": "I drink tea in the morning.",
+      "word_audio": "kd_ich-052a3a0a.mp3",
+      "example_audio": "kd_ich-example-f95e7fb9.mp3"
+    },
+    {
+      "word": "wir",
+      "article": "",
+      "plural": "",
+      "translation": "we",
+      "example_de": "Wir kochen heute Nudeln.",
+      "example_en": "We are cooking pasta today.",
+      "word_audio": "kd_wir-742ccc7f.mp3",
+      "example_audio": "kd_wir-example-c0e0087d.mp3"
+    },
+    {
+      "word": "sie",
+      "article": "",
+      "plural": "",
+      "translation": "she, they",
+      "example_de": "Sie kommt heute mit dem Bus.",
+      "example_en": "She is coming by bus today.",
+      "word_audio": "kd_sie-bf1ed30d.mp3",
+      "example_audio": "kd_sie-example-02792e25.mp3"
+    },
+    {
+      "word": "heißen",
+      "article": "",
+      "plural": "",
+      "translation": "to be called",
+      "example_de": "Ich heiße Anna.",
+      "example_en": "My name is Anna.",
+      "word_audio": "kd_heissen-028b660c.mp3",
+      "example_audio": "kd_heissen-example-cb1105e2.mp3"
+    },
+    {
+      "word": "kommen",
+      "article": "",
+      "plural": "",
+      "translation": "to come",
+      "example_de": "Ich komme um acht nach Hause.",
+      "example_en": "I come home at eight.",
+      "word_audio": "kd_kommen-e2dcaf6b.mp3",
+      "example_audio": "kd_kommen-example-df97714b.mp3"
+    },
+    {
+      "word": "wohnen",
+      "article": "",
+      "plural": "",
+      "translation": "to live, to reside",
+      "example_de": "Wir wohnen in Berlin.",
+      "example_en": "We live in Berlin.",
+      "word_audio": "kd_wohnen-9efed457.mp3",
+      "example_audio": "kd_wohnen-example-aade9bd3.mp3"
+    },
+    {
+      "word": "sprechen",
+      "article": "",
+      "plural": "",
+      "translation": "to speak, talk",
+      "example_de": "Ich spreche mit Anna über die Arbeit.",
+      "example_en": "I talk with Anna about work.",
+      "word_audio": "kd_sprechen-17e9ed79.mp3",
+      "example_audio": "kd_sprechen-example-987daeff.mp3"
+    },
+    {
+      "word": "sein",
+      "article": "",
+      "plural": "",
+      "translation": "to be",
+      "example_de": "Ich bin um acht zu Hause.",
+      "example_en": "I’m home at eight.",
+      "word_audio": "kd_sein-96ae2286.mp3",
+      "example_audio": "kd_sein-example-2c820004.mp3"
+    },
+    {
+      "word": "haben",
+      "article": "",
+      "plural": "",
+      "translation": "to have",
+      "example_de": "Ich habe zwei Kinder.",
+      "example_en": "I have two children.",
+      "word_audio": "kd_haben-d68e6faa.mp3",
+      "example_audio": "kd_haben-example-95afbb3a.mp3"
+    },
+    {
+      "word": "Name",
+      "article": "der",
+      "plural": "Namen",
+      "translation": "name",
+      "example_de": "Schreib deinen Namen bitte hier.",
+      "example_en": "Please write your name here.",
+      "word_audio": "kd_name-singular-9083070d.mp3",
+      "example_audio": "kd_name-example-1135be9a.mp3"
+    },
+    {
+      "word": "Vorname",
+      "article": "der",
+      "plural": "Vornamen",
+      "translation": "first name",
+      "example_de": "Ich schreibe meinen Vornamen ins Formular.",
+      "example_en": "I write my first name on the form.",
+      "word_audio": "kd_vorname-singular-aa512359.mp3",
+      "example_audio": "kd_vorname-example-b5f47fa7.mp3"
+    },
+    {
+      "word": "Land",
+      "article": "das",
+      "plural": "Länder",
+      "translation": "country",
+      "example_de": "Wir reisen in ein anderes Land.",
+      "example_en": "We travel to another country.",
+      "word_audio": "kd_land-singular-984f057e.mp3",
+      "example_audio": "kd_land-example-05a30c8b.mp3"
+    },
+    {
+      "word": "Deutschland",
+      "article": "das",
+      "plural": "kein Pl.",
+      "translation": "Germany",
+      "example_de": "Ich fahre im Sommer nach Deutschland.",
+      "example_en": "I’m going to Germany in the summer.",
+      "word_audio": "kd_deutschland-4fb37395.mp3",
+      "example_audio": "kd_deutschland-example-9bef5b6d.mp3"
+    },
+    {
+      "word": "Deutsch",
+      "article": "das",
+      "plural": "",
+      "translation": "German",
+      "example_de": "Ich lerne Deutsch am Abend.",
+      "example_en": "I study German in the evening.",
+      "word_audio": "kd_deutsch-sprache-a34ade40.mp3",
+      "example_audio": "kd_deutsch-sprache-example-9d806daa.mp3"
+    },
+    {
+      "word": "Frau",
+      "article": "die",
+      "plural": "Frauen",
+      "translation": "woman",
+      "example_de": "Der Busfahrer hilft der Frau.",
+      "example_en": "The bus driver helps the woman.",
+      "word_audio": "kd_frau-singular-5ea1e22a.mp3",
+      "example_audio": "kd_frau-example-16dbe2cc.mp3"
+    },
+    {
+      "word": "Tag",
+      "article": "der",
+      "plural": "Tage",
+      "translation": "day",
+      "example_de": "Ich arbeite den ganzen Tag.",
+      "example_en": "I work all day.",
+      "word_audio": "kd_tag-singular-98843f66.mp3",
+      "example_audio": "kd_tag-example-b480617c.mp3"
+    },
+    {
+      "word": "Abend",
+      "article": "der",
+      "plural": "Abende",
+      "translation": "evening",
+      "example_de": "Am Abend koche ich Suppe.",
+      "example_en": "In the evening, I cook soup.",
+      "word_audio": "kd_abend-singular-65cbd2df.mp3",
+      "example_audio": "kd_abend-example-46a8f47c.mp3"
+    },
+    {
+      "word": "was",
+      "article": "",
+      "plural": "",
+      "translation": "what",
+      "example_de": "Was kochst du heute?",
+      "example_en": "What are you cooking today?",
+      "word_audio": "kd_was-4e063f7f.mp3",
+      "example_audio": "kd_was-example-79e9ea55.mp3"
+    },
+    {
+      "word": "wer",
+      "article": "",
+      "plural": "",
+      "translation": "who",
+      "example_de": "Wer kommt heute zum Essen?",
+      "example_en": "Who is coming for dinner today?",
+      "word_audio": "kd_wer-96a18a4e.mp3",
+      "example_audio": "kd_wer-example-24ab8261.mp3"
+    },
+    {
+      "word": "wo",
+      "article": "",
+      "plural": "",
+      "translation": "where",
+      "example_de": "Wo finde ich den Bus?",
+      "example_en": "Where can I find the bus?",
+      "word_audio": "kd_wo-4c2e0059.mp3",
+      "example_audio": "kd_wo-example-0080e3b4.mp3"
+    },
+    {
+      "word": "woher",
+      "article": "",
+      "plural": "",
+      "translation": "where from",
+      "example_de": "Woher kommt der Zug?",
+      "example_en": "Where does the train come from?",
+      "word_audio": "kd_woher-2b3c4e5e.mp3",
+      "example_audio": "kd_woher-example-fc4174ca.mp3"
+    },
+    {
+      "word": "eins",
+      "article": "",
+      "plural": "",
+      "translation": "one",
+      "example_de": "Ich nehme eins von den Brötchen.",
+      "example_en": "I'll take one of the rolls.",
+      "word_audio": "kd_eins-738b8435.mp3",
+      "example_audio": "kd_eins-example-777086eb.mp3"
+    },
+    {
+      "word": "zwei",
+      "article": "",
+      "plural": "",
+      "translation": "two",
+      "example_de": "Ich kaufe zwei Brötchen.",
+      "example_en": "I buy two bread rolls.",
+      "word_audio": "kd_zwei-395ebb34.mp3",
+      "example_audio": "kd_zwei-example-5adbdaaa.mp3"
+    },
+    {
+      "word": "drei",
+      "article": "",
+      "plural": "",
+      "translation": "three",
+      "example_de": "Ich kaufe drei Brötchen.",
+      "example_en": "I'm buying three rolls.",
+      "word_audio": "kd_drei-bb1f8a3c.mp3",
+      "example_audio": "kd_drei-example-e2ee83c2.mp3"
+    },
+    {
+      "word": "vier",
+      "article": "",
+      "plural": "",
+      "translation": "four",
+      "example_de": "Ich kaufe vier Brötchen.",
+      "example_en": "I’m buying four rolls.",
+      "word_audio": "kd_vier-2adee933.mp3",
+      "example_audio": "kd_vier-example-10686f66.mp3"
+    },
+    {
+      "word": "fünf",
+      "article": "",
+      "plural": "",
+      "translation": "five",
+      "example_de": "Ich kaufe fünf Brötchen.",
+      "example_en": "I buy five rolls.",
+      "word_audio": "kd_fuenf-3c6ff07e.mp3",
+      "example_audio": "kd_fuenf-example-a628efcb.mp3"
+    },
+    {
+      "word": "sechs",
+      "article": "",
+      "plural": "",
+      "translation": "six",
+      "example_de": "Ich kaufe sechs Brötchen.",
+      "example_en": "I buy six rolls.",
+      "word_audio": "kd_sechs-1815d41b.mp3",
+      "example_audio": "kd_sechs-example-af583d31.mp3"
+    },
+    {
+      "word": "sieben",
+      "article": "",
+      "plural": "",
+      "translation": "seven",
+      "example_de": "Der Bus kommt um sieben Uhr.",
+      "example_en": "The bus comes at seven o’clock.",
+      "word_audio": "kd_sieben-02abae6a.mp3",
+      "example_audio": "kd_sieben-example-b1d5916b.mp3"
+    },
+    {
+      "word": "acht",
+      "article": "",
+      "plural": "",
+      "translation": "eight",
+      "example_de": "Ich kaufe acht Brötchen.",
+      "example_en": "I’m buying eight rolls.",
+      "word_audio": "kd_acht-9a6ff129.mp3",
+      "example_audio": "kd_acht-example-ef934a8c.mp3"
+    },
+    {
+      "word": "neun",
+      "article": "",
+      "plural": "",
+      "translation": "nine",
+      "example_de": "Ich brauche neun Eier für den Kuchen.",
+      "example_en": "I need nine eggs for the cake.",
+      "word_audio": "kd_neun-46be7994.mp3",
+      "example_audio": "kd_neun-example-989d239b.mp3"
+    },
+    {
+      "word": "zehn",
+      "article": "",
+      "plural": "",
+      "translation": "ten",
+      "example_de": "Der Bus kommt um zehn Uhr.",
+      "example_en": "The bus comes at ten o’clock.",
+      "word_audio": "kd_zehn-e4ff3bb4.mp3",
+      "example_audio": "kd_zehn-example-94be099f.mp3"
+    },
+    {
+      "word": "zwanzig",
+      "article": "",
+      "plural": "",
+      "translation": "twenty",
+      "example_de": "Der Bus kommt um zwanzig Uhr.",
+      "example_en": "The bus comes at eight p.m.",
+      "word_audio": "kd_zwanzig-98b5b983.mp3",
+      "example_audio": "kd_zwanzig-example-15141538.mp3"
+    }
+  ],
+  "videos": {
+    "pronunciation": [
+      {
+        "title": "YourGermanTeacher — German Pronunciation for Beginners A1",
+        "url": "https://www.youtube.com/watch?v=nI77g2VWysE",
+        "tag": "Start First"
+      },
+      {
+        "title": "YourGermanTeacher — Das Alphabet (Quick & Easy)",
+        "url": "https://www.youtube.com/watch?v=TytGj8xiPyY",
+        "tag": "Alphabet"
+      },
+      {
+        "title": "Easy German — German Alphabet & Pronunciation Guide",
+        "url": "https://www.youtube.com/watch?v=hAkxKMlYUI4",
+        "tag": "Native Mouth"
+      }
+    ],
+    "dw_welcome": [
+      {
+        "title": "DW Nicos Weg A1 — Welcome 1: Hallo!",
+        "url": "https://learngerman.dw.com/en/hallo/l-37250531"
+      },
+      {
+        "title": "DW Nicos Weg A1 — Welcome 2: Kein Problem!",
+        "url": "https://learngerman.dw.com/en/kein-problem/l-37251054"
+      },
+      {
+        "title": "DW Nicos Weg A1 — Welcome 3: Tschüss!",
+        "url": "https://learngerman.dw.com/en/tsch%C3%BCss/l-37251033"
+      },
+      {
+        "title": "DW Nicos Weg A1 — Welcome 4: Von A bis Z",
+        "url": "https://learngerman.dw.com/en/von-a-bis-z/l-37256418"
+      },
+      {
+        "title": "DW Nicos Weg A1 — Full Course Hub (Chapters 1–18)",
+        "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
+      }
+    ],
+    "playlist": [
+      {
+        "num": 1,
+        "title": "Greetings | Begrüßungen",
+        "url": "https://www.youtube.com/watch?v=RuGmc662HDg",
+        "block": "Module 1 (Start Here)"
+      },
+      {
+        "num": 2,
+        "title": "Common Phrases",
+        "url": "https://www.youtube.com/watch?v=S8ukFF6SdGk",
+        "block": "Module 1"
+      },
+      {
+        "num": 3,
+        "title": "Numbers 0–20 | Zahlen",
+        "url": "https://www.youtube.com/watch?v=d54ioeKA-jc",
+        "block": "Module 1"
+      },
+      {
+        "num": 4,
+        "title": "Numbers 21–100 | Zahlen",
+        "url": "https://www.youtube.com/watch?v=IaerX0Y6wmE",
+        "block": "Module 1"
+      },
+      {
+        "num": 5,
+        "title": "Alphabets | das Alphabet",
+        "url": "https://www.youtube.com/watch?v=HCytWm3RC9g",
+        "block": "Module 0"
+      },
+      {
+        "num": 6,
+        "title": "Introducing Yourself | sich vorstellen",
+        "url": "https://www.youtube.com/watch?v=RElBVZ1Wke0",
+        "block": "Module 2"
+      },
+      {
+        "num": 7,
+        "title": "Getting to Know Someone",
+        "url": "https://www.youtube.com/watch?v=KDkQOXcEr4o",
+        "block": "Module 2"
+      },
+      {
+        "num": 8,
+        "title": "How are you? | Wie geht's?",
+        "url": "https://www.youtube.com/watch?v=iWyOKwIf_94",
+        "block": "Module 2"
+      },
+      {
+        "num": 9,
+        "title": "Sentence Structure Part 1 | Satzstruktur",
+        "url": "https://www.youtube.com/watch?v=n6db5VSUm2o",
+        "block": "Module 2"
+      },
+      {
+        "num": 10,
+        "title": "Sentence Structure Part 2 | Satzstruktur",
+        "url": "https://www.youtube.com/watch?v=ZNc0y2Dy5N8",
+        "block": "Module 2"
+      },
+      {
+        "num": 11,
+        "title": "Personal Pronouns | ich, du, wir...",
+        "url": "https://www.youtube.com/watch?v=hY4lHC6YZuQ",
+        "block": "Module 2"
+      },
+      {
+        "num": 12,
+        "title": "Verbs haben und sein",
+        "url": "https://www.youtube.com/watch?v=xy4a1c7W7k0",
+        "block": "Module 2"
+      },
+      {
+        "num": 13,
+        "title": "What is a Verb? | Was ist ein Verb?",
+        "url": "https://www.youtube.com/watch?v=07WCBZRchY0",
+        "block": "Module 2"
+      },
+      {
+        "num": 14,
+        "title": "Regular Verbs | Regelmäßige Verben",
+        "url": "https://www.youtube.com/watch?v=IowuDehrLFk",
+        "block": "Module 2"
+      },
+      {
+        "num": 15,
+        "title": "Irregular Verbs | Unregelmäßige Verben",
+        "url": "https://www.youtube.com/watch?v=15hmmpt15ag",
+        "block": "Module 2"
+      },
+      {
+        "num": 16,
+        "title": "Numbers above 100 | Zahlen Teil 3",
+        "url": "https://www.youtube.com/watch?v=BISRFfjDKfY",
+        "block": "Module 3"
+      },
+      {
+        "num": 17,
+        "title": "Adjectives and Opposites | Adjektive und Gegenteile",
+        "url": "https://www.youtube.com/watch?v=PARun113NuA",
+        "block": "Block 1 (Day 1)"
+      },
+      {
+        "num": 18,
+        "title": "Introducing someone | jemanden vorstellen",
+        "url": "https://www.youtube.com/watch?v=zNh1CmEP-B0",
+        "block": "Block 1"
+      },
+      {
+        "num": 19,
+        "title": "Definite Articles | der, die, das",
+        "url": "https://www.youtube.com/watch?v=b2feLAJX9gI",
+        "block": "Block 1"
+      },
+      {
+        "num": 20,
+        "title": "Indefinite Articles | ein, eine",
+        "url": "https://www.youtube.com/watch?v=4M6PN4yfwgI",
+        "block": "Block 1"
+      },
+      {
+        "num": 21,
+        "title": "Negative Articles | kein, keine",
+        "url": "https://www.youtube.com/watch?v=LULFzldtkyk",
+        "block": "Block 1"
+      },
+      {
+        "num": 22,
+        "title": "Official Time | Zeit offiziell",
+        "url": "https://www.youtube.com/watch?v=MQhR0AMNr_U",
+        "block": "Block 1"
+      },
+      {
+        "num": 23,
+        "title": "Unofficial Time | Uhrzeit inoffiziell",
+        "url": "https://www.youtube.com/watch?v=svbe7Q0FJlI",
+        "block": "Block 1"
+      },
+      {
+        "num": 24,
+        "title": "Possessive Articles | mein, dein...",
+        "url": "https://www.youtube.com/watch?v=sBUR0Q9ZTN4",
+        "block": "Block 1"
+      },
+      {
+        "num": 25,
+        "title": "The Family | Meine Familie",
+        "url": "https://www.youtube.com/watch?v=VuCqbaBXiQs",
+        "block": "Block 1"
+      },
+      {
+        "num": 26,
+        "title": "Accusative Case | Akkusativ",
+        "url": "https://www.youtube.com/watch?v=p4whuXE_f94",
+        "block": "Block 1"
+      },
+      {
+        "num": 27,
+        "title": "Possessive Articles in Accusative",
+        "url": "https://www.youtube.com/watch?v=6w-HrxZcIBU",
+        "block": "Block 1"
+      },
+      {
+        "num": 28,
+        "title": "Modal Verb möchten",
+        "url": "https://www.youtube.com/watch?v=aS5ZdypKsZE",
+        "block": "Block 1"
+      },
+      {
+        "num": 29,
+        "title": "W-Questions | W-Fragen",
+        "url": "https://www.youtube.com/watch?v=jKTtQb6qJgY",
+        "block": "Block 1"
+      },
+      {
+        "num": 30,
+        "title": "Ordering in a Restaurant or Café",
+        "url": "https://www.youtube.com/watch?v=jJiE4Rfcl9w",
+        "block": "Block 1"
+      },
+      {
+        "num": 31,
+        "title": "Personal Pronouns in Accusative",
+        "url": "https://www.youtube.com/watch?v=_pQICJjSB-c",
+        "block": "Block 1"
+      },
+      {
+        "num": 32,
+        "title": "Dative Articles | Artikel im Dativ",
+        "url": "https://www.youtube.com/watch?v=ywhdo-UQjBM",
+        "block": "Block 1"
+      },
+      {
+        "num": 33,
+        "title": "Ordinal Numbers | Ordinalzahlen",
+        "url": "https://www.youtube.com/watch?v=l_KjteqzRqE",
+        "block": "Block 1"
+      },
+      {
+        "num": 34,
+        "title": "Time-Related Questions | wann, wie lange",
+        "url": "https://www.youtube.com/watch?v=FnLx4nV3_fs",
+        "block": "Block 1"
+      },
+      {
+        "num": 35,
+        "title": "Possessive Articles in Dative",
+        "url": "https://www.youtube.com/watch?v=-rU7DBOPGXg",
+        "block": "Block 1"
+      },
+      {
+        "num": 36,
+        "title": "Personal Pronouns in Dative | mir, dir...",
+        "url": "https://www.youtube.com/watch?v=_EvcUxsmE6k",
+        "block": "Block 2"
+      },
+      {
+        "num": 37,
+        "title": "Separable Verbs | Trennbare Verben",
+        "url": "https://www.youtube.com/watch?v=le-mSvX_Ekk",
+        "block": "Block 2"
+      },
+      {
+        "num": 38,
+        "title": "Daily Routine | Tagesablauf",
+        "url": "https://www.youtube.com/watch?v=L7-SK1cA1kQ",
+        "block": "Block 2"
+      },
+      {
+        "num": 39,
+        "title": "Imperative | Imperativ",
+        "url": "https://www.youtube.com/watch?v=2b44fRJYg5Y",
+        "block": "Block 2"
+      },
+      {
+        "num": 40,
+        "title": "Directions | Wegbeschreibung",
+        "url": "https://www.youtube.com/watch?v=JsH6DAh0Pqw",
+        "block": "Block 2"
+      },
+      {
+        "num": 41,
+        "title": "war oder hatte",
+        "url": "https://www.youtube.com/watch?v=nmyEEsPEv-k",
+        "block": "Block 2"
+      },
+      {
+        "num": 42,
+        "title": "Non-Separable Verbs | Untrennbare Verben",
+        "url": "https://www.youtube.com/watch?v=SkEBKVWh94Y",
+        "block": "Block 2"
+      },
+      {
+        "num": 43,
+        "title": "Being Unwell | krank sein",
+        "url": "https://www.youtube.com/watch?v=NIrQgPq6C8I",
+        "block": "Block 2"
+      },
+      {
+        "num": 44,
+        "title": "Perfekt Part 1 | Past Tense",
+        "url": "https://www.youtube.com/watch?v=qX4aVgbD6YY",
+        "block": "Block 2"
+      },
+      {
+        "num": 45,
+        "title": "Perfekt Part 2 | haben vs sein",
+        "url": "https://www.youtube.com/watch?v=4XXtiNfuwhY",
+        "block": "Block 2"
+      },
+      {
+        "num": 46,
+        "title": "Perfekt Part 3 | Partizip II",
+        "url": "https://www.youtube.com/watch?v=PqboPq6pSUU",
+        "block": "Block 2"
+      },
+      {
+        "num": 47,
+        "title": "Was hast du im Urlaub gemacht?",
+        "url": "https://www.youtube.com/watch?v=CUjRSS7R8Yc",
+        "block": "Block 2"
+      },
+      {
+        "num": 48,
+        "title": "In the Supermarket | Im Supermarkt",
+        "url": "https://www.youtube.com/watch?v=B_muZm2XT8M",
+        "block": "Block 2"
+      },
+      {
+        "num": 49,
+        "title": "How's the Weather? | Wie ist das Wetter?",
+        "url": "https://www.youtube.com/watch?v=5pIb0epkyAk",
+        "block": "Block 2"
+      },
+      {
+        "num": 50,
+        "title": "Appointments | Verabredungen",
+        "url": "https://www.youtube.com/watch?v=bIUOSQZGVZ8",
+        "block": "Block 2"
+      },
+      {
+        "num": 51,
+        "title": "Letter Writing: Invitation | Brief schreiben",
+        "url": "https://www.youtube.com/watch?v=5alTxRuLvdM",
+        "block": "Block 2"
+      },
+      {
+        "num": 52,
+        "title": "Express Likes & Dislikes",
+        "url": "https://www.youtube.com/watch?v=ClJUVsjoDM8",
+        "block": "Block 2"
+      },
+      {
+        "num": 53,
+        "title": "Interrogative Pronoun welch-",
+        "url": "https://www.youtube.com/watch?v=VI3VNRWKHiw",
+        "block": "Block 2"
+      },
+      {
+        "num": 54,
+        "title": "Demonstrative Article dies-",
+        "url": "https://www.youtube.com/watch?v=w_LJT0FZTYE",
+        "block": "Block 2"
+      },
+      {
+        "num": 55,
+        "title": "Buying Clothes | Im Kaufhaus",
+        "url": "https://www.youtube.com/watch?v=trzgP5-zy84",
+        "block": "Block 2"
+      },
+      {
+        "num": 56,
+        "title": "Hiring a Taxi | Mit dem Taxi fahren",
+        "url": "https://www.youtube.com/watch?v=L9fzpvT3Ops",
+        "block": "Block 2"
+      },
+      {
+        "num": 57,
+        "title": "Adverbs of Time | Zeitadverbien",
+        "url": "https://www.youtube.com/watch?v=nFBOwzDCzrg",
+        "block": "Block 2"
+      },
+      {
+        "num": 58,
+        "title": "Telephone Conversation | am Telefon sprechen",
+        "url": "https://www.youtube.com/watch?v=YhURm1cnQww",
+        "block": "Block 2"
+      },
+      {
+        "num": 59,
+        "title": "At the Doctor's | Beim Arzt",
+        "url": "https://www.youtube.com/watch?v=JybuldB6q5M",
+        "block": "Block 2"
+      },
+      {
+        "num": 60,
+        "title": "Formal Letter: Hotelreservierung",
+        "url": "https://www.youtube.com/watch?v=ATLnq06AfrA",
+        "block": "Block 2"
+      },
+      {
+        "num": 61,
+        "title": "Fill in a Form | Formular ausfüllen",
+        "url": "https://www.youtube.com/watch?v=ZdBp66rzA0o",
+        "block": "Block 2"
+      },
+      {
+        "num": 62,
+        "title": "The Post Office | Die Post",
+        "url": "https://www.youtube.com/watch?v=8vLRrKgOkD0",
+        "block": "Block 2"
+      },
+      {
+        "num": 63,
+        "title": "The Bank | die Bank",
+        "url": "https://www.youtube.com/watch?v=b8lHjfAklgM",
+        "block": "Block 2"
+      },
+      {
+        "num": 64,
+        "title": "Apartment-Hunting | Wohnungssuche",
+        "url": "https://www.youtube.com/watch?v=JphfVvja3Bs",
+        "block": "Block 2"
+      },
+      {
+        "num": 65,
+        "title": "Buying a Train Ticket | eine Fahrkarte kaufen",
+        "url": "https://www.youtube.com/watch?v=1_WSkHySOqs",
+        "block": "Block 2"
+      },
+      {
+        "num": 66,
+        "title": "Test Your German | Level A1 Final Quiz",
+        "url": "https://www.youtube.com/watch?v=-3TFXzLlJ38",
+        "block": "Bonus Review"
+      }
+    ]
+  },
+  "selbstgespraech": [
+    {
+      "id": "day1-l15-intro",
+      "title": "Day 1 (Strict L01–L15 Only): Your 60-Second Self-Introduction",
+      "level": "Uses ONLY Lessons 1–15!",
+      "goal": "Speak for 60 seconds straight out loud (no pausing to look up words!). Use your fingers to count 6 sentences.",
+      "starters": [
+        "Hallo! Guten Tag!",
+        "Ich heiße [Your Name]. Mein Vorname ist ...",
+        "Ich komme aus [Country] und ich wohne in [City].",
+        "Ich bin [Age, e.g. fünfundzwanzig] Jahre alt.",
+        "Ich spreche Englisch, ... und ein bisschen Deutsch!",
+        "Ich habe heute Zeit und ich lerne Deutsch. Tschüss!"
+      ],
+      "reference_words": [
+        {
+          "word": "hallo",
+          "article": "",
+          "plural": "",
+          "translation": "hello, hi",
+          "example_de": "Hallo, ich bin Anna.",
+          "example_en": "Hello, I’m Anna.",
+          "word_audio": "kd_hallo-d781a6ea.mp3",
+          "example_audio": "kd_hallo-example-ccd17396.mp3"
+        },
+        {
+          "word": "heißen",
+          "article": "",
+          "plural": "",
+          "translation": "to be called",
+          "example_de": "Ich heiße Anna.",
+          "example_en": "My name is Anna.",
+          "word_audio": "kd_heissen-028b660c.mp3",
+          "example_audio": "kd_heissen-example-cb1105e2.mp3"
+        },
+        {
+          "word": "kommen",
+          "article": "",
+          "plural": "",
+          "translation": "to come",
+          "example_de": "Ich komme um acht nach Hause.",
+          "example_en": "I come home at eight.",
+          "word_audio": "kd_kommen-e2dcaf6b.mp3",
+          "example_audio": "kd_kommen-example-df97714b.mp3"
+        },
+        {
+          "word": "wohnen",
+          "article": "",
+          "plural": "",
+          "translation": "to live, to reside",
+          "example_de": "Wir wohnen in Berlin.",
+          "example_en": "We live in Berlin.",
+          "word_audio": "kd_wohnen-9efed457.mp3",
+          "example_audio": "kd_wohnen-example-aade9bd3.mp3"
+        },
+        {
+          "word": "sprechen",
+          "article": "",
+          "plural": "",
+          "translation": "to speak, talk",
+          "example_de": "Ich spreche mit Anna über die Arbeit.",
+          "example_en": "I talk with Anna about work.",
+          "word_audio": "kd_sprechen-17e9ed79.mp3",
+          "example_audio": "kd_sprechen-example-987daeff.mp3"
+        }
+      ]
+    },
+    {
+      "id": "day1-politeness",
+      "title": "Day 1 Bonus (L01–L15 + Survival): Greeting & Asking How Someone Is",
+      "level": "Uses ONLY Lessons 1–15!",
+      "goal": "Act out BOTH sides of a greeting dialogue out loud to yourself (Lara's Self-Dialogue Method!).",
+      "starters": [
+        "Person A: Hallo! Wie geht es dir?",
+        "Person B: Danke, mir geht es gut! Und dir?",
+        "Person A: Auch gut, danke! Woher kommst du?",
+        "Person B: Ich komme aus Indien / ... und du?",
+        "Person A: Tschüss! Schönen Tag noch!"
+      ],
+      "reference_words": [
+        {
+          "word": "hallo",
+          "article": "",
+          "plural": "",
+          "translation": "hello, hi",
+          "example_de": "Hallo, ich bin Anna.",
+          "example_en": "Hello, I’m Anna.",
+          "word_audio": "kd_hallo-d781a6ea.mp3",
+          "example_audio": "kd_hallo-example-ccd17396.mp3"
+        },
+        {
+          "word": "gut",
+          "article": "",
+          "plural": "",
+          "translation": "good, well",
+          "example_de": "Ich wünsche dir einen guten Tag.",
+          "example_en": "I wish you a good day.",
+          "word_audio": "kd_gut-7da4d8b0.mp3",
+          "example_audio": "kd_gut-example-c768c16c.mp3"
+        },
+        {
+          "word": "danke",
+          "article": "",
+          "plural": "",
+          "translation": "thank you",
+          "example_de": "Danke, das hilft mir.",
+          "example_en": "Thanks, that helps me.",
+          "word_audio": "kd_danke-f8ae729b.mp3",
+          "example_audio": "kd_danke-example-ce1fc127.mp3"
+        },
+        {
+          "word": "Entschuldigung",
+          "article": "die",
+          "plural": "Entschuldigungen",
+          "translation": "apology, excuse",
+          "example_de": "Ich sage Entschuldigung im Bus.",
+          "example_en": "I say sorry on the bus.",
+          "word_audio": "kd_entschuldigung-singular-e9b99e33.mp3",
+          "example_audio": "kd_entschuldigung-example-49fd16c6.mp3"
+        },
+        {
+          "word": "bitte",
+          "article": "",
+          "plural": "",
+          "translation": "please",
+          "example_de": "Ein Wasser, bitte.",
+          "example_en": "A water, please.",
+          "word_audio": "kd_bitte-61921681.mp3",
+          "example_audio": "kd_bitte-example-d2960de8.mp3"
+        }
+      ]
+    },
+    {
+      "id": "after-l16-17",
+      "title": "After Watching L16 & L17: Numbers & Describing Things",
+      "level": "Unlocks AFTER L16 & L17 Videos",
+      "goal": "Say 5 numbers (100–999) and describe 3 things using adjectives + opposites out loud.",
+      "starters": [
+        "Ich bin neunzehnhundert... geboren.",
+        "Das Buch kostet zweihundert... / zwölf Euro.",
+        "Berlin ist groß. Meine Stadt ist klein / groß.",
+        "Deutsch ist nicht schwer — es ist gut!"
+      ],
+      "reference_words": [
+        {
+          "word": "einhundert",
+          "article": "",
+          "plural": "",
+          "translation": "one hundred",
+          "example_de": "Ich zahle einhundert Euro für das Fahrrad.",
+          "example_en": "I pay one hundred euros for the bike.",
+          "word_audio": "kd_einhundert-3be5745c.mp3",
+          "example_audio": "kd_einhundert-example-6249eeb6.mp3"
+        },
+        {
+          "word": "groß",
+          "article": "",
+          "plural": "",
+          "translation": "big, large",
+          "example_de": "Wir besichtigen ein großes Schloss.",
+          "example_en": "We are visiting a big castle.",
+          "word_audio": "kd_gross-8a5662a7.mp3",
+          "example_audio": "kd_gross-example-f8a2b62d.mp3"
+        },
+        {
+          "word": "klein",
+          "article": "",
+          "plural": "",
+          "translation": "small, little",
+          "example_de": "Wir machen ein kleines Picknick im Wald.",
+          "example_en": "We are having a small picnic in the forest.",
+          "word_audio": "kd_klein-653aa8bf.mp3",
+          "example_audio": "kd_klein-example-3da18828.mp3"
+        },
+        {
+          "word": "alt",
+          "article": "",
+          "plural": "",
+          "translation": "old",
+          "example_de": "Mein Opa wohnt in einem sehr alten Haus auf dem Land.",
+          "example_en": "My grandpa lives in a very old house in the countryside.",
+          "word_audio": "kd_alt-13d242be.mp3",
+          "example_audio": "kd_alt-example-e35797a1.mp3"
+        },
+        {
+          "word": "neu",
+          "article": "",
+          "plural": "",
+          "translation": "new",
+          "example_de": "Meine neue Jacke liegt im Flur.",
+          "example_en": "My new jacket is in the hallway.",
+          "word_audio": "kd_neu-3c72da67.mp3",
+          "example_audio": "kd_neu-example-523a2121.mp3"
+        }
+      ]
+    }
+  ],
+  "alphabet_traps": [
+    {
+      "letter": "A / a",
+      "sound": "ah",
+      "example": "Anton"
+    },
+    {
+      "letter": "E / e",
+      "sound": "eh",
+      "example": "Emil"
+    },
+    {
+      "letter": "I / i",
+      "sound": "ee",
+      "example": "Ida"
+    },
+    {
+      "letter": "J / j",
+      "sound": "yot",
+      "example": "Julius"
+    },
+    {
+      "letter": "Q / q",
+      "sound": "koo",
+      "example": "Quelle"
+    },
+    {
+      "letter": "U / u",
+      "sound": "oo",
+      "example": "Ulrich"
+    },
+    {
+      "letter": "V / v",
+      "sound": "fow",
+      "example": "Viktor"
+    },
+    {
+      "letter": "W / w",
+      "sound": "veh",
+      "example": "Wilhelm"
+    },
+    {
+      "letter": "Y / y",
+      "sound": "üpsilon",
+      "example": "Ypsilon"
+    },
+    {
+      "letter": "Z / z",
+      "sound": "tsett",
+      "example": "Zacharias"
+    },
+    {
+      "letter": "Ä / ä",
+      "sound": "äh (A-Umlaut)",
+      "example": "Ärger"
+    },
+    {
+      "letter": "Ö / ö",
+      "sound": "öh (O-Umlaut)",
+      "example": "Ökonom"
+    },
+    {
+      "letter": "Ü / ü",
+      "sound": "üh (U-Umlaut)",
+      "example": "Übermut"
+    },
+    {
+      "letter": "ß",
+      "sound": "Eszett (scharfes S)",
+      "example": "Straße"
+    }
+  ],
+  "buchstabieren": [
+    {
+      "word": "MÜLLER",
+      "hint": "Surname (Goethe Sprechen Teil 1)",
+      "phonetic": "Em – Üh – El – El – Eh – Err"
+    },
+    {
+      "word": "SCHNEIDER",
+      "hint": "Common surname",
+      "phonetic": "Es – Tseh – Hah – En – Eh – Ee – Deh – Eh – Err"
+    },
+    {
+      "word": "ZÜRICH",
+      "hint": "City (Watch Z & Ü!)",
+      "phonetic": "Tsett – Üh – Err – Ee – Tseh – Hah"
+    },
+    {
+      "word": "MÜNCHEN",
+      "hint": "City (Munich)",
+      "phonetic": "Em – Üh – En – Tseh – Hah – Eh – En"
+    },
+    {
+      "word": "STRASSE",
+      "hint": "Street (or S-T-R-A-Eszett-E)",
+      "phonetic": "Es – Teh – Err – Ah – Eszett (oder doppel-Es) – Eh"
+    },
+    {
+      "word": "BAHNHOF",
+      "hint": "Train station",
+      "phonetic": "Beh – Ah – Hah – En – Hah – Oh – Ef"
+    },
+    {
+      "word": "WOHNUNG",
+      "hint": "Apartment (Watch W!)",
+      "phonetic": "Veh – Oh – Hah – En – Oo – En – Geh"
+    },
+    {
+      "word": "JAHR",
+      "hint": "Year (Watch J!)",
+      "phonetic": "Yot – Ah – Hah – Err"
+    },
+    {
+      "word": "VATER",
+      "hint": "Father (Watch V!)",
+      "phonetic": "Fow – Ah – Teh – Eh – Err"
+    },
+    {
+      "word": "QUITTUNG",
+      "hint": "Receipt (Watch Q!)",
+      "phonetic": "Koo – Oo – Ee – Teh – Teh – Oo – En – Geh"
+    }
+  ]
+}

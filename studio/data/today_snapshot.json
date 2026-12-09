@@ -1,0 +1,126 @@
+{
+    "state":  {
+                  "anki_a2_words":  "0 / 650",
+                  "anki_a1_words":  "0 / 650",
+                  "nicos_weg_a1_progress":  "0 / 76",
+                  "pace_status":  "ON_TRACK (0-\u003eA1 Reset)",
+                  "last_verified_date":  "2026-12-09",
+                  "active_3_strike_alerts":  "[SPELLING_UMLAUT] (3/3 — Clearance Drill Active)",
+                  "nicos_weg_a2_progress":  "0 / 76",
+                  "playlist_a1_progress":  "0 / 65",
+                  "study_streak_days":  "0",
+                  "current_level":  "A1 (Fresh 0 -\u003e A1 Foundation)",
+                  "current_mode":  "A1_FOUNDATION",
+                  "a2_promotion_gate":  "[ ] Syllabus 100% | [ ] Mock 1 (\u003e=80%) | [ ] Mock 2 (\u003e=80%) | [ ] Mistakes Cleared"
+              },
+    "next_lessons":  [
+                         {
+                             "url":  "https://www.youtube.com/watch?v=RuGmc662HDg",
+                             "title":  "Greetings (*Begrüßungen*)",
+                             "num":  1
+                         },
+                         {
+                             "url":  "https://www.youtube.com/watch?v=S8ukFF6SdGk",
+                             "title":  "Common Phrases",
+                             "num":  2
+                         },
+                         {
+                             "url":  "https://www.youtube.com/watch?v=d54ioeKA-jc",
+                             "title":  "Numbers 0–20 (*Zahlen*)",
+                             "num":  3
+                         }
+                     ],
+    "latest_log":  "2026-12-09.md",
+    "media_available":  false,
+    "chunks":  [
+                   {
+                       "english":  "All good! / Got it! / Sounds good!",
+                       "section":  "Greeting \u0026 Politeness (*Begrüßung \u0026 Höflichkeit*)",
+                       "note":  "Universal everyday response in Germany (formal-friendly \u0026 informal).",
+                       "german":  "Alles klar!"
+                   },
+                   {
+                       "english":  "Have a nice day!",
+                       "section":  "Greeting \u0026 Politeness (*Begrüßung \u0026 Höflichkeit*)",
+                       "note":  "`🔵 der Tag (die Tage)` — said when leaving a shop, bakery, or ending a call (`🟢 das Wochenende, die Wochenenden` -\u003e *Schönes Wochenende!* on Fridays).",
+                       "german":  "Schönen Tag noch!"
+                   },
+                   {
+                       "english":  "Excuse me, a quick question...",
+                       "section":  "Greeting \u0026 Politeness (*Begrüßung \u0026 Höflichkeit*)",
+                       "note":  "`🔴 die Entschuldigung (die Entschuldigungen)`, `🔴 die Frage (die Fragen)`. Street shortcut: *Entschuldigen Sie, kurze Frage ...*",
+                       "german":  "Entschuldigung, eine Frage ..."
+                   },
+                   {
+                       "english":  "No problem / My pleasure!",
+                       "section":  "Greeting \u0026 Politeness (*Begrüßung \u0026 Höflichkeit*)",
+                       "note":  "`🟢 das Problem (die Probleme)` — warm response to *Danke*; in shops/restaurants, *Sehr gerne!* sounds polite and natural.",
+                       "german":  "Kein Problem / Gerne!"
+                   },
+                   {
+                       "english":  "Keep the change.",
+                       "section":  "Shops, Bakeries \u0026 Cafés (*Einkaufen \u0026 Gastronomie*)",
+                       "note":  "Hand cash to the server/cashier and say *Stimmt so* instead of waiting for coins.",
+                       "german":  "Stimmt so."
+                   },
+                   {
+                       "english":  "To go / takeaway, please.",
+                       "section":  "Shops, Bakeries \u0026 Cafés (*Einkaufen \u0026 Gastronomie*)",
+                       "note":  "Counterpart: *Zum Hieressen* (for here). Essential at bakeries, cafés, and *Döner* shops.",
+                       "german":  "Zum Mitnehmen, bitte."
+                   },
+                   {
+                       "english":  "By card / Cash, please.",
+                       "section":  "Shops, Bakeries \u0026 Cafés (*Einkaufen \u0026 Gastronomie*)",
+                       "note":  "Cashier asks: *Zusammen oder getrennt?* (Together or separate?) / *Bar oder mit Karte?* (`🔴 die Karte, die Karten`).",
+                       "german":  "Mit Karte, bitte. / Bar, bitte."
+                   },
+                   {
+                       "english":  "I would like two bread rolls, please.",
+                       "section":  "Shops, Bakeries \u0026 Cafés (*Einkaufen \u0026 Gastronomie*)",
+                       "note":  "Politer and far more natural than *Ich will* (`🟢 das Brötchen, die Brötchen`). Street: *Zwei Brötchen, bitte!*",
+                       "german":  "Ich hätte gern zwei Brötchen, bitte."
+                   },
+                   {
+                       "english":  "*Schreiben* Teil 2 (Email)",
+                       "section":  "Goethe A1 Exam Templates (*Prüfungsbausteine*)",
+                       "note":  "Safe formal/semi-formal opener. Informal: *Ich lade dich herzlich ein!*",
+                       "german":  "Ich möchte Sie herzlich zu ... einladen."
+                   },
+                   {
+                       "english":  "*Sprechen* Teil 3 (Requests)",
+                       "section":  "Goethe A1 Exam Templates (*Prüfungsbausteine*)",
+                       "note":  "Polite modal request (`können` at V2, infinitive at end). Also works as: *Geben Sie mir bitte ...*",
+                       "german":  "Können Sie mir bitte ... geben/sagen?"
+                   },
+                   {
+                       "english":  "Could you please repeat that?",
+                       "section":  "Asking for Help \u0026 Clarification (*Um Hilfe bitten*)",
+                       "note":  "Essential for *Bürgeramt*, phone calls, and *Sprechen* exam if you miss a word. Street: *Wie bitte?* / *Noch einmal, bitte.*",
+                       "german":  "Können Sie das bitte wiederholen?"
+                   },
+                   {
+                       "english":  "Could you speak a bit slower, please?",
+                       "section":  "Asking for Help \u0026 Clarification (*Um Hilfe bitten*)",
+                       "note":  "High-value survival chunk in Germany; always lowers the speaker\u0027s speed immediately.",
+                       "german":  "Könnten Sie bitte etwas langsamer sprechen?"
+                   },
+                   {
+                       "english":  "How do I get to the train station?",
+                       "section":  "Daily Life \u0026 Orientation (*Alltag \u0026 Orientierung*)",
+                       "note":  "`🔵 der Bahnhof (die Bahnhöfe)`. `zu + dem = zum` (Dativ). Add *Am besten mit 🔴 der U-Bahn (die U-Bahnen)?*",
+                       "german":  "Wie komme ich zum Bahnhof?"
+                   },
+                   {
+                       "english":  "I have an appointment at ... o\u0027clock.",
+                       "section":  "Daily Life \u0026 Orientation (*Alltag \u0026 Orientierung*)",
+                       "note":  "`🔵 der Termin (die Termine)` takes Akkusativ (`einen Termin`). Essential for *Bürgeramt*, *Arzt*, and *Bank*.",
+                       "german":  "Ich habe einen Termin um ... Uhr."
+                   }
+               ],
+    "checked_lessons":  [
+
+                        ],
+    "server_date":  "2026-12-09",
+    "day_num":  3
+}
