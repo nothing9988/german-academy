@@ -1523,6 +1523,121 @@
     @media (max-width: 820px) {
       .lesson-hero-grid, .exam-street-grid { grid-template-columns: 1fr; }
     }
+
+    /* LingQ-Style Graded Story & Shadowing Reader (#view-story) */
+    .routine-details {
+      max-width: 960px;
+      margin: 0 auto 20px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 16px;
+      box-shadow: var(--shadow-sm);
+    }
+    .routine-details summary {
+      cursor: pointer;
+      font-weight: 800;
+      font-size: 0.9rem;
+      color: var(--text);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      list-style: none;
+    }
+    .routine-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .routine-pill {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.81rem;
+      line-height: 1.45;
+    }
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 0.95fr;
+      gap: 18px;
+      align-items: start;
+    }
+    .story-sent {
+      background: #ffffff;
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 10px;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .story-sent.playing {
+      border-color: var(--emerald);
+      background: #ecfdf5;
+    }
+    .story-sent-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .story-num {
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: var(--royal);
+      background: var(--royal-soft);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .story-de {
+      font-size: 1.03rem;
+      font-weight: 600;
+      line-height: 1.75;
+      color: #111827;
+    }
+    .story-tok {
+      cursor: pointer;
+      padding: 1px 2px;
+      border-radius: 5px;
+      transition: background 0.12s;
+    }
+    .story-tok:hover { background: #e0e7ff; }
+    .story-tok.in-glossary { border-bottom: 2px dotted #3b82f6; }
+    .story-tok.w-learning { background: #fef3c7; border-bottom: 2px solid #d97706; }
+    .story-tok.w-known { background: #dcfce7; border-bottom: 2px solid #05b865; }
+    .story-tok.w-active { outline: 2px solid var(--royal); background: #dbeafe; }
+    .story-en-box {
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.85rem;
+      color: #374151;
+      line-height: 1.5;
+    }
+    .story-inspector {
+      position: sticky;
+      top: 80px;
+      background: #ffffff;
+      border: 1.5px solid #bfdbfe;
+      border-radius: 16px;
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .recall-diff-box {
+      margin-top: 8px;
+      padding: 8px 12px;
+      border-radius: 9px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      font-size: 0.84rem;
+      line-height: 1.5;
+    }
+    @media (max-width: 860px) {
+      .story-grid { grid-template-columns: 1fr; }
+      .story-inspector { position: static; }
+    }
   </style>
 </head>
 <body>
@@ -1743,10 +1858,23 @@
         <p id="a1Subtitle">Every A1 topic ordered from zero pronunciation basics to Goethe-Zertifikat A1 readiness.</p>
       </div>
 
-      <div class="course-overview-grid" style="max-width:960px;margin:0 auto 24px;">
+      <div class="course-overview-grid" style="max-width:960px;margin:0 auto 14px;">
         <div class="progress-track" aria-label="A1 syllabus progress"><div id="courseProgressFill" class="progress-fill" style="width:0%"></div></div>
         <span id="courseProgressLabel" class="status-pill ok">0 / 66 Lessons Done (0%)</span>
       </div>
+
+      <details class="routine-details">
+        <summary>
+          <span>⏱️ Intensive 2.5–3 hr/day Polyglot System (Target: Early A2 Unlock Before Feb 1)</span>
+          <span class="pq-badge" style="background:var(--emerald-soft);color:var(--emerald-dark);">4 Strands + Anki Guide ▾</span>
+        </summary>
+        <div class="routine-grid">
+          <div class="routine-pill"><b>1. Study &amp; Drills (50m)</b><br>Read Visual Guide + pass Micro-Practice (<em>Language-Focused</em>).</div>
+          <div class="routine-pill"><b>2. Graded Story &amp; Input (40m)</b><br>Open Module Story (<em>LingQ</em> click-words + DW Nicos Weg).</div>
+          <div class="routine-pill"><b>3. Shadowing &amp; Output (40m)</b><br>Hands-free Story Shadowing (+2.5s pause) + Bidirectional Recall.</div>
+          <div class="routine-pill"><b>4. Anki FSRS (20m)</b><br><b>10–15/day</b> <em>Wortliste</em> + <b>10–12/day</b> <code>a1_module_chunks_M1_M9.tsv</code> in <em>02_Chunks</em>!</div>
+        </div>
+      </details>
 
       <div id="a1ModuleCubes" class="cube-grid"></div>
     </section>
@@ -1767,6 +1895,15 @@
         <span id="lessonCrumb" class="crumb-trail">Home / Levels / A1 / Module / Lesson</span>
       </div>
       <div id="lessonDetailBody"></div>
+    </section>
+
+    <!-- SCREEN 4C: LINGQ-STYLE GRADED STORY & SHADOWING WORKSPACE -->
+    <section id="view-story" class="page-view">
+      <div class="top-crumb-bar">
+        <button class="btn" onclick="openModule(CURRENT_MODULE_NUM || 1)">← Back to Module</button>
+        <span id="storyCrumb" class="crumb-trail">Home / Levels / A1 / Module / Graded Story</span>
+      </div>
+      <div id="storyDetailBody"></div>
     </section>
 
     <!-- SCREEN 5: A2 / B1 / B2 TRACK OVERVIEW PAGE -->
@@ -2000,9 +2137,10 @@
     let COURSE_MAP = null;
     let PRACTICES = null;
     let GUIDES = null;
+    let STORIES = null;
     let VOCAB = [];
     let TODAY = null;
-    let PROGRESS = { reps: {}, videos_watched: {}, dictation_correct: 0, daily_checklist: {}, lesson_practices: {} };
+    let PROGRESS = { reps: {}, videos_watched: {}, dictation_correct: 0, daily_checklist: {}, lesson_practices: {}, story_words: {}, stories_done: {} };
     const OPEN_PRACTICE_LESSONS = new Set();
     const ACTIVE_EX_IDX = {};
     const WRONG_ATTEMPTS = {};
@@ -2785,18 +2923,26 @@
 
     let CURRENT_MODULE_NUM = null;
     let CURRENT_LESSON_NUM = null;
+    let CURRENT_STORY_MOD = null;
     let LESSON_TAB = 'guide';
+    let STORY_MODE = 'lingq';
+    let STORY_SHADOW_PAUSE = true;
+    let STORY_PLAYING = false;
+    let STORY_ABORT = false;
+    let STORY_SELECTED = null;
 
     function goToView(viewId, updateHash = true) {
+      if (viewId !== 'story') stopStoryPlayback();
       document.querySelectorAll('.page-view').forEach(v => v.classList.remove('active'));
       const target = document.getElementById('view-' + viewId);
       if (target) target.classList.add('active');
-      const navKey = (viewId === 'a1' || viewId === 'module' || viewId === 'lesson' || viewId === 'track') ? 'levels' : viewId;
+      const navKey = (viewId === 'a1' || viewId === 'module' || viewId === 'lesson' || viewId === 'story' || viewId === 'track') ? 'levels' : viewId;
       document.querySelectorAll('.nav-link-btn').forEach(b => b.classList.toggle('active', b.dataset.view === navKey));
       if (updateHash) {
         let nextHash = `#${viewId}`;
         if (viewId === 'module' && CURRENT_MODULE_NUM) nextHash = `#a1/m${CURRENT_MODULE_NUM}`;
         else if (viewId === 'lesson' && CURRENT_MODULE_NUM && CURRENT_LESSON_NUM) nextHash = `#a1/m${CURRENT_MODULE_NUM}/l${CURRENT_LESSON_NUM}`;
+        else if (viewId === 'story' && CURRENT_STORY_MOD) nextHash = `#a1/m${CURRENT_STORY_MOD}/story`;
         if (window.location.hash !== nextHash) history.pushState(null, '', nextHash);
       }
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -2815,6 +2961,7 @@
     function openModule(modNum) {
       CURRENT_MODULE_NUM = modNum;
       CURRENT_LESSON_NUM = null;
+      CURRENT_STORY_MOD = null;
       renderModuleDetail(modNum);
       goToView('module');
     }
@@ -2822,9 +2969,19 @@
     function openLesson(modNum, lessonNum, initialTab = 'guide') {
       CURRENT_MODULE_NUM = modNum;
       CURRENT_LESSON_NUM = lessonNum;
+      CURRENT_STORY_MOD = null;
       LESSON_TAB = initialTab;
       renderLessonDetail(modNum, lessonNum);
       goToView('lesson');
+    }
+
+    function openStory(modNum) {
+      CURRENT_MODULE_NUM = modNum;
+      CURRENT_LESSON_NUM = null;
+      CURRENT_STORY_MOD = modNum;
+      STORY_SELECTED = null;
+      renderModuleStory(modNum);
+      goToView('story');
     }
 
     function openTrackOverview(levelCode) {
@@ -3563,7 +3720,8 @@
           <p class="group-rule" style="margin-bottom:14px;">${mod.goal}</p>
           ${allDone ? `<div class="mod-complete-banner"><span>🎉 Module ${modNum} Complete! Every lesson passed — this Module Cube is now green on A1.</span>${nextMod ? `<button type="button" class="btn primary" onclick="openModule(${nextMod})">Continue to Module ${nextMod} →</button>` : ''}</div>` : ''}
           <div class="actions">
-            <button type="button" id="toggleWholeModuleBtn" class="btn ${allDone ? 'green' : 'primary'}">${allDone ? '✓ Module Completed (Click to Unmark)' : '✓ Mark Entire Module Completed'}</button>
+            <button type="button" id="openModuleStoryBtn" class="btn primary">📖 Read Graded Story (LingQ + Audio)${PROGRESS?.stories_done?.[String(modNum)] ? ' ✓' : ''}</button>
+            <button type="button" id="toggleWholeModuleBtn" class="btn ${allDone ? 'green' : ''}">${allDone ? '✓ Module Completed (Click to Unmark)' : '✓ Mark Entire Module Completed'}</button>
             ${mod.shadowing_video ? `<a class="btn" href="${mod.shadowing_video.url}" target="_blank" rel="noopener">🎧 Shadowing Video: ${mod.shadowing_video.title}</a>` : ''}
             ${mod.extra_video ? `<a class="btn" href="${mod.extra_video.url}" target="_blank" rel="noopener">📺 Extra Guide: ${mod.extra_video.title}</a>` : ''}
             <button type="button" class="btn" onclick="openPracticeTab('bootcamp')">🛠️ Practice Lab</button>
@@ -3583,6 +3741,7 @@
         </div>
       `;
 
+      document.getElementById('openModuleStoryBtn').onclick = () => openStory(modNum);
       document.getElementById('toggleWholeModuleBtn').onclick = () => {
         toggleModuleLessons(mod.lessons.map(l => l.num), !allDone);
       };
@@ -3847,17 +4006,376 @@
       if (nextEntry) document.getElementById('nextLessonNavBtn').onclick = () => openLesson(nextEntry.modNum, nextEntry.lesson.num, 'guide');
     }
 
+    function stopStoryPlayback() {
+      STORY_ABORT = true;
+      STORY_PLAYING = false;
+      if ('speechSynthesis' in window) try { window.speechSynthesis.cancel(); } catch {}
+      document.querySelectorAll('.story-sent.playing').forEach(el => el.classList.remove('playing'));
+      const btn = document.getElementById('playFullStoryBtn');
+      if (btn) btn.textContent = '▶ Play Full Story';
+    }
+
+    function findWordMeaning(rawToken, sentenceText, story) {
+      const clean = String(rawToken || '').replace(/[🔵🔴🟢🟡.,!?;:"'„“()–—\-]/g, '').trim().toLowerCase();
+      if (!clean) return null;
+      const gList = story?.glossary || [];
+      // 1. Direct glossary key match
+      let hit = gList.find(g => g.key === clean);
+      // 2. Multi-word phrase glossary match appearing in sentenceText
+      if (!hit && sentenceText) {
+        const sLow = sentenceText.toLowerCase();
+        hit = gList.find(g => g.key.includes(' ') && g.key.split(/\s+/).includes(clean) && sLow.includes(g.key));
+      }
+      if (hit) return { ...hit, lookupKey: hit.key };
+
+      // 3. Fallback search inside 826-word A1 Vocab database
+      const vHit = VOCAB.find(v => (v.raw_word || '').trim().toLowerCase() === clean || (v.word || '').trim().toLowerCase() === clean);
+      if (vHit) {
+        return {
+          lookupKey: clean,
+          display: vHit.article ? `${vHit.article} ${vHit.word}` : vHit.word,
+          pos: vHit.pos_type || 'vocab',
+          articleTag: vHit.article || '',
+          plural: vHit.plural || '',
+          en: vHit.translation || '',
+          grammarTip: vHit.example_de ? `Example: "${vHit.example_de}" (${vHit.example_en})` : 'Matched from Goethe A1 Wortliste.',
+          audio: vHit.word_audio || ''
+        };
+      }
+      return {
+        lookupKey: clean,
+        display: rawToken.replace(/[.,!?;:"'„“()–—]/g, ''),
+        pos: 'word',
+        articleTag: '',
+        plural: '',
+        en: '(Click "🔊 Hear" or switch to Bilingual mode to see full sentence translation.)',
+        grammarTip: 'Core German sentence word — hear its pronunciation aloud and mark Learning or Known!',
+        audio: ''
+      };
+    }
+
+    function renderStoryInspector(story) {
+      const box = document.getElementById('storyInspectorSlot');
+      if (!box) return;
+      if (!STORY_SELECTED) {
+        const totalKnown = Object.values(PROGRESS.story_words || {}).filter(v => v === 'known').length;
+        const totalLearn = Object.values(PROGRESS.story_words || {}).filter(v => v === 'learning').length;
+        box.innerHTML = `
+          <div class="story-inspector">
+            <span class="pq-badge">LingQ Word Inspector</span>
+            <h3 style="margin:8px 0 6px;font-size:1.05rem;">👆 Click ANY German word on the left!</h3>
+            <p style="font-size:0.86rem;color:var(--muted);line-height:1.55;margin-bottom:12px;">Click any word in the story to hear native audio, see its grammar tip &amp; color-coded article (from M3+), and track it just like LingQ!</p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;font-size:0.8rem;">
+              <span class="tag" style="background:#fef3c7;color:#92400e;border-color:#fde68a;">★ Learning: ${totalLearn}</span>
+              <span class="tag done">✓ Known: ${totalKnown}</span>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      const item = STORY_SELECTED.item;
+      const curState = PROGRESS.story_words?.[item.lookupKey] || '';
+      const badgeCol = item.articleTag.startsWith('der') ? 'var(--der)' : item.articleTag.startsWith('die') ? 'var(--die)' : item.articleTag.startsWith('das') ? 'var(--das)' : 'var(--royal)';
+
+      box.innerHTML = `
+        <div class="story-inspector">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+            <span class="pq-badge">${escHtml(item.pos || 'word')}</span>
+            ${item.articleTag ? `<span class="pq-badge" style="background:${badgeCol};color:#fff;">${escHtml(item.articleTag)}${item.plural ? ' · ' + escHtml(item.plural) : ''}</span>` : ''}
+          </div>
+          <h3 style="font-size:1.35rem;font-weight:800;margin-bottom:4px;">${escHtml(item.display)}</h3>
+          <div style="font-size:1.02rem;font-weight:700;color:var(--emerald-dark);margin-bottom:10px;">${escHtml(item.en)}</div>
+          <div class="trick-card" style="margin:0 0 12px;font-size:0.84rem;">${formatRichText(item.grammarTip)}</div>
+          <div class="actions" style="margin-bottom:12px;">
+            <button type="button" id="inspHearWord" class="btn primary">🔊 Hear Word</button>
+            <button type="button" id="inspHearSent" class="btn">🗣️ Hear Sentence</button>
+          </div>
+          <div style="border-top:1px solid var(--border);padding-top:10px;display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" id="markLearnWord" class="btn ${curState === 'learning' ? 'primary' : ''}" style="flex:1;background:${curState === 'learning' ? '#d97706' : ''};border-color:${curState === 'learning' ? '#d97706' : ''};">★ Learning</button>
+            <button type="button" id="markKnownWord" class="btn ${curState === 'known' ? 'green' : ''}" style="flex:1;">✓ Known Word</button>
+          </div>
+        </div>
+      `;
+
+      document.getElementById('inspHearWord').onclick = () => playFile(item.audio || '', SPEED, item.display.replace(/[🔵🔴🟢🟡]/g, ''));
+      document.getElementById('inspHearSent').onclick = () => playFile('', SPEED, STORY_SELECTED.sentenceText);
+      document.getElementById('markLearnWord').onclick = async () => {
+        if (!PROGRESS.story_words) PROGRESS.story_words = {};
+        PROGRESS.story_words[item.lookupKey] = (curState === 'learning') ? '' : 'learning';
+        await saveProgress();
+        renderModuleStory(CURRENT_STORY_MOD);
+      };
+      document.getElementById('markKnownWord').onclick = async () => {
+        if (!PROGRESS.story_words) PROGRESS.story_words = {};
+        PROGRESS.story_words[item.lookupKey] = (curState === 'known') ? '' : 'known';
+        await saveProgress();
+        renderModuleStory(CURRENT_STORY_MOD);
+      };
+    }
+
+    function renderModuleStory(modNum) {
+      const story = STORIES?.stories?.[String(modNum)];
+      const body = document.getElementById('storyDetailBody');
+      if (!story || !body) return;
+
+      const storyDone = !!PROGRESS?.stories_done?.[String(modNum)];
+      const gKeys = new Set((story.glossary || []).map(g => g.key));
+      const gPhraseWords = new Set();
+      (story.glossary || []).forEach(g => { if (g.key.includes(' ')) g.key.split(/\s+/).forEach(w => gPhraseWords.add(w)); });
+
+      document.getElementById('storyCrumb').textContent = `Home / Levels / A1 / Module ${modNum} / Story ${modNum}`;
+      body.innerHTML = '';
+
+      // Story Hero & Controls
+      const hero = document.createElement('div');
+      hero.className = 'lesson-hero-shell';
+      hero.innerHTML = `
+        <div class="lesson-hero-grid">
+          <div>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px;">
+              <span class="cube-mod-num ${storyDone ? 'done' : ''}">Module ${modNum} · Graded Story</span>
+              <span class="tag ${storyDone ? 'done' : ''}">${storyDone ? '✓ Story Completed' : `${story.sentences.length} Lines · LingQ + Audio`}</span>
+            </div>
+            <h2 style="font-size:1.45rem;font-weight:800;margin-bottom:8px;">${escHtml(story.title)}</h2>
+            <p style="font-size:0.92rem;color:#374151;line-height:1.55;margin-bottom:10px;">${escHtml(story.subtitle)}</p>
+            <div class="trick-card" style="margin:0 0 14px;font-size:0.83rem;"><strong>🎯 Polyglot Level Guard:</strong> ${formatRichText(story.levelNote)}</div>
+            <div class="actions" style="align-items:center;">
+              <button type="button" id="playFullStoryBtn" class="btn primary">${STORY_PLAYING ? '⏹ Stop Audio' : '▶ Play Full Story'}</button>
+              <label style="display:inline-flex;align-items:center;gap:6px;font-size:0.83rem;font-weight:700;cursor:pointer;padding:6px 10px;border:1px solid var(--border-strong);border-radius:9px;background:#fff;">
+                <input type="checkbox" id="shadowPauseChk" ${STORY_SHADOW_PAUSE ? 'checked' : ''} /> 🗣️ +2.5s Shadow Pause
+              </label>
+              <div class="speed-mini" id="storySpeedBar"></div>
+            </div>
+          </div>
+          ${story.heroImage ? `<div class="lesson-poster"><img src="${escHtml(story.heroImage)}" alt="Story illustration"/><div class="lesson-poster-cap">StoryLearning + Comprehensible Input (M${modNum})</div></div>` : ''}
+        </div>
+        <div class="lesson-mode-tabs" style="margin-top:14px;margin-bottom:0;">
+          <button type="button" class="lesson-mode-btn ${STORY_MODE === 'lingq' ? 'active' : ''}" data-sm="lingq">📖 1. LingQ Reading (Click Words)</button>
+          <button type="button" class="lesson-mode-btn ${STORY_MODE === 'bilingual' ? 'active' : ''}" data-sm="bilingual">🌐 2. Bilingual (DE + EN + Tips)</button>
+          <button type="button" class="lesson-mode-btn ${STORY_MODE === 'recall' ? 'active' : ''}" data-sm="recall">🔁 3. Bidirectional Recall (Lampariello)</button>
+        </div>
+      `;
+      body.appendChild(hero);
+
+      // Speed buttons
+      const spBar = document.getElementById('storySpeedBar');
+      [0.7, 0.85, 1.0].forEach(sp => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = sp.toFixed(2).replace(/\.00$/, '.0') + 'x';
+        if (Math.abs(SPEED - sp) < 0.02) b.classList.add('active');
+        b.onclick = () => { SPEED = sp; renderModuleStory(modNum); };
+        spBar.appendChild(b);
+      });
+
+      document.getElementById('shadowPauseChk').onchange = (e) => { STORY_SHADOW_PAUSE = !!e.target.checked; };
+      hero.querySelectorAll('[data-sm]').forEach(btn => {
+        btn.onclick = () => { STORY_MODE = btn.dataset.sm; renderModuleStory(modNum); };
+      });
+
+      document.getElementById('playFullStoryBtn').onclick = async () => {
+        if (STORY_PLAYING) { stopStoryPlayback(); return; }
+        STORY_ABORT = false;
+        STORY_PLAYING = true;
+        document.getElementById('playFullStoryBtn').textContent = '⏹ Stop Audio';
+        for (let i = 0; i < story.sentences.length; i++) {
+          if (STORY_ABORT) break;
+          document.querySelectorAll('.story-sent').forEach(el => el.classList.remove('playing'));
+          const card = document.querySelector(`.story-sent[data-sidx="${i}"]`);
+          if (card) { card.classList.add('playing'); card.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }
+          await playFile('', SPEED, story.sentences[i].de);
+          if (STORY_ABORT) break;
+          if (STORY_SHADOW_PAUSE) await sleep(2400);
+        }
+        stopStoryPlayback();
+      };
+
+      // Two-Column Reader
+      const reader = document.createElement('div');
+      reader.className = 'story-grid';
+      const leftCol = document.createElement('div');
+      const rightCol = document.createElement('div');
+      rightCol.id = 'storyInspectorSlot';
+
+      story.sentences.forEach((sent, idx) => {
+        const sDiv = document.createElement('div');
+        sDiv.className = 'story-sent';
+        sDiv.dataset.sidx = String(idx);
+
+        const head = document.createElement('div');
+        head.className = 'story-sent-head';
+        head.innerHTML = `<span class="story-num">Line ${idx + 1}</span>`;
+        const hBtns = document.createElement('div');
+        hBtns.style.cssText = 'display:flex;gap:6px;';
+        const playLineBtn = document.createElement('button');
+        playLineBtn.type = 'button';
+        playLineBtn.className = 'btn';
+        playLineBtn.style.cssText = 'padding:4px 10px;font-size:0.78rem;';
+        playLineBtn.textContent = '🔊 Hear';
+        playLineBtn.onclick = () => playFile('', SPEED, sent.de);
+        hBtns.appendChild(playLineBtn);
+
+        if (STORY_MODE === 'lingq') {
+          const toggleEnBtn = document.createElement('button');
+          toggleEnBtn.type = 'button';
+          toggleEnBtn.className = 'btn';
+          toggleEnBtn.style.cssText = 'padding:4px 10px;font-size:0.78rem;';
+          toggleEnBtn.textContent = '👁 EN';
+          toggleEnBtn.onclick = () => {
+            const box = sDiv.querySelector('.story-en-box');
+            if (box) box.style.display = box.style.display === 'none' ? 'block' : 'none';
+          };
+          hBtns.appendChild(toggleEnBtn);
+        }
+        head.appendChild(hBtns);
+        sDiv.appendChild(head);
+
+        if (STORY_MODE === 'recall') {
+          // Bidirectional Recall (English visible -> write German back -> compare)
+          const enPrompt = document.createElement('div');
+          enPrompt.style.cssText = 'font-weight:700;font-size:0.96rem;color:#111827;margin:6px 0 8px;';
+          enPrompt.textContent = sent.en;
+          sDiv.appendChild(enPrompt);
+
+          const inp = document.createElement('input');
+          inp.type = 'text';
+          inp.className = 'pq-input';
+          inp.placeholder = 'Translate back into German from memory...';
+          sDiv.appendChild(inp);
+
+          const cmpBtn = document.createElement('button');
+          cmpBtn.type = 'button';
+          cmpBtn.className = 'btn primary';
+          cmpBtn.style.cssText = 'padding:6px 12px;font-size:0.82rem;';
+          cmpBtn.textContent = '👁 Compare With Original German';
+          const out = document.createElement('div');
+          out.className = 'recall-diff-box';
+          out.style.display = 'none';
+          cmpBtn.onclick = () => {
+            const score = scoreGermanMatch(sent.de, inp.value || '');
+            out.style.display = 'block';
+            out.innerHTML = `<div><b>Match: ${score.pct}%</b> ${inp.value ? `(${score.html})` : ''}</div><div style="margin-top:4px;color:var(--emerald-dark);font-weight:800;">Original: ${escHtml(sent.de)}</div><div style="font-size:0.78rem;color:var(--muted);margin-top:3px;">${formatRichText(sent.tip)}</div>`;
+          };
+          sDiv.appendChild(cmpBtn);
+          sDiv.appendChild(out);
+        } else {
+          // Tokenize DE sentence cleanly for clickable LingQ words
+          const pDe = document.createElement('div');
+          pDe.className = 'story-de';
+          const parts = sent.de.split(/(\s+)/);
+          parts.forEach(part => {
+            if (!part) return;
+            if (/^\s+$/.test(part)) { pDe.appendChild(document.createTextNode(part)); return; }
+            const span = document.createElement('span');
+            const cleanLower = part.replace(/[🔵🔴🟢🟡.,!?;:"'„“()–—\-]/g, '').trim().toLowerCase();
+            const matchedInfo = findWordMeaning(part, sent.de, story);
+            const lookupKey = matchedInfo?.lookupKey || cleanLower;
+            const wState = PROGRESS?.story_words?.[lookupKey] || '';
+            const hasGloss = gKeys.has(cleanLower) || gPhraseWords.has(cleanLower);
+            span.className = 'story-tok' + (hasGloss ? ' in-glossary' : '') + (wState === 'learning' ? ' w-learning' : '') + (wState === 'known' ? ' w-known' : '') + (STORY_SELECTED?.tokenIdx === `${idx}:${part}` ? ' w-active' : '');
+            span.textContent = part;
+            span.onclick = () => {
+              STORY_SELECTED = { tokenIdx: `${idx}:${part}`, sentenceText: sent.de, item: matchedInfo };
+              document.querySelectorAll('.story-tok.w-active').forEach(el => el.classList.remove('w-active'));
+              span.classList.add('w-active');
+              renderStoryInspector(story);
+            };
+            pDe.appendChild(span);
+          });
+          sDiv.appendChild(pDe);
+
+          const enDiv = document.createElement('div');
+          enDiv.className = 'story-en-box';
+          enDiv.style.display = STORY_MODE === 'bilingual' ? 'block' : 'none';
+          enDiv.innerHTML = `<div><b>EN:</b> ${escHtml(sent.en)}</div>${sent.tip ? `<div style="margin-top:4px;color:var(--royal);"><b>💡 Tip:</b> ${formatRichText(sent.tip)}</div>` : ''}`;
+          sDiv.appendChild(enDiv);
+        }
+
+        leftCol.appendChild(sDiv);
+      });
+
+      // Comprehension Check + Complete Story
+      if (story.quiz?.length) {
+        const qBox = document.createElement('div');
+        qBox.className = 'guide-sec';
+        qBox.style.marginTop = '14px';
+        qBox.innerHTML = `<h3>✅ Story Comprehension Check (Goethe Lesen Skill)</h3>`;
+        story.quiz.forEach((q, qi) => {
+          const itemDiv = document.createElement('div');
+          itemDiv.style.marginBottom = '12px';
+          itemDiv.innerHTML = `<div style="font-weight:700;font-size:0.9rem;margin-bottom:6px;">${qi + 1}. ${escHtml(q.prompt)}</div>`;
+          const opts = document.createElement('div');
+          opts.className = 'pq-opts';
+          const fb = document.createElement('div');
+          fb.className = 'pq-feedback';
+          fb.style.display = 'none';
+          q.options.forEach((opt, oi) => {
+            const ob = document.createElement('button');
+            ob.type = 'button';
+            ob.className = 'pq-opt';
+            ob.textContent = opt;
+            ob.onclick = () => {
+              opts.querySelectorAll('.pq-opt').forEach(b => b.classList.remove('wrong', 'correct'));
+              if (oi === q.answer) {
+                ob.classList.add('correct');
+                fb.className = 'pq-feedback ok';
+                fb.style.display = 'block';
+                fb.innerHTML = `✓ Richtig! ${formatRichText(q.why)}`;
+              } else {
+                ob.classList.add('wrong');
+                fb.className = 'pq-feedback err';
+                fb.style.display = 'block';
+                fb.textContent = 'Check the story text again!';
+              }
+            };
+            opts.appendChild(ob);
+          });
+          itemDiv.appendChild(opts);
+          itemDiv.appendChild(fb);
+          qBox.appendChild(itemDiv);
+        });
+        const doneBtn = document.createElement('button');
+        doneBtn.type = 'button';
+        doneBtn.className = `btn ${storyDone ? 'green' : 'primary'}`;
+        doneBtn.textContent = storyDone ? '✓ Story Completed (Click to Unmark)' : '✓ Mark Module Story Read';
+        doneBtn.onclick = async () => {
+          if (!PROGRESS.stories_done) PROGRESS.stories_done = {};
+          PROGRESS.stories_done[String(modNum)] = !storyDone;
+          await saveProgress();
+          renderModuleStory(modNum);
+        };
+        qBox.appendChild(doneBtn);
+        leftCol.appendChild(qBox);
+      }
+
+      reader.appendChild(leftCol);
+      reader.appendChild(rightCol);
+      body.appendChild(reader);
+      renderStoryInspector(story);
+    }
+
     function applyHashRoute() {
       const h = (window.location.hash || '#home').toLowerCase();
       if (h === '#levels') return goToView('levels', false);
       if (h === '#a1') return goToView('a1', false);
       if (h === '#a2' || h === '#b1' || h === '#b2') return openTrackOverview(h.slice(1).toUpperCase());
+      const sm = h.match(/^#a1\/m(\d+)\/story$/);
+      if (sm) {
+        const mn = parseInt(sm[1], 10);
+        CURRENT_MODULE_NUM = mn;
+        CURRENT_LESSON_NUM = null;
+        CURRENT_STORY_MOD = mn;
+        renderModuleStory(mn);
+        return goToView('story', false);
+      }
       const lm = h.match(/^#a1\/m(\d+)\/l(\d+)$/);
       if (lm) {
         const mn = parseInt(lm[1], 10);
         const ln = parseInt(lm[2], 10);
         CURRENT_MODULE_NUM = mn;
         CURRENT_LESSON_NUM = ln;
+        CURRENT_STORY_MOD = null;
         renderLessonDetail(mn, ln);
         return goToView('lesson', false);
       }
@@ -3867,6 +4385,7 @@
         if (n >= 1 && n <= maxMods) {
           CURRENT_MODULE_NUM = n;
           CURRENT_LESSON_NUM = null;
+          CURRENT_STORY_MOD = null;
           renderModuleDetail(n);
           return goToView('module', false);
         }
@@ -3887,18 +4406,20 @@
         chromeBtn.onclick = () => alert('Running live on the web! Your spoken reps, dictations, and checkboxes auto-save in this browser.');
       }
 
-      const [cRes, cmRes, vRes, pRes, gRes] = await Promise.all([
+      const [cRes, cmRes, vRes, pRes, gRes, sRes] = await Promise.all([
         fetch('./data/curriculum.json'),
         fetch('./data/course_map.json'),
         fetch('./data/vocab.json'),
         fetch('./data/lesson_practices.json'),
-        fetch('./data/lesson_guides.json')
+        fetch('./data/lesson_guides.json'),
+        fetch('./data/module_stories.json')
       ]);
       CURRICULUM = await cRes.json();
       COURSE_MAP = await cmRes.json();
       VOCAB = await vRes.json();
       PRACTICES = await pRes.json();
       GUIDES = await gRes.json();
+      STORIES = await sRes.json();
 
       if (IS_LOCAL) {
         try { TODAY = await (await fetch('./api/today')).json(); } catch {}
@@ -3918,6 +4439,8 @@
       if (!PROGRESS.videos_watched) PROGRESS.videos_watched = {};
       if (!PROGRESS.daily_checklist) PROGRESS.daily_checklist = {};
       if (!PROGRESS.lesson_practices) PROGRESS.lesson_practices = {};
+      if (!PROGRESS.story_words) PROGRESS.story_words = {};
+      if (!PROGRESS.stories_done) PROGRESS.stories_done = {};
       if (!IS_LOCAL && Array.isArray(PROGRESS.checked_lessons)) {
         TODAY.checked_lessons = PROGRESS.checked_lessons;
         recomputeStaticToday();

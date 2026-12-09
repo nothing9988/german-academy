@@ -1,19 +1,25 @@
 {
-    "checked_lessons":  [
-
-                        ],
-    "lesson_practices":  {
-
-                         },
-    "videos_watched":  {
-
-                       },
-    "dictation_correct":  0,
     "reps":  {
 
              },
     "daily_checklist":  {
 
                         },
-    "updated_at":  "2026-12-09T18:47:26"
+    "story_words":  {
+
+                    },
+    "checked_lessons":  [
+
+                        ],
+    "stories_done":  {
+
+                     },
+    "dictation_correct":  0,
+    "videos_watched":  {
+
+                       },
+    "lesson_practices":  {
+
+                         },
+    "updated_at":  "2026-12-09T19:36:23"
 }

@@ -1,0 +1,1593 @@
+{
+  "version": 1,
+  "totalStories": 9,
+  "stories": {
+    "1": {
+      "moduleNum": 1,
+      "title": "Story 1: Tag 1 in Berlin — Kaffee, Zahlen & Buchstaben",
+      "subtitle": "Meeting strangers politely in the morning, catching fast numbers 0–100, and spelling your name (L01–L05 only — zero unexplained articles!)",
+      "levelNote": "Strictly uses M1 greetings, polite chunks, numbers 0–100 & Buchstabieren spelling. Notice ALL nouns start with capitals!",
+      "heroImage": "./assets/m1.jpg",
+      "sentences": [
+        {
+          "de": "Guten Morgen! Entschuldigen Sie, bitte!",
+          "en": "Good morning! Excuse me, please!",
+          "tip": "Capitalize Morgen! Use \"Entschuldigen Sie, bitte!\" politely with strangers."
+        },
+        {
+          "de": "Guten Morgen! Kein Problem, bitte schön?",
+          "en": "Good morning! No problem, how can I help?",
+          "tip": "\"Bitte schön?\" with a rising tone means \"Yes, how may I help you?\""
+        },
+        {
+          "de": "Vielen Dank! Ich suche Zimmer siebzehn.",
+          "en": "Thank you very much! I am looking for room 17.",
+          "tip": "17 = siebzehn (drop -en from sieben!). Capital D on Dank, Capital Z on Zimmer."
+        },
+        {
+          "de": "Wie bitte? Noch einmal, bitte — etwas langsamer!",
+          "en": "Pardon? One more time, please — a bit slower!",
+          "tip": "Essential rescue combo when someone speaks fast in Germany!"
+        },
+        {
+          "de": "Kein Problem: Zimmer eins – sieben, nicht siebzig!",
+          "en": "No problem: room one-seven, not seventy!",
+          "tip": "Notice 17 (siebzehn) vs 70 (siebzig) — both drop \"-en\"!"
+        },
+        {
+          "de": "Ah, super! Und wie ist Ihre Nummer? Null – eins – fünf – zwo?",
+          "en": "Ah, great! And what is your number? Zero – one – five – two?",
+          "tip": "Over phones or noisy halls, Germans say \"zwo\" instead of \"zwei\" so it doesn’t clash with \"drei\"!"
+        },
+        {
+          "de": "Fast richtig: null – eins – sieben – sechs – vierundsechzig.",
+          "en": "Almost right: 0 - 1 - 7 - 6 - 64.",
+          "tip": "Notice 64 = vier-und-sechzig (4 first, then und, then 60 without -s!)."
+        },
+        {
+          "de": "Wie schreibt man Ihren Namen? Können Sie das buchstabieren?",
+          "en": "How do you spell your name? Can you spell that?",
+          "tip": "Classic Goethe Sprechen Teil 1 examiner line!"
+        },
+        {
+          "de": "Gern! K – I – S – H – A – N. Und mein Nachname beginnt mit V wie Vogel.",
+          "en": "Gladly! K - I - S - H - A - N. And my last name starts with V (\"fau\") like Vogel.",
+          "tip": "German V sounds like English F (\"Vogel\" = bird), W sounds like V, J sounds like Y!"
+        },
+        {
+          "de": "Alles klar, vielen Dank! Bis bald und schönen Tag noch!",
+          "en": "Got it, thanks a lot! See you soon and have a nice day!",
+          "tip": "Friendly farewell to strangers: \"Schönen Tag noch!\" + \"Auf Wiedersehen!\""
+        }
+      ],
+      "glossary": [
+        {
+          "key": "morgen",
+          "display": "Morgen",
+          "pos": "noun",
+          "articleTag": "",
+          "plural": "",
+          "en": "morning",
+          "grammarTip": "Time greeting \"Guten Morgen!\" works until ~11 AM. Capitalize nouns!",
+          "audio": "kd_morgen-3198a15b.mp3"
+        },
+        {
+          "key": "entschuldigen sie",
+          "display": "Entschuldigen Sie",
+          "pos": "chunk",
+          "articleTag": "",
+          "plural": "",
+          "en": "Excuse me (formal)",
+          "grammarTip": "Polite formal imperative to catch a stranger’s attention.",
+          "audio": ""
+        },
+        {
+          "key": "vielen dank",
+          "display": "Vielen Dank",
+          "pos": "chunk",
+          "articleTag": "",
+          "plural": "",
+          "en": "Many thanks",
+          "grammarTip": "Stronger & warmer than bare Danke. Capital D on Dank!",
+          "audio": ""
+        },
+        {
+          "key": "siebzehn",
+          "display": "siebzehn",
+          "pos": "number",
+          "articleTag": "",
+          "plural": "",
+          "en": "17",
+          "grammarTip": "Drop \"-en\" from sieben -> siebzehn (not siebenzehn!).",
+          "audio": "kd_siebzehn-9dcbe85c.mp3"
+        },
+        {
+          "key": "wie bitte",
+          "display": "Wie bitte",
+          "pos": "chunk",
+          "articleTag": "",
+          "plural": "",
+          "en": "Pardon? / Excuse me?",
+          "grammarTip": "Always use \"Wie bitte?\" instead of blunt \"Was?\".",
+          "audio": ""
+        },
+        {
+          "key": "langsamer",
+          "display": "langsamer",
+          "pos": "adverb",
+          "articleTag": "",
+          "plural": "",
+          "en": "slower",
+          "grammarTip": "Say \"Etwas langsamer, bitte!\" whenever a native speaks fast.",
+          "audio": ""
+        },
+        {
+          "key": "siebzig",
+          "display": "siebzig",
+          "pos": "number",
+          "articleTag": "",
+          "plural": "",
+          "en": "70",
+          "grammarTip": "Drop \"-en\" from sieben -> siebzig (contrast 30 = dreißig with ß!).",
+          "audio": "kd_siebzig-73af6b7e.mp3"
+        },
+        {
+          "key": "zwo",
+          "display": "zwo",
+          "pos": "number",
+          "articleTag": "",
+          "plural": "",
+          "en": "two (phone clear)",
+          "grammarTip": "Used aloud so \"zwei\" isn’t misheard as \"drei\".",
+          "audio": ""
+        },
+        {
+          "key": "vierundsechzig",
+          "display": "vierundsechzig",
+          "pos": "number",
+          "articleTag": "",
+          "plural": "",
+          "en": "64",
+          "grammarTip": "Backwards flip: 4 (vier starts with V!) + und + 60 (sechzig drops -s!).",
+          "audio": ""
+        },
+        {
+          "key": "buchstabieren",
+          "display": "buchstabieren",
+          "pos": "verb",
+          "articleTag": "",
+          "plural": "",
+          "en": "to spell letter-by-letter",
+          "grammarTip": "Tested in EVERY Goethe A1 Sprechen Teil 1 exam.",
+          "audio": "kd_buchstabieren-cdaf3f3e.mp3"
+        },
+        {
+          "key": "vogel",
+          "display": "Vogel",
+          "pos": "noun",
+          "articleTag": "",
+          "plural": "",
+          "en": "bird",
+          "grammarTip": "Native German V sounds like English F (\"Foh-gel\").",
+          "audio": ""
+        },
+        {
+          "key": "bis bald",
+          "display": "Bis bald",
+          "pos": "chunk",
+          "articleTag": "",
+          "plural": "",
+          "en": "See you soon",
+          "grammarTip": "Friendly goodbye; formal safe option: \"Auf Wiedersehen!\".",
+          "audio": ""
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Welche Zimmernummer sucht Kishan?",
+          "options": [
+            "Zimmer 17",
+            "Zimmer 70",
+            "Zimmer 64"
+          ],
+          "answer": 0,
+          "why": "\"Zimmer siebzehn (eins-sieben)\" = Room 17!"
+        },
+        {
+          "prompt": "Warum sagt die Person \"zwo\" am Telefon?",
+          "options": [
+            "So 2 is not confused with 3 (drei)",
+            "It means 12",
+            "It is formal for 20"
+          ],
+          "answer": 0,
+          "why": "Germans say \"zwo\" aloud over phones/radios to prevent confusion with \"drei\"."
+        },
+        {
+          "prompt": "What trick solves \"vierundsechzig\" cleanly?",
+          "options": [
+            "Read 4 first, then und, then 60 -> 64",
+            "It means 46",
+            "Add 4 + 60 = 64 in words? Wait -> exact digit order is 6-4!"
+          ],
+          "answer": 0,
+          "why": "ones + und + tens -> 4 + 60 = 64!"
+        }
+      ]
+    },
+    "2": {
+      "moduleNum": 2,
+      "title": "Story 2: Neue Freunde im Deutschkurs — Wer bist du?",
+      "subtitle": "Meeting classmates and Prof. Weber, navigating du vs Sie, V2 word order & irregular verbs (L06–L15)",
+      "levelNote": "Practices self-introduction, age with \"sein\", no article before jobs, du vs Sie switch, Position-2 verb lock, and vowel-changing verbs!",
+      "heroImage": "./assets/m2.jpg",
+      "sentences": [
+        {
+          "de": "Hallo! Ich heiße Anna und komme aus Österreich. Wie heißt du?",
+          "en": "Hi! My name is Anna and I come from Austria. What is your name?",
+          "tip": "Casual \"du\" right away among fellow students!"
+        },
+        {
+          "de": "Hi Anna, freut mich! Ich bin Kishan, komme aus Indien und wohne jetzt in Berlin.",
+          "en": "Hi Anna, nice to meet you! I am Kishan, come from India and now live in Berlin.",
+          "tip": "Every clause locks the verb at Position 2 (\"komme\", \"wohne\")."
+        },
+        {
+          "de": "Wie alt bist du und welche Sprachen sprichst du?",
+          "en": "How old are you and which languages do you speak?",
+          "tip": "sprechen shifts e->i in du/er/sie/es: \"du sprichst\"!"
+        },
+        {
+          "de": "Ich bin vierundzwanzig Jahre alt und spreche Hindi, Englisch und ein bisschen Deutsch.",
+          "en": "I am 24 years old and speak Hindi, English and a little German.",
+          "tip": "Age ALWAYS uses \"sein\" (\"Ich bin ...\"), NEVER \"haben\"!"
+        },
+        {
+          "de": "Am Wochenende spiele ich Fußball. Was machst du beruflich?",
+          "en": "On the weekend I play football. What do you do for a living?",
+          "tip": "Look at V2 inversion: \"Am Wochenende\" (Pos 1) -> \"spiele\" (Pos 2) -> \"ich\" (Pos 3)!"
+        },
+        {
+          "de": "Ich bin Studentin. Aber hier kommt Herr Weber — er ist Lehrer!",
+          "en": "I am a student. Wait — here comes Mr. Weber — he is a teacher!",
+          "tip": "Professions after \"sein\" take NO article (\"Studentin\", \"Lehrer\")."
+        },
+        {
+          "de": "Guten Tag, Herr Weber! Wie geht es Ihnen?",
+          "en": "Hello, Mr. Weber! How are you?",
+          "tip": "Instant switch to formal \"Sie / Ihnen\" with a teacher or older stranger!"
+        },
+        {
+          "de": "Sehr gut, danke! Sprechen Sie alle gern Deutsch? Seid ihr bereit?",
+          "en": "Very good, thank you! Do you all like speaking German? Are you all ready?",
+          "tip": "\"Sie\" (capital S!) takes \"-en\"; \"ihr\" takes \"Seid\" with a D!"
+        },
+        {
+          "de": "Ja, wir warten nicht lange und fangen sofort an... Moment, er liest schnell!",
+          "en": "Yes, we don’t wait long and... wait, he reads fast!",
+          "tip": "lesen shifts e->ie in er/sie/es (\"er liest\"); warten inserts -e- for du/er/ihr (\"du wartest\")."
+        },
+        {
+          "de": "Kein Stress! Heute üben wir zusammen, und du schaffst das!",
+          "en": "No stress! Today we practice together, and you’ve got this!",
+          "tip": "V2 Inversion after \"Heute\": Heute (1) + üben (2) + wir (3)!"
+        }
+      ],
+      "glossary": [
+        {
+          "key": "österreich",
+          "display": "Österreich",
+          "pos": "noun",
+          "articleTag": "",
+          "plural": "",
+          "en": "Austria",
+          "grammarTip": "Countries without articles use \"aus Österreich\" (origin) & \"in Österreich\" (location).",
+          "audio": ""
+        },
+        {
+          "key": "sprichst",
+          "display": "sprichst",
+          "pos": "verb",
+          "articleTag": "",
+          "plural": "",
+          "en": "you speak (sprechen)",
+          "grammarTip": "Irregular e->i stem change ONLY in du (\"sprichst\") & er/sie/es (\"spricht\").",
+          "audio": ""
+        },
+        {
+          "key": "jahre",
+          "display": "Jahre",
+          "pos": "noun",
+          "articleTag": "",
+          "plural": "",
+          "en": "years",
+          "grammarTip": "Age idiom: \"Ich bin 24 Jahre alt\" — NEVER use \"habe\"!",
+          "audio": ""
+        },
+        {
+          "key": "beruflich",
+          "display": "beruflich",
+          "pos": "adverb",
+          "articleTag": "",
+          "plural": "",
+          "en": "professionally / for a job",
+          "grammarTip": "\"Was machst du beruflich?\" = standard polite question about someone’s career.",
+          "audio": ""
+        },
+        {
+          "key": "studentin",
+          "display": "Studentin",
+          "pos": "noun",
+          "articleTag": "",
+          "plural": "",
+          "en": "female university student",
+          "grammarTip": "No \"eine\" needed after \"bin / ist\"! Female jobs add \"-in\".",
+          "audio": ""
+        },
+        {
+          "key": "ihnen",
+          "display": "Ihnen",
+          "pos": "pronoun",
+          "articleTag": "",
+          "plural": "",
+          "en": "to you (formal)",
+          "grammarTip": "Always capitalize formal \"Ihnen\" & \"Sie\"!",
+          "audio": ""
+        },
+        {
+          "key": "seid",
+          "display": "Seid",
+          "pos": "verb",
+          "articleTag": "",
+          "plural": "",
+          "en": "are (you all - ihr)",
+          "grammarTip": "End in D (`Seid ihr...?`), NEVER T or \"sind\"!",
+          "audio": ""
+        },
+        {
+          "key": "liest",
+          "display": "liest",
+          "pos": "verb",
+          "articleTag": "",
+          "plural": "",
+          "en": "reads (lesen)",
+          "grammarTip": "e->ie shift ONLY in du/er/sie/es (\"du/er liest\", regular \"ihr lest\").",
+          "audio": ""
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Warum wechselt Anna zu \"Wie geht es Ihnen?\" mit Herrn Weber?",
+          "options": [
+            "Because Herr Weber is a teacher (formal Sie)",
+            "Because there are two people",
+            "Because she is angry"
+          ],
+          "answer": 0,
+          "why": "Teachers, elders, and strangers require formal \"Sie / Ihnen\"."
+        },
+        {
+          "prompt": "Welche Satzstellung stimmt nach \"Heute\" (Pos 1)?",
+          "options": [
+            "Heute üben wir zusammen.",
+            "Heute wir üben zusammen.",
+            "Wir heute üben zusammen."
+          ],
+          "answer": 0,
+          "why": "Golden V2 Rule: if \"Heute\" is Pos 1, verb \"üben\" MUST occupy Pos 2!"
+        },
+        {
+          "prompt": "Wie sagt man richtig \"She is a pilot\"?",
+          "options": [
+            "Sie ist Pilotin.",
+            "Sie hat Pilotin.",
+            "Sie ist eine Pilot."
+          ],
+          "answer": 0,
+          "why": "Drop the indefinite article for professions after \"sein\" and add \"-in\" for female!"
+        }
+      ]
+    },
+    "3": {
+      "moduleNum": 3,
+      "title": "Story 3: Die neue WG — Ein Zimmer, keine Angst & viele Suffixe!",
+      "subtitle": "Meeting your new German flatmates and cracking der / die / das + kein vs nicht naturally (L16–L21)",
+      "levelNote": "Unlocks color-coded articles (🔵 der, 🔴 die, 🟢 das, 🟡 die Pl.), suffix rules (-ung, -chen, -er), compounds, and kein vs nicht!",
+      "heroImage": "./assets/m3.jpg",
+      "sentences": [
+        {
+          "de": "Das ist Lukas, mein neuer Mitbewohner. Er ist Kellner und wurde neunzehnhundertsiebenundneunzig geboren.",
+          "en": "This is Lukas, my new roommate. He is a waiter and was born in 1997.",
+          "tip": "Year 1997 splits cleanly into \"neunzehnhundert-siebenundneunzig\"!"
+        },
+        {
+          "de": "Unsere Wohnung ist sehr hell und überhaupt nicht dunkel.",
+          "en": "Our apartment is very bright and not dark at all.",
+          "tip": "Ending \"-ung\" (die Wohnung) = ALWAYS feminine 🔴 die! Adjective after \"ist\" never changes!"
+        },
+        {
+          "de": "Hier ist das Wohnzimmer: der Tisch ist groß, und die Bücher sind neu.",
+          "en": "Here is the living room: the table is big, and the books are new.",
+          "tip": "Neuter \"das Buch\" ALWAYS becomes plural \"🟡 die Bücher\"!"
+        },
+        {
+          "de": "Schau, das ist eine Kaffeemaschine! Die Maschine ist modern und nicht teuer.",
+          "en": "Look, that’s a coffee maker! The machine is modern and not expensive.",
+          "tip": "First mention: \"eine\" (-e ends in -e -> 🔴 die!); 2nd mention switches to \"Die\"!"
+        },
+        {
+          "de": "Aber ich habe leider keine Tasse! Das ist kein Problem, nimm meine!",
+          "en": "Wait — unfortunately I have no mug! That’s no problem, take mine!",
+          "tip": "Negate nouns with \"keine Tasse\" / \"kein Problem\" (NEVER \"nicht eine\"!)."
+        },
+        {
+          "de": "Und wer ist das? – Das ist das Mädchen von nebenan, sie heißt Mia.",
+          "en": "And who is that? – That’s the girl from next door, her name is Mia.",
+          "tip": "SUFFIX TRICK: \"-chen\" ALWAYS overrides biological gender -> 🟢 das Mädchen!"
+        },
+        {
+          "de": "Sie bringt ein Brötchen und eine Zeitung für das Frühstück.",
+          "en": "She brings a bread roll and a newspaper for breakfast.",
+          "tip": "-chen = 🟢 das Brötchen; -ung = 🔴 die Zeitung! 100% predictable!"
+        },
+        {
+          "de": "Mein Computer steht auf dem Schreibtisch, aber der Drucker funktioniert heute nicht.",
+          "en": "My computer is on the desk, but the printer isn’t working today.",
+          "tip": "-er machines/tools -> 🔵 der Computer, der Drucker! \"nicht\" goes at the end to negate the verb!"
+        },
+        {
+          "de": "Öffne bitte die Haustür! – Das ist die Küche, nicht das Schlafzimmer!",
+          "en": "Please open the front door! – That’s the kitchen, not the bedroom!",
+          "tip": "COMPOUND RULE: Haus (das) + Tür (🔴 die) = 🔴 die Haustür (last word wins!)."
+        },
+        {
+          "de": "Wir haben keine Kinder und keinen Hund, aber viel Gesundheit und gute Laune!",
+          "en": "We have no children and no dog, but lots of health and good mood!",
+          "tip": "Plural uses \"keine Kinder\"; Masc Akk (\"haben\") uses \"keinen Hund\"; -heit = 🔴 die Gesundheit!"
+        }
+      ],
+      "glossary": [
+        {
+          "key": "wohnung",
+          "display": "Wohnung",
+          "pos": "noun",
+          "articleTag": "die",
+          "plural": "die Wohnungen",
+          "en": "apartment",
+          "grammarTip": "100% Rule: EVERY \"-ung\" noun is 🔴 DIE!",
+          "audio": "kd_wohnung-singular-517e8b7a.mp3"
+        },
+        {
+          "key": "bücher",
+          "display": "Bücher",
+          "pos": "noun",
+          "articleTag": "die (Pl.)",
+          "plural": "die Bücher",
+          "en": "books (plural)",
+          "grammarTip": "Even though singular is 🟢 das Buch, ALL plurals use 🟡 DIE!",
+          "audio": ""
+        },
+        {
+          "key": "maschine",
+          "display": "Maschine",
+          "pos": "noun",
+          "articleTag": "die",
+          "plural": "die Maschinen",
+          "en": "machine",
+          "grammarTip": "~90% of \"-e\" nouns are 🔴 DIE -> 1st mention \"eine\", 2nd \"Die\".",
+          "audio": "kd_maschine-singular-256ef24a.mp3"
+        },
+        {
+          "key": "problem",
+          "display": "Problem",
+          "pos": "noun",
+          "articleTag": "das",
+          "plural": "die Probleme",
+          "en": "problem",
+          "grammarTip": "\"Kein Problem!\" negates bare/neuter noun with `kein`.",
+          "audio": "kd_problem-singular-3628a96f.mp3"
+        },
+        {
+          "key": "mädchen",
+          "display": "Mädchen",
+          "pos": "noun",
+          "articleTag": "das",
+          "plural": "die Mädchen",
+          "en": "girl",
+          "grammarTip": "Suffix \"-chen\" makes ANY noun 100% 🟢 DAS!",
+          "audio": "kd_maedchen-singular-3b18ba0b.mp3"
+        },
+        {
+          "key": "brötchen",
+          "display": "Brötchen",
+          "pos": "noun",
+          "articleTag": "das",
+          "plural": "die Brötchen",
+          "en": "bread roll",
+          "grammarTip": "\"das Brot\" shrunk with \"-chen\" -> 🟢 das Brötchen!",
+          "audio": "kd_broetchen-singular-6c7308f5.mp3"
+        },
+        {
+          "key": "zeitung",
+          "display": "Zeitung",
+          "pos": "noun",
+          "articleTag": "die",
+          "plural": "die Zeitungen",
+          "en": "newspaper",
+          "grammarTip": "Suffix \"-ung\" = 100% 🔴 DIE!",
+          "audio": "kd_zeitung-singular-5e84e34f.mp3"
+        },
+        {
+          "key": "computer",
+          "display": "Computer",
+          "pos": "noun",
+          "articleTag": "der",
+          "plural": "die Computer",
+          "en": "computer",
+          "grammarTip": "Agent/tool ending \"-er\" is usually 🔵 DER.",
+          "audio": "kd_computer-singular-8fcfc437.mp3"
+        },
+        {
+          "key": "haustür",
+          "display": "Haustür",
+          "pos": "noun",
+          "articleTag": "die",
+          "plural": "die Haustüren",
+          "en": "front door",
+          "grammarTip": "Compound Last-Word Rule: `das Haus` + `🔴 die Tür` = 🔴 die Haustür!",
+          "audio": ""
+        },
+        {
+          "key": "gesundheit",
+          "display": "Gesundheit",
+          "pos": "noun",
+          "articleTag": "die",
+          "plural": "kein Pl.",
+          "en": "health",
+          "grammarTip": "Suffix \"-heit / -keit / -schaft / -tät\" = 100% 🔴 DIE!",
+          "audio": ""
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Warum sagt man \"das Mädchen\" und nicht \"die Mädchen\" im Singular?",
+          "options": [
+            "Because every noun ending in -chen is ALWAYS 🟢 das",
+            "Because it is plural",
+            "Because girls are an exception to everything"
+          ],
+          "answer": 0,
+          "why": "The diminutive suffix \"-chen\" makes 100% of nouns neuter (`das`)."
+        },
+        {
+          "prompt": "Welchen Artikel hat \"Haustür\" (das Haus + die Tür)?",
+          "options": [
+            "die Haustür (last word wins!)",
+            "das Haustür (first word wins!)",
+            "der Haustür"
+          ],
+          "answer": 0,
+          "why": "Compound nouns ALWAYS inherit the article of the VERY LAST word (`die Tür`)."
+        },
+        {
+          "prompt": "Ergänze: \"Ich arbeite heute ___\" vs \"Ich habe ___ Zeit.\"",
+          "options": [
+            "nicht ... keine",
+            "kein ... nicht",
+            "nicht ... nicht"
+          ],
+          "answer": 0,
+          "why": "Verbs take \"nicht\" at the end; nouns take \"kein/keine\"!"
+        }
+      ]
+    },
+    "4": {
+      "moduleNum": 4,
+      "title": "Story 4: Pünktlich um halb fünf — Oder schon um fünf?",
+      "subtitle": "Avoiding the classic German clock disaster when meeting friends & talking about family (L22–L25)",
+      "levelNote": "Compares 24h timetables (`um/am/im`), casual `halb + 1`, Nominative possessives (`sein/ihr/unser`), and family plurals (`meine Eltern`).",
+      "heroImage": "./assets/m4.jpg",
+      "sentences": [
+        {
+          "de": "Am Samstag besucht meine Familie mich in Berlin — meine Eltern und meine Schwester kommen!",
+          "en": "On Saturday my family visits me in Berlin — my parents and my sister are coming!",
+          "tip": "\"Am\" for days/dates! Watch \"meine Eltern\" (plural!) vs \"meine Schwester\" (fem)."
+        },
+        {
+          "de": "Der Zug fährt um dreizehn Uhr fünfunddreißig ab und kommt um fünfzehn Uhr zwanzig an.",
+          "en": "The train departs at 13:35 and arrives at 15:20.",
+          "tip": "Trains & Goethe Hören ALWAYS use 24-hour `[Hour] Uhr [Min]` format!"
+        },
+        {
+          "de": "Später schreibe ich meinem Kollegen Max: \"Treffen wir uns um halb fünf am Café?\"",
+          "en": "Later I text my colleague Max: \"Shall we meet at 4:30 at the café?\"",
+          "tip": "Remember HALB+1! \"halb fünf\" = 4:30 (halfway toward 5:00)!"
+        },
+        {
+          "de": "Um sechzehn Uhr dreißig bin ich pünktlich da — aber Max kommt erst um fünf nach halb fünf?",
+          "en": "At 16:30 I am right on time — wait, Max shows up late... or was it my mistake?",
+          "tip": "No! 16:30 IS halb fünf! Let’s see why Max is actually late..."
+        },
+        {
+          "de": "Um Viertel vor fünf ruft er an: \"Entschuldigung, ich dachte halb fünf ist 17:30!\"",
+          "en": "At 4:45 (quarter to 5) he calls: \"Sorry, I thought halb fünf meant 5:30!\"",
+          "tip": "Haha! The #1 English-speaker German trap caught right in real life!"
+        },
+        {
+          "de": "Kein Problem, Max! In der Nacht fahre ich nicht gern spät, aber jetzt trinken wir Kaffee.",
+          "en": "No problem, Max! At night I don’t like driving late, wait — now we drink coffee.",
+          "tip": "NIGHT TRAP: am Morgen / am Abend, BUT \"in der Nacht\"!"
+        },
+        {
+          "de": "Max zeigt Fotos: \"Das ist mein Vater, das ist meine Mutter, und hier ist mein Bruder.\"",
+          "en": "Max shows photos: \"That’s my dad, that’s my mom, and here is my brother.\"",
+          "tip": "🔵 der Vater/Bruder -> `mein`; 🔴 die Mutter/Schwester -> `meine`!"
+        },
+        {
+          "de": "Und das ist meine Freundin Lara! Ihr Bruder lebt in Wien, aber ihre Großeltern leben hier.",
+          "en": "And that’s my girlfriend Lara! Her brother lives in Vienna, wait — her grandparents live here.",
+          "tip": "Female owner = `ihr-`. Owned brother (m) -> `ihr Bruder`; plural grandparents -> `ihre Großeltern`!"
+        },
+        {
+          "de": "Unser Kurs beginnt im November, am zehnten November um ein Uhr nachmittags!",
+          "en": "Our course starts in November, on November 10th at 1 PM!",
+          "tip": "`im` for months! Wait: 1:00 drops -s from \"eins\" -> `\"ein Uhr\"`!"
+        },
+        {
+          "de": "Bis halb sechs habe ich noch Zeit — dann muss ich nach Hause!",
+          "en": "Until 5:30 I still have time — then I have to go home!",
+          "tip": "\"halb sechs\" = 5:30! Ready for the family dinner!"
+        }
+      ],
+      "glossary": [
+        {
+          "key": "eltern",
+          "display": "Eltern",
+          "pos": "noun",
+          "articleTag": "die (Pl.)",
+          "plural": "die Eltern",
+          "en": "parents",
+          "grammarTip": "Plural ONLY! Always takes `meine Eltern` + plural verb (`sind/kommen`).",
+          "audio": "kd_eltern-51f2b352.mp3"
+        },
+        {
+          "key": "uhr",
+          "display": "Uhr",
+          "pos": "noun",
+          "articleTag": "die",
+          "plural": "die Uhren",
+          "en": "o’clock / watch",
+          "grammarTip": "Always capitalized (`Uhr`). Drops \"-s\" on 1:00 -> `ein Uhr`.",
+          "audio": "kd_uhr-singular-87751e9f.mp3"
+        },
+        {
+          "key": "halb fünf",
+          "display": "halb fünf",
+          "pos": "time",
+          "articleTag": "",
+          "plural": "",
+          "en": "4:30 (half BEFORE 5)",
+          "grammarTip": "Subtract 1 from X and add :30! NO \"Uhr\" word in casual time.",
+          "audio": ""
+        },
+        {
+          "key": "viertel vor",
+          "display": "Viertel vor",
+          "pos": "time",
+          "articleTag": "",
+          "plural": "",
+          "en": "quarter to",
+          "grammarTip": "Always capitalize `Viertel`! `Viertel vor fünf` = 4:45.",
+          "audio": ""
+        },
+        {
+          "key": "nacht",
+          "display": "Nacht",
+          "pos": "noun",
+          "articleTag": "die",
+          "plural": "die Nächte",
+          "en": "night",
+          "grammarTip": "Preposition exception: `am Morgen`, `am Abend`, BUT `in der Nacht`!",
+          "audio": "kd_nacht-singular-ecbf038c.mp3"
+        },
+        {
+          "key": "großeltern",
+          "display": "Großeltern",
+          "pos": "noun",
+          "articleTag": "die (Pl.)",
+          "plural": "die Großeltern",
+          "en": "grandparents",
+          "grammarTip": "Plural ONLY! Always takes plural possessives (`ihre / meine Großeltern`).",
+          "audio": "kd_grosseltern-1e40d819.mp3"
+        },
+        {
+          "key": "november",
+          "display": "November",
+          "pos": "noun",
+          "articleTag": "der",
+          "plural": "die Monate",
+          "en": "November",
+          "grammarTip": "All 12 months are 🔵 DER and take `im` (`im November`).",
+          "audio": "kd_november-cb5138e1.mp3"
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Warum kommt Max zu spät um 16:30 (\"halb fünf\")?",
+          "options": [
+            "He thought \"halb fünf\" meant 5:30 instead of 4:30",
+            "His train arrived at 15:20",
+            "It was in the night"
+          ],
+          "answer": 0,
+          "why": "German \"halb fünf\" means halfway TO five = 4:30!"
+        },
+        {
+          "prompt": "Welche Zeitpräposition passt zu \"Nacht\"?",
+          "options": [
+            "in der Nacht",
+            "am Nacht",
+            "um Nacht"
+          ],
+          "answer": 0,
+          "why": "\"in der Nacht\" is the single exception to `am` parts of the day!"
+        },
+        {
+          "prompt": "Wie heißt \"1:15 PM\" offiziell?",
+          "options": [
+            "dreizehn Uhr fünfzehn (or ein Uhr fünfzehn)",
+            "eins Uhr fünfzehn",
+            "halb eins"
+          ],
+          "answer": 0,
+          "why": "Official 24h is `dreizehn Uhr fünfzehn`; in 12h say `ein Uhr` (NEVER `eins Uhr`)!"
+        }
+      ]
+    },
+    "5": {
+      "moduleNum": 5,
+      "title": "Story 5: Ein Abendessen mit Kollegen — Zusammen oder getrennt?",
+      "subtitle": "Ordering food with Accusative shifts, all 6 Modal verbs, W-questions & restaurant etiquette (L26–L31)",
+      "levelNote": "Spot Masculine-only Accusative (`den/einen/meinen`), Modal Satzklammer (`Verb 2 ... Infinitive END`), and `anrufen/finden/besuchen + dich/ihn`!",
+      "heroImage": "./assets/m5.jpg",
+      "sentences": [
+        {
+          "de": "Heute Abend möchte ich meine neuen Kollegen treffen — wir wollen zusammen essen gehen!",
+          "en": "Tonight I want to meet my new colleagues — we want to go eat together!",
+          "tip": "Modal verbs (`möchte, wollen`) sit at Pos 2; infinitives (`treffen, essen gehen`) jump to END!"
+        },
+        {
+          "de": "Ich rufe meinen Kollegen Tim an und frage ihn: \"Hast du heute Zeit? Darf man dort Pizza bestellen?\"",
+          "en": "I call my colleague Tim and ask him: \"Do you have time today? Can one order pizza there?\"",
+          "tip": "anrufen -> Akkusativ (`meinen Kollegen` / `ihn`!). `man` uses 3rd-person singular (`darf`)."
+        },
+        {
+          "de": "Im Restaurant begrüßt uns der Kellner: \"Guten Abend! Möchten Sie einen Tisch für vier Personen?\"",
+          "en": "At the restaurant the waiter greets us: \"Good evening! Would you like a table for 4?\"",
+          "tip": "🔵 der Tisch -> Accusative `einen Tisch`; `für` ALWAYS takes Accusative!"
+        },
+        {
+          "de": "Ja, danke! Können Sie uns bitte die Speisekarte bringen? – Gern, kommt sofort!",
+          "en": "Yes, thanks! Can you please bring us the menu? – Gladly, right away!",
+          "tip": "`Können` + Infinitive `bringen` at the end! Also 🔴 die Speisekarte (no change in Akk!)."
+        },
+        {
+          "de": "Tim bestellt einen Salat, eine Cola und ein Wasser ohne Gas.",
+          "en": "Tim orders a salad, a cola and a still water.",
+          "tip": "🔵 der Salat -> `einen Salat`! 🔴 die Cola & 🟢 das Wasser stay unchanged! `ohne` = Akk!"
+        },
+        {
+          "de": "Und ich nehme eine Pizza und einen Kaffee. – Ach: Hier darf man leider nicht rauchen!",
+          "en": "And I take a pizza and a coffee. – Oh: unfortunately smoking is forbidden here!",
+          "tip": "Sign rule from Goethe Lesen: `nicht dürfen` = NOT allowed (forbidden)!"
+        },
+        {
+          "de": "Woher kommst du eigentlich, Anna, und wie viele Geschwister hast du?",
+          "en": "Where do you come from actually, Anna, and how many siblings do you have?",
+          "tip": "Origin = `Woher`; countable plural = `Wie viele Geschwister`!"
+        },
+        {
+          "de": "Ich finde unsere Gruppe super! – Ja, wir müssen das bald wiederholen!",
+          "en": "I find our group great! – Yes, we must repeat this soon!",
+          "tip": "`unsere Gruppe` (fem Akk stays `-e`), `müssen ... wiederholen` bracket!"
+        },
+        {
+          "de": "Nach dem Essen winken wir dem Kellner: \"Entschuldigung, wir möchten gern zahlen!\"",
+          "en": "After eating we wave to the waiter: \"Excuse me, we would like to pay!\"",
+          "tip": "In Germany, ALWAYS ask to pay (\"Wir möchten zahlen\" / \"Die Rechnung, bitte!\")."
+        },
+        {
+          "de": "Der Kellner fragt: \"Zusammen oder getrennt?\" – \"Getrennt, bitte! Und für mich stimmt so!\"",
+          "en": "The waiter asks: \"Together or separate?\" – \"Separately, please! And for me keep the change!\"",
+          "tip": "Classic restaurant finish!"
+        }
+      ],
+      "glossary": [
+        {
+          "key": "kollegen",
+          "display": "Kollegen",
+          "pos": "noun",
+          "articleTag": "der",
+          "plural": "die Kollegen",
+          "en": "colleague (male, weak noun!)",
+          "grammarTip": "Weak masculine noun adds `-n` in Akk/Dat: `meinen Kollegen`!",
+          "audio": ""
+        },
+        {
+          "key": "ihn",
+          "display": "ihn",
+          "pos": "pronoun",
+          "articleTag": "",
+          "plural": "",
+          "en": "him (Accusative of er)",
+          "grammarTip": "`anrufen`, `fragen`, `besuchen`, `finden` ALWAYS take `mich/dich/ihn/sie/es/uns/euch`!",
+          "audio": "kd_ihn-8f03f12a.mp3"
+        },
+        {
+          "key": "tisch",
+          "display": "Tisch",
+          "pos": "noun",
+          "articleTag": "der",
+          "plural": "die Tische",
+          "en": "table",
+          "grammarTip": "🔵 der Tisch -> Accusative `einen Tisch / den Tisch`.",
+          "audio": "kd_tisch-singular-f33a94a2.mp3"
+        },
+        {
+          "key": "speisekarte",
+          "display": "Speisekarte",
+          "pos": "noun",
+          "articleTag": "die",
+          "plural": "die Speisekarten",
+          "en": "menu",
+          "grammarTip": "Compound: Speise + Karte (`-e` fem) -> 🔴 die Speisekarte.",
+          "audio": "kd_speisekarte-singular-b4644e9d.mp3"
+        },
+        {
+          "key": "salat",
+          "display": "Salat",
+          "pos": "noun",
+          "articleTag": "der",
+          "plural": "die Salate",
+          "en": "salad",
+          "grammarTip": "🔵 der Salat -> Accusative `einen Salat`!",
+          "audio": "kd_salat-singular-327f8c45.mp3"
+        },
+        {
+          "key": "darf",
+          "display": "darf",
+          "pos": "verb",
+          "articleTag": "",
+          "plural": "",
+          "en": "is allowed to (dürfen)",
+          "grammarTip": "ich/er/sie/es/man `darf` (no umlaut, no `-t`!). `nicht dürfen` = forbidden!",
+          "audio": ""
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Warum heißt es \"einen Salat\", aber \"eine Cola\"?",
+          "options": [
+            "Salat is masculine (der -> einen in Akk); Cola is feminine (stays eine)",
+            "Cola is plural",
+            "Both are neuter"
+          ],
+          "answer": 0,
+          "why": "Accusative ONLY shifts masculine `der/ein/kein` -> `den/einen/keinen`!"
+        },
+        {
+          "prompt": "Was bedeutet \"Sie dürfen hier nicht rauchen\"?",
+          "options": [
+            "Smoking is forbidden (must NOT smoke)",
+            "You don’t have to smoke (optional)",
+            "You want to smoke"
+          ],
+          "answer": 0,
+          "why": "`nicht dürfen` = strictly forbidden; `nicht müssen` = not necessary!"
+        },
+        {
+          "prompt": "Welche Antwort passt auf \"Zusammen oder getrennt?\"",
+          "options": [
+            "Getrennt, bitte!",
+            "Wie bitte, auf Wiedersehen!",
+            "Ich heiße Tim!"
+          ],
+          "answer": 0,
+          "why": "Separately = `Getrennt, bitte!`, Together = `Zusammen, bitte!`"
+        }
+      ]
+    },
+    "6": {
+      "moduleNum": 6,
+      "title": "Story 6: Das Geburtstagsgeschenk & Der Weg zum Bahnhof",
+      "subtitle": "Dative gifts, dates with ordinals, separable verbs, Dative/Two-Way prepositions & street directions (L32–L40)",
+      "levelNote": "Master Dative shifts (`dem/der/den+n`), `mir/ihm/ihr/ihnen`, separable splits, Imperative, and `zum/zur/nach/mit/in`!",
+      "heroImage": "./assets/m6.jpg",
+      "sentences": [
+        {
+          "de": "Am dritten Mai hat unsere Kollegin Sophia Geburtstag — wir wollen ihr ein Geschenk kaufen!",
+          "en": "On May 3rd our colleague Sophia has a birthday — we want to buy her a gift!",
+          "tip": "`Am` + ordinal ends in `-en` (`dritten`); `ihr` = \"to her\" (Dative of sie)!"
+        },
+        {
+          "de": "Zuerst stehe ich um sieben Uhr auf, frühstücke und rufe meinen Freund Lukas an.",
+          "en": "First I get up at 7 o’clock, have breakfast and call my friend Lukas.",
+          "tip": "Separable `aufstehen` & `anrufen` kick prefixes to the end of their clauses!"
+        },
+        {
+          "de": "Ich frage ihn: \"Was schenken wir der Freundin? Gefällt ihr eine Blume oder ein Buch?\"",
+          "en": "I ask him: \"What do we gift our female friend? Does she like a flower or a book?\"",
+          "tip": "Feminine recipient `die Freundin` becomes **`der Freundin`** in Dative! `gefallen` takes Dative `ihr`!"
+        },
+        {
+          "de": "Lukas sagt: \"Kauf ihr Schokolade und schreib unseren Eltern eine Nachricht!\"",
+          "en": "Lukas says: \"Buy her chocolate and write our parents a message!\"",
+          "tip": "du-Imperative (`Kauf!`, `Schreib!`); plural Dative possessive = `unseren Eltern`!"
+        },
+        {
+          "de": "Ich gehe mit meinem Bruder ins Kaufhaus — dort gibt es tolle Geschenke!",
+          "en": "I am going into the department store with my brother — there are great gifts there!",
+          "tip": "`mit` ALWAYS takes Dative (`meinem Bruder`); Wohin (`ins` = `in das`) = Akkusativ vs Wo (`im`) = Dative!"
+        },
+        {
+          "de": "Dann fahren wir mit der U-Bahn zum Bahnhof, aber wir kennen den Weg noch nicht.",
+          "en": "Then we take the subway to the train station, but we don’t know the way yet.",
+          "tip": "`mit der U-Bahn` (Fem Dat!); local destination = `zu + dem = zum Bahnhof`!"
+        },
+        {
+          "de": "Ich frage eine Frau auf der Straße: \"Entschuldigung, wie kommen wir zum Bahnhof?\"",
+          "en": "I ask a woman on the street: \"Excuse me, how do we get to the train station?\"",
+          "tip": "Polite, confident stranger interaction!"
+        },
+        {
+          "de": "\"Gehen Sie einfach geradeaus bis zur Kreuzung, biegen Sie nach links ab und gehen Sie an der Kirche vorbei!\"",
+          "en": "\"Just go straight to the intersection, turn left, and walk past the church!\"",
+          "tip": "`zur` (= zu der Kreuzung), `nach links` (separable `abbiegen -> biegen Sie ... ab!`), `an der Kirche vorbei`!"
+        },
+        {
+          "de": "Vielen Dank für Ihre Hilfe! – Sehr gerne, seien Sie pünktlich!",
+          "en": "Thanks so much for your help! – My pleasure, be on time!",
+          "tip": "Irregular formal `sein` Imperative: **`Seien Sie!`**"
+        },
+        {
+          "de": "Sophia öffnet das Paket und strahlt: \"Die Schokolade schmeckt mir super — ich danke euch!\"",
+          "en": "Sophia opens the parcel and beams: \"The chocolate tastes great to me — thank you all!\"",
+          "tip": "Both `schmecken` & `danken` ALWAYS take Dative (`mir`, `euch`)!"
+        }
+      ],
+      "glossary": [
+        {
+          "key": "dritten",
+          "display": "dritten",
+          "pos": "ordinal date",
+          "articleTag": "",
+          "plural": "",
+          "en": "3rd (after \"am\")",
+          "grammarTip": "1=erste, 3=dritte, 7=siebte, 8=achte! After `am` ALWAYS add `-en` (`am dritten`).",
+          "audio": ""
+        },
+        {
+          "key": "ihr",
+          "display": "ihr",
+          "pos": "pronoun",
+          "articleTag": "",
+          "plural": "",
+          "en": "to her (Dative of sie)",
+          "grammarTip": "Note: `ihr` = to her (`Was schenken wir ihr?`) OR plural informal \"you all\" (`Ihr seid nett`).",
+          "audio": "kd_ihr-possessiv-ea5ac4ab.mp3"
+        },
+        {
+          "key": "der freundin",
+          "display": "der Freundin",
+          "pos": "noun (Dat)",
+          "articleTag": "",
+          "plural": "",
+          "en": "to the female friend",
+          "grammarTip": "Feminine `🔴 die Freundin` shifts to **`der Freundin`** in Dative!",
+          "audio": ""
+        },
+        {
+          "key": "ins",
+          "display": "ins",
+          "pos": "prep+art",
+          "articleTag": "",
+          "plural": "",
+          "en": "into the (Wohin -> Akk)",
+          "grammarTip": "`in + das = ins` (movement into building) vs `im = in dem` (static location inside).",
+          "audio": ""
+        },
+        {
+          "key": "u-bahn",
+          "display": "U-Bahn",
+          "pos": "noun",
+          "articleTag": "die",
+          "plural": "die U-Bahnen",
+          "en": "subway / metro",
+          "grammarTip": "`mit` ALWAYS takes Dative -> `mit der U-Bahn`!",
+          "audio": ""
+        },
+        {
+          "key": "zur kreuzung",
+          "display": "zur Kreuzung",
+          "pos": "prep+noun",
+          "articleTag": "die",
+          "plural": "die Kreuzungen",
+          "en": "to the intersection",
+          "grammarTip": "`zu + der = zur`; `🔴 die Kreuzung` (-ung!).",
+          "audio": ""
+        },
+        {
+          "key": "an der kirche vorbei",
+          "display": "an der Kirche vorbei",
+          "pos": "chunk",
+          "articleTag": "",
+          "plural": "",
+          "en": "past the church",
+          "grammarTip": "Pattern: `an` + [Dative noun] + `vorbei`!",
+          "audio": ""
+        },
+        {
+          "key": "seien sie",
+          "display": "Seien Sie",
+          "pos": "verb",
+          "articleTag": "",
+          "plural": "",
+          "en": "Be! (Formal Imperative)",
+          "grammarTip": "Irregular imperative of `sein`: `Sei!` (du), `Seid!` (ihr), `Seien Sie!` (Sie).",
+          "audio": ""
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Warum heißt es \"Was schenken wir DER Freundin?\" (nicht \"die\")?",
+          "options": [
+            "Recipient of schenken is Dative, and feminine \"die\" becomes \"der\" in Dative",
+            "Freundin is masculine",
+            "It is plural"
+          ],
+          "answer": 0,
+          "why": "Dative shifts Feminine `die -> der`!"
+        },
+        {
+          "prompt": "Wähle die richtige Präposition: \"Wir gehen ___ (to) Bahnhof, links ab!\"",
+          "options": [
+            "zum Bahnhof ... nach links",
+            "nach Bahnhof ... zu links",
+            "in Bahnhof ... bis links"
+          ],
+          "answer": 0,
+          "why": "Named local buildings use `zum/zur`; left/right/cities use `nach`!"
+        },
+        {
+          "prompt": "Ergänze Dative: \"Das Geschenk gefällt ___ (her) und schmeckt ___ (them)!\"",
+          "options": [
+            "ihr ... ihnen",
+            "sie ... sie",
+            "ihm ... ihn"
+          ],
+          "answer": 0,
+          "why": "she (Dat) = `ihr`; they (Dat) = `ihnen`!"
+        }
+      ]
+    },
+    "7": {
+      "moduleNum": 7,
+      "title": "Story 7: Montag im Büro — Was hast du am Wochenende gemacht?",
+      "subtitle": "Natural past-tense small talk with colleagues (war/hatte & Perfekt), health advice, weather, shopping & ADUSO connectors (L41–L50)",
+      "levelNote": "Practice spoken Perfekt (`habe/bin ... Partizip II`), `hatte/war`, inseparable `no-ge-`, `Obst/Backwaren`, and `denn/aber/deshalb`!",
+      "heroImage": "./assets/m7.jpg",
+      "sentences": [
+        {
+          "de": "Am Montagmorgen treffen sich Kishan und Elena in der Kaffeeküche: \"Na, wie war dein Wochenende?\"",
+          "en": "On Monday morning Kishan and Elena meet in the office kitchen: \"So, how was your weekend?\"",
+          "tip": "Always use simple 1-word `war` & `hatte` in everyday small talk!"
+        },
+        {
+          "de": "Super! Am Samstag bin ich mit Freunden nach Potsdam gefahren und wir haben viel gelacht.",
+          "en": "Great! On Saturday I drove/went to Potsdam with friends and we laughed a lot.",
+          "tip": "Movement A->B (`fahren`) takes `bin/sind ... gefahren`; `lachen` takes `haben ... gelacht`!"
+        },
+        {
+          "de": "Leider hat es am Sonntag geregnet und es gab später ein Gewitter — deshalb sind wir zu Hause geblieben!",
+          "en": "Unfortunately it rained on Sunday and later there was a storm — therefore we stayed at home!",
+          "tip": "`bleiben` = static exception that ALWAYS takes **sein** (`sind ... geblieben`)! After `und` (Pos 0), keep `es gab` (`es` Pos 1 -> `gab` Pos 2); `deshalb` takes Pos 1 -> Verb Pos 2!"
+        },
+        {
+          "de": "Und was hast du gemacht, Elena? – Oh, ich war am Freitag im Supermarkt und habe viel eingekauft.",
+          "en": "And what did you do, Elena? – Oh, I was at the supermarket Friday and shopped a lot.",
+          "tip": "Separable `einkaufen`: `ge-` jumps INSIDE -> `ein-GE-kauft`!"
+        },
+        {
+          "de": "Ich habe frische Trauben beim Obst, Brot bei den Backwaren und Käse gekauft.",
+          "en": "I bought fresh grapes in produce, bread at the bakery section, and cheese.",
+          "tip": "`beim Obst`, `bei den Backwaren` (bei + Dativ!)."
+        },
+        {
+          "de": "Aber am Samstag hatte ich Kopfschmerzen und leichtes Fieber! – Oh nein, tut mir leid!",
+          "en": "Wait, on Saturday I had a headache and slight fever! – Oh no, I’m sorry!",
+          "tip": "Symptoms take `hatte` (`hatte Kopfschmerzen`), NOT `war`!"
+        },
+        {
+          "de": "Kein Wunder bei dem Wetter! Hast du Hustensaft genommen und viel Ingwertee getrunken?",
+          "en": "No wonder in this weather! Did you take cough syrup and drink lots of ginger tea?",
+          "tip": "Irregular Partizip II: `nehmen -> genommen`, `trinken -> getrunken`!"
+        },
+        {
+          "de": "Ja, mein Mitbewohner hat mir geholfen, denn ich konnte nicht einkaufen gehen.",
+          "en": "Yes, my roommate helped me, because I couldn’t go shopping.",
+          "tip": "`helfen` -> `geholfen` (+ Dativ `mir`!). ADUSO `denn` (\"because\") stays Pos 0 (`denn ich konnte`)!"
+        },
+        {
+          "de": "Wollen wir heute nach der Arbeit zusammen ins Café gehen? — Ja gern, das passt super!",
+          "en": "Shall we go to the café together today after work? — Yes gladly, that works great!",
+          "tip": "Clean invitation + acceptance chunk (`Das passt!`)."
+        },
+        {
+          "de": "Perfekt! Bis 17 Uhr — und schau, heute regnet es nicht mehr, die Sonne scheint!",
+          "en": "Perfect! See you at 5 — and look, today it isn’t raining anymore, the sun is shining!",
+          "tip": "Weather verbs don’t need `ist`: `Es regnet` / `Die Sonne scheint`!"
+        }
+      ],
+      "glossary": [
+        {
+          "key": "gefahren",
+          "display": "gefahren",
+          "pos": "participle",
+          "articleTag": "",
+          "plural": "",
+          "en": "driven / gone (fahren)",
+          "grammarTip": "A->B motion -> ALWAYS uses **sein** (`bin/bist/ist/sind ... gefahren`)!",
+          "audio": ""
+        },
+        {
+          "key": "geblieben",
+          "display": "geblieben",
+          "pos": "participle",
+          "articleTag": "",
+          "plural": "",
+          "en": "stayed (bleiben)",
+          "grammarTip": "VIP Exception: even though staying still, `bleiben` ALWAYS takes **sein**!",
+          "audio": ""
+        },
+        {
+          "key": "eingekauft",
+          "display": "eingekauft",
+          "pos": "participle",
+          "articleTag": "",
+          "plural": "",
+          "en": "shopped (einkaufen)",
+          "grammarTip": "Separable prefix `ein-` opens for `ge-` inside: `ein-GE-kauft`!",
+          "audio": ""
+        },
+        {
+          "key": "trauben",
+          "display": "Trauben",
+          "pos": "noun",
+          "articleTag": "die (Pl.)",
+          "plural": "die Trauben",
+          "en": "grapes",
+          "grammarTip": "Supermarket aisle: `beim (= bei dem) Obst`!",
+          "audio": ""
+        },
+        {
+          "key": "fieber",
+          "display": "Fieber",
+          "pos": "noun",
+          "articleTag": "das",
+          "plural": "kein Pl.",
+          "en": "fever",
+          "grammarTip": "Health symptoms use `haben/hatte`: `Ich hatte Fieber`!",
+          "audio": "kd_fieber-64977dfc.mp3"
+        },
+        {
+          "key": "geholfen",
+          "display": "geholfen",
+          "pos": "participle",
+          "articleTag": "",
+          "plural": "",
+          "en": "helped (helfen)",
+          "grammarTip": "Takes Dative (`hat mir geholfen`). Strong participle: `geholfen`!",
+          "audio": ""
+        },
+        {
+          "key": "denn",
+          "display": "denn",
+          "pos": "conjunction",
+          "articleTag": "",
+          "plural": "",
+          "en": "because (Position 0!)",
+          "grammarTip": "ADUSO connector! Keeps normal `[Subject Pos 1] [Verb Pos 2]` after the comma!",
+          "audio": "kd_denn-1793cfcf.mp3"
+        },
+        {
+          "key": "deshalb",
+          "display": "deshalb",
+          "pos": "adverb",
+          "articleTag": "",
+          "plural": "",
+          "en": "therefore (Position 1!)",
+          "grammarTip": "Steals Chair 1 -> pulls Verb immediately into Chair 2 (`Deshalb sind wir...`)!",
+          "audio": ""
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Welches Hilfsverb braucht \"bleiben\" im Perfekt (\"Wir ___ zu Hause geblieben\")?",
+          "options": [
+            "sind (SEIN exception!)",
+            "haben",
+            "waren"
+          ],
+          "answer": 0,
+          "why": "`bleiben` (and `sein`, `passieren`, motion & state-change) ALWAYS take `sein`!"
+        },
+        {
+          "prompt": "Wo steht das Verb nach \"denn\" (Pos 0) vs \"deshalb\" (Pos 1)?",
+          "options": [
+            "denn ich bin ... | Deshalb bin ich ...",
+            "denn bin ich ... | Deshalb ich bin ...",
+            "Both send verb to the end"
+          ],
+          "answer": 0,
+          "why": "ADUSO (`denn`) sits at Pos 0; `deshalb` takes Pos 1 so Verb sits at Pos 2!"
+        },
+        {
+          "prompt": "Wie heißt das Partizip II von \"einkaufen\" und \"verstehen\"?",
+          "options": [
+            "eingekauft ... verstanden (no ge-!)",
+            "geeinkauft ... geverstanden",
+            "eingekaufen ... versteht"
+          ],
+          "answer": 0,
+          "why": "Separable puts ge- in middle (`eingekauft`); inseparable `ver-` drops ge- (`verstanden`)!"
+        }
+      ]
+    },
+    "8": {
+      "moduleNum": 8,
+      "title": "Story 8: Die Geburtstagsparty — Einladung, Kaufhaus, Taxi & Telefon!",
+      "subtitle": "Inviting friends by email, boutique clothes shopping, taking a taxi (`stimmt so!`) & phone calls (L51–L58)",
+      "levelNote": "Real-world integration: informal email formula, `welch-/dies-`, `gefällt mir / lieber`, `samstags` vs `Samstag`, and phone etiquette!",
+      "heroImage": "./assets/m8.svg",
+      "sentences": [
+        {
+          "de": "Samstags gehe ich sonst immer einkaufen, aber heute schreibe ich zuerst eine Einladung an alle Freunde!",
+          "en": "On Saturdays (every Saturday!) I usually go shopping, wait — today first I am writing an invitation to all friends!",
+          "tip": "`-s` habit rule: `Samstags` = EVERY Saturday (no `am`, lowercase mid-sentence!)."
+        },
+        {
+          "de": "\"Liebe Lena, am nächsten Samstag habe ich Geburtstag und möchte dich herzlich einladen! Die Party beginnt um 19 Uhr.\"",
+          "en": "\"Dear Lena, next Saturday is my birthday and I’d love to invite you! The party starts at 7 PM.\"",
+          "tip": "Goethe Schreiben Teil 2 model! Notice comma after `Liebe Lena,` -> lowercase `am`!"
+        },
+        {
+          "de": "Dann gehe ich ins Kaufhaus, denn ich brauche ein neues Hemd für die Feier.",
+          "en": "Then I go to the department store, because I need a new shirt for the party.",
+          "tip": "Greens: `🟢 das Hemd (die Hemden)`! Notice `für die Feier` = Akkusativ!"
+        },
+        {
+          "de": "Die Verkäuferin lächelt: \"Guten Tag! Kann ich Ihnen helfen? Welche Größe haben Sie?\"",
+          "en": "The salesperson smiles: \"Good afternoon! May I help you? What size are you?\"",
+          "tip": "`helfen` + Dativ (`Ihnen`); `die Größe` (-e fem) -> `Welche Größe`!"
+        },
+        {
+          "de": "Ich mag dieses blaue Hemd hier! — \"Sehr schön! Möchten Sie es anprobieren?\"",
+          "en": "I like this blue shirt here! — \"Very nice! Would you like to try it on?\"",
+          "tip": "`das Hemd` (neuter) -> `dieses Hemd`!"
+        },
+        {
+          "de": "Hm, die Farbe gefällt mir überhaupt nicht, aber dieses weiße Hemd finde ich klasse! Ich kaufe es.",
+          "en": "Hm, I don’t like the color at all, wait — I think this white shirt is awesome! I’ll buy it.",
+          "tip": "Never say \"sehr nicht\" -> use `überhaupt nicht` / `gar nicht`! `gefallen` takes Dativ `mir`!"
+        },
+        {
+          "de": "Vor dem Kaufhaus nehme ich ein Taxi: \"Entschuldigen Sie, sind Sie frei? Zum Alexanderplatz, bitte!\"",
+          "en": "In front of the store I grab a taxi: \"Excuse me, are you free? To Alexanderplatz, please!\"",
+          "tip": "Authentic L56 taxi opener!"
+        },
+        {
+          "de": "\"Wie lange dauert die Fahrt? Sie können mich da vorne rechts rauslassen. Das macht 12 Euro? Stimmt so!\"",
+          "en": "\"How long does the ride take? You can drop me off up ahead on the right. That’s 12 euros? Keep the change!\"",
+          "tip": "Street vocabulary: `rauslassen` & `Stimmt so!`."
+        },
+        {
+          "de": "Später klingelt das Telefon: \"Guten Tag, Praxis Dr. Bauer, Weber am Apparat. Kann ich bitte mit Herrn Kishan sprechen?\"",
+          "en": "Later the phone rings: \"Hello, Dr. Bauer clinic, Weber speaking. May I speak with Mr. Kishan?\"",
+          "tip": "Notice `... am Apparat` and `mit [Dativ] sprechen`!"
+        },
+        {
+          "de": "\"Tut mir leid, Samstag um 10 kann ich nicht — können wir einen anderen Termin vorschlagen? Vielen Dank, auf Wiederhören!\"",
+          "en": "\"Sorry, Saturday at 10 won’t work — can we suggest another appointment? Many thanks, goodbye (on phone)!\"",
+          "tip": "NEVER say \"Auf Wiedersehen!\" on a phone call — ALWAYS **\"Auf Wiederhören!\"**!"
+        }
+      ],
+      "glossary": [
+        {
+          "key": "samstags",
+          "display": "Samstags",
+          "pos": "adverb",
+          "articleTag": "",
+          "plural": "",
+          "en": "on Saturdays / every Saturday",
+          "grammarTip": "Adding `-s` (`samstags, morgens`) makes ANY day/time a recurring habit. Drop `am`!",
+          "audio": ""
+        },
+        {
+          "key": "liebe lena",
+          "display": "Liebe Lena",
+          "pos": "chunk",
+          "articleTag": "",
+          "plural": "",
+          "en": "Dear Lena (informal email)",
+          "grammarTip": "Put a comma, then start the next line LOWERCASE (except Ich/nouns).",
+          "audio": ""
+        },
+        {
+          "key": "hemd",
+          "display": "Hemd",
+          "pos": "noun",
+          "articleTag": "das",
+          "plural": "die Hemden",
+          "en": "dress shirt",
+          "grammarTip": "Neuter noun (`das Hemd`) -> takes `dieses` / `welches`!",
+          "audio": ""
+        },
+        {
+          "key": "größe",
+          "display": "Größe",
+          "pos": "noun",
+          "articleTag": "die",
+          "plural": "die Größen",
+          "en": "clothing/shoe size",
+          "grammarTip": "Watch umlaut `ö` + `ß`! Ends in `-e` -> `Welche Größe?`",
+          "audio": "kd_groesse-singular-bfdbfd61.mp3"
+        },
+        {
+          "key": "anprobieren",
+          "display": "anprobieren",
+          "pos": "verb",
+          "articleTag": "",
+          "plural": "",
+          "en": "to try on (clothes)",
+          "grammarTip": "Separable (`Ich probiere das Kleid an`), stays whole after modals!",
+          "audio": ""
+        },
+        {
+          "key": "überhaupt nicht",
+          "display": "überhaupt nicht",
+          "pos": "adverb",
+          "articleTag": "",
+          "plural": "",
+          "en": "not at all",
+          "grammarTip": "Strong negative for likes/dislikes (alongside `gar nicht`).",
+          "audio": ""
+        },
+        {
+          "key": "rauslassen",
+          "display": "rauslassen",
+          "pos": "verb",
+          "articleTag": "",
+          "plural": "",
+          "en": "to drop off / let out",
+          "grammarTip": "Colloquial spoken German for `herauslassen` — heard in every taxi!",
+          "audio": ""
+        },
+        {
+          "key": "auf wiederhören",
+          "display": "Auf Wiederhören",
+          "pos": "chunk",
+          "articleTag": "",
+          "plural": "",
+          "en": "Goodbye (on the phone / radio!)",
+          "grammarTip": "Swap `-sehen` (see) for `-hören` (hear) whenever speaking on the phone!",
+          "audio": ""
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Welcher Unterschied besteht zwischen \"Am Samstag\" und \"Samstags\"?",
+          "options": [
+            "Am Samstag = one specific Saturday; Samstags = every Saturday (habit)",
+            "They mean the exact opposite days",
+            "Samstags only means last week"
+          ],
+          "answer": 0,
+          "why": "Adding `-s` turns the noun into a habitual adverb (\"every Saturday\")."
+        },
+        {
+          "prompt": "Was sagst du dem Taxifahrer beim Bezahlen, wenn du Trinkgeld gibst?",
+          "options": [
+            "Stimmt so!",
+            "Auf Wiederhören!",
+            "Keine Ahnung!"
+          ],
+          "answer": 0,
+          "why": "`Stimmt so!` politely tells the cashier/driver to keep the rounded amount!"
+        },
+        {
+          "prompt": "Wie verabschiedet man sich am Telefon in Deutschland?",
+          "options": [
+            "Auf Wiederhören!",
+            "Auf Wiedersehen!",
+            "Gute Nacht!"
+          ],
+          "answer": 0,
+          "why": "Phone calls always end with `Auf Wiederhören!` (hear you again)."
+        }
+      ]
+    },
+    "9": {
+      "moduleNum": 9,
+      "title": "Story 9: Umzug, Wohnungsanzeige, Arzt & ICE nach Hamburg!",
+      "subtitle": "Full real-life Germany & Goethe A1 Exam integration: clinic, formal email, form, post, bank, 3ZKB flat & DB train (L59–L66)",
+      "levelNote": "Every Goethe A1 finale skill working together seamlessly — prepare for your Exam Sprint AND life in Germany!",
+      "heroImage": "./assets/m9.svg",
+      "sentences": [
+        {
+          "de": "Heute habe ich einen wichtigen Termin beim Arzt, denn mein Hals tut seit gestern weh.",
+          "en": "Today I have an important appointment at the doctor’s, because my throat has hurt since yesterday.",
+          "tip": "`beim` (= bei dem Arzt)! Notice `seit gestern` uses Present tense (`tut ... weh`)!"
+        },
+        {
+          "de": "Die Ärztin fragt freundlich: \"Was fehlt Ihnen denn?\" — \"Ich habe Fieber.\" — \"Nehmen Sie die Tabletten dreimal am Tag!\"",
+          "en": "The female doctor asks kindly: \"What seems to be the matter?\" — \"I have a fever.\" — \"Take the tablets 3x a day!\"",
+          "tip": "`fehlen` + Dativ (`Ihnen`); prescription frequency = `dreimal am Tag`!"
+        },
+        {
+          "de": "Am Nachmittag fülle ich ein Formular aus: Nachname, Vorname, Staatsangehörigkeit, Wohnort und Zahlungsart \"Kreditkarte\".",
+          "en": "In the afternoon I fill out a form: last name, first name, nationality, city of residence, and payment \"credit card\".",
+          "tip": "Separable `ausfüllen`! Check Goethe Teil 1 traps: `+1` person count & umlauts!"
+        },
+        {
+          "de": "Auf der Post hole ich ein großes Paket ab, und bei der Bank eröffne ich endlich mein Girokonto!",
+          "en": "At the post office I pick up a big parcel, and at the bank I finally open my checking account!",
+          "tip": "Articles: `🟢 das Paket`, `🔵 der Brief`, `🔴 die Briefmarke`, `🟢 das Girokonto`!"
+        },
+        {
+          "de": "Dann lese ich eine Wohnungsanzeige: \"Hamburg/Altona, 3ZKB, 2. OG, 2 Blk., 85m², Miete 800 € mit NK, frei ab März!\"",
+          "en": "Then I read an apartment ad: \"Hamburg/Altona, 3 rooms + kitchen/bath, 2nd upper floor, 2 balconies, 85 sqm, rent 800 € INCLUDING utilities, available from March!\"",
+          "tip": "CRITICAL: `\"mit NK\"` = Warmmiete (utilities INCLUDED)! `\"zzgl. NK / kalt\"` = extra!"
+        },
+        {
+          "de": "Sofort schreibe ich eine formelle E-Mail: \"Sehr geehrte Damen und Herren, ich interessiere mich für die Wohnung... Mit freundlichen Grüßen\"",
+          "en": "Immediately I write a formal email: \"Dear Sir or Madam, I am interested in the apartment... Sincerely\"",
+          "tip": "Goethe Schreiben Teil 2 Formal Blueprint: lowercase after comma, full First+Last name at bottom!"
+        },
+        {
+          "de": "Am Wochenende fahre ich zur Besichtigung nach Hamburg — ich kaufe ein Sparangebot für 49,90 Euro, hin und zurück.",
+          "en": "On the weekend I travel to Hamburg for the viewing — I buy a saver ticket for 49.90 euros, round trip.",
+          "tip": "DB terms: `Sparangebot`, `einfache Fahrt` (one-way) vs `Hin und zurück` (round-trip)!"
+        },
+        {
+          "de": "Durchsage am Hauptbahnhof: \"ICE 572 nach Hamburg, Abfahrt 10:39 Uhr, heute nicht von Gleis 5, sondern von Gleis 12!\"",
+          "en": "Announcement at Central Station: \"ICE 572 to Hamburg, departure 10:39, today NOT from platform 5, rather from platform 12!\"",
+          "tip": "Goethe Hören Teil 2/3 classic correction trap — ALWAYS listen to the end!"
+        },
+        {
+          "de": "Im Zug frage ich einen netten Fremden: \"Entschuldigung, ist dieser Platz noch frei? Müssen wir umsteigen?\"",
+          "en": "On the train I ask a friendly stranger: \"Excuse me, is this seat still free? Do we have to change trains?\"",
+          "tip": "Polite everyday social confidence in Germany!"
+        },
+        {
+          "de": "\"Ja, bitte nehmen Sie Platz! Nein, das ist ein direkter Zug. Viel Erfolg in Hamburg und bei Ihrer Goethe-Prüfung!\"",
+          "en": "\"Yes, please take a seat! No, that’s a direct train. Good luck in Hamburg and on your Goethe exam!\"",
+          "tip": "Ready to conquer Goethe A1 (`>=80%`) and unlock A2!"
+        }
+      ],
+      "glossary": [
+        {
+          "key": "arzt",
+          "display": "Arzt",
+          "pos": "noun",
+          "articleTag": "der",
+          "plural": "die Ärzte",
+          "en": "doctor (male)",
+          "grammarTip": "`bei + dem = beim Arzt`; female doctor = 🔴 `die Ärztin`!",
+          "audio": "kd_arzt-singular-fc23780b.mp3"
+        },
+        {
+          "key": "staatsangehörigkeit",
+          "display": "Staatsangehörigkeit",
+          "pos": "noun",
+          "articleTag": "die",
+          "plural": "die Staatsangehörigkeiten",
+          "en": "nationality / citizenship",
+          "grammarTip": "Classic Goethe Schreiben Teil 1 Formular field (`-keit` -> 🔴 die!).",
+          "audio": ""
+        },
+        {
+          "key": "paket",
+          "display": "Paket",
+          "pos": "noun",
+          "articleTag": "das",
+          "plural": "die Pakete",
+          "en": "parcel / package",
+          "grammarTip": "Take passport + slip to DHL Paketshop when picking up!",
+          "audio": ""
+        },
+        {
+          "key": "girokonto",
+          "display": "Girokonto",
+          "pos": "noun",
+          "articleTag": "das",
+          "plural": "die Girokonten",
+          "en": "checking account",
+          "grammarTip": "All `-konto` nouns are 🟢 DAS (`das Girokonto`, `das Sparkonto`).",
+          "audio": ""
+        },
+        {
+          "key": "mit nk",
+          "display": "mit NK",
+          "pos": "housing code",
+          "articleTag": "",
+          "plural": "",
+          "en": "including utilities (Warmmiete)",
+          "grammarTip": "NK = `Nebenkosten`. Opposite: `Kaltmiete / zzgl. NK` (utilities extra!).",
+          "audio": ""
+        },
+        {
+          "key": "3zkb",
+          "display": "3ZKB",
+          "pos": "housing code",
+          "articleTag": "",
+          "plural": "",
+          "en": "3 rooms + kitchen + bath",
+          "grammarTip": "In Germany Living + 2 Bedrooms = 3 Zimmer (Kitchen & Bath added as KB!).",
+          "audio": ""
+        },
+        {
+          "key": "gleis",
+          "display": "Gleis",
+          "pos": "noun",
+          "articleTag": "das",
+          "plural": "die Gleise",
+          "en": "train track / platform",
+          "grammarTip": "Synonym in announcements: `🔵 der Bahnsteig`. Watch `nicht X, sondern Y` traps!",
+          "audio": "kd_gleis-singular-29d83283.mp3"
+        },
+        {
+          "key": "umsteigen",
+          "display": "umsteigen",
+          "pos": "verb",
+          "articleTag": "",
+          "plural": "",
+          "en": "to change / transfer trains",
+          "grammarTip": "Notice prefix `um-` (`change`): `Wir müssen umsteigen` / `0 Umstiege`!",
+          "audio": ""
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Was bedeutet in einer Wohnungsanzeige: \"Miete 800 € mit NK\"?",
+          "options": [
+            "Utilities (Nebenkosten) ARE included in the 800 €",
+            "800 € does NOT include heating or water",
+            "It has 8 bedrooms"
+          ],
+          "answer": 0,
+          "why": "`mit NK` / `inkl. NK` / `Warmmiete` = utilities already included!"
+        },
+        {
+          "prompt": "Durchsage: \"Abfahrt 10:39, heute nicht von Gleis 5, sondern von Gleis 12!\" Wo wartest du?",
+          "options": [
+            "Auf Gleis 12",
+            "Auf Gleis 5",
+            "Im Wohnzimmer"
+          ],
+          "answer": 0,
+          "why": "DB announcements frequently change tracks (`sondern von Gleis 12`)!"
+        },
+        {
+          "prompt": "Welcher Schluss passt zu \"Sehr geehrte Damen und Herren,\"?",
+          "options": [
+            "Mit freundlichen Grüßen + Vor- & Nachname",
+            "Bis bald, dein Tom",
+            "Tschüss!"
+          ],
+          "answer": 0,
+          "why": "Formal emails ALWAYS pair `Sehr geehrte...` with `Mit freundlichen Grüßen` + Full Name!"
+        }
+      ]
+    }
+  }
+}

@@ -6,30 +6,19 @@
 
 ---
 
-## Daily Study Rhythm (Playlist-First + Non-Negotiable Core Floor)
-**1. Daily Non-Negotiable Core (~45–60 min — Do Every Active Day Regardless of Mood):**
-| Block | Time | Activity |
+## Daily Study Rhythm (Intensive 2.5–3 hr/day Polyglot 4-Strand Track)
+**Goal:** Pass **Goethe-Zertifikat A1 (>=80% Early A2 Gate)** before Feb 1, 2027 without burning out on bare isolated word cards.
+
+| Strand (Paul Nation) | Time | Daily Practice in German Academy OS |
 | :--- | :--- | :--- |
-| 1 | 15 min | **Anki FSRS (Out Loud!):** Clear due reviews + 15–22 new A1 words (`repeat every MP3 aloud`) |
-| 2 | 15 min | **Studio Shadowing (`http://127.0.0.1:8765`):** Hit `5/5` (3 shadow + 2 blind recall) on 5–8 cards |
-| 3 | 10 min | **Audio Dictation + *Buchstabieren* (Tab 5):** Spell 5 heard words (`ä/ö/ü/ß` + noun caps) + 2 names |
-| 4 | 5 min | **60s *Selbstgespräch* + `/end-day`:** Speak 60s solo in Studio + send 3–5 sentences for correction |
+| **1. Language-Focused** | 50 min | Study **Visual Lesson Guides (`L01–L66`)** in Studio (rules, tricks, traps, SVG charts) + pass all interactive Micro-Practices. |
+| **2. Meaning Input (LingQ)** | 40 min | Read & listen to **Graded Module Stories (`M1–M9`)** (click unfamiliar words, mark Learning/Known) + *DW Nicos Weg A1* real-speed episodes. |
+| **3. Fluency & Muscle Memory** | 40 min | Run **Hands-Free Story Shadowing** (`+2.5s` speaking pause) + **Bidirectional Recall** + **60s *Selbstgespräch*** aloud. |
+| **4. Anki FSRS Memory Lock** | 20 min | **10–15 new/day** `01_Goethe_A1_Wortliste` (read example sentence aloud!) + **10–12 new/day** `02_Chunks_Alltagsdeutsch` (`anki/a1_module_chunks_M1_M9.tsv`). |
+| **5. Output & Immersion** | 30–40 min | Timed `Schreiben` emails, *Sprechen* Teil 1–3 roleplays (`/test-me`), and social videos (*Super Easy German*). |
 
-**2. Mood-Flexible Video & Immersion Layer (Scale Up/Down by Daily Energy — Cap 3/day):**
-- **Low-Energy Day:** `0–1` playlist video (`L16+`) + passive podcast audio (*Slow German* / *Easy German Podcast*).
-- **Normal Day:** `2` playlist videos + 3 spoken sentences summarizing each video.
-- **High-Energy Day:** `3` playlist videos (max retention cap) + `/teach-topic` active check.
-
-**Phase Sequence (Playlist-First Track):**
-- **Phase 1A (Dec 9 – ~Jan 5):** Finish `@LearnGermanOriginal` A1 Playlist (`L16–L65`, 50 videos; avg `~1.6/day` across 31 active days) + Daily Core Floor.
-- **Phase 1B (~Jan 6 – Jan 13 + Jan 22–31):** Immediately after `L65`, shift video time into **DW *Nicos Weg* A1** real-speed listening + **Goethe A1 Mock Exams** (`/test-me`).
-
-**Maintenance Mode Rhythm (Busy Windows: 15–20 min/day ONLY):**
-- Anki due reviews ONLY (**0 new cards**), plus passive German audio (*Slow German*, *Coffee Break German*, or *Easy German Podcast* RSS `https://feeds.buzzsprout.com/1971397.rss` during walks/chores). Zero new syllabus topics.
-
-**Self-Taught Fluency Booster (Inspired by Easy German Ep. 698 — Lara's Method):**
-- **60-Second *Selbstgespräch*:** Talk to yourself out loud in German every day (narrate actions, describe objects, replay dialogues solo) so output fluency builds without waiting for a partner.
-- **Audio Immersion Rotation:** Active A1 comprehension (*Super Easy German* / *Slow German*) + passive native-speed ear tuning (*Easy German Podcast*) transitioning to active comprehension in Hybrid/A2 mode.
+**Mandatory Busy Windows (Maintenance Mode: 15–20 min/day ONLY — `2026-12-17..21` & `2027-01-14..21`):**
+- Anki due reviews ONLY (**0 new cards**), plus passive German audio (*Easy German Podcast* / completed *Module Stories*). Zero new syllabus topics.
 
 ---
 
@@ -123,3 +112,4 @@
 | `2026-12-07` | Initial Baseline Plan | 33 / 43 / 84 active days | — | 2 videos + 2–3 NW + 20–22 Anki | Baseline schedule initialized cleanly. |
 | `2026-12-09` | Missed Dec 7–8 + Switch to Playlist-First | 31 / 41 / 82 active days | 2 videos + 2–3 NW + 22 Anki | 0–3 videos/day (avg 1.6) + Daily Core Floor (Anki + Shadowing + Dictation + 60s Talk) | Deferred DW *Nicos Weg* to Phase 1B right after L65; keeps all 50 videos comfortably under cap before Jan 13. |
 | `2026-12-09` | Fresh `0 -> A1` Mastery Reset | 31 / 41 / 82 active days | 50 videos (L16–65) | 65 topics (`~2.1/day` avg to Jan 13, cap 3/day) + Daily Core Floor | Reset L01–L15 to `[ ]` to build true zero-gap foundation (pronunciation, spelling, `sein/haben`, V2, numbers) before L16+. |
+| `2026-12-09` | Polyglot 4-Strand & Chunk Upgrade | 31 / 41 / 82 active days | Heavy Wortliste (22/day) | `2.5–3 hr/day` Intensive: 10–15 Wortliste + 10–12 Module Chunks + LingQ Graded Stories (M1–M9) + Shadowing | Added 66 Visual Lesson Guides, 9 social Graded Stories (`LingQ` click-words + Bidirectional Recall), and `a1_module_chunks_M1_M9.tsv` (`108` chunks) targeting Early A2 Unlock before Feb 1. |
