@@ -1,0 +1,58 @@
+<svg viewBox="0 0 1280 720" width="1280" height="720" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg9" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#ecfdf5"/>
+    </linearGradient>
+    <filter id="sh9" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg9)"/>
+  <!-- DB Train Card -->
+  <g filter="url(#sh9)">
+    <rect x="65" y="100" width="540" height="240" rx="24" fill="#ffffff" stroke="#e5e7eb" stroke-width="3"/>
+    <rect x="95" y="130" width="140" height="44" rx="10" fill="#1e4fa8"/>
+    <text x="165" y="159" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="21" font-weight="800" fill="#ffffff">GLEIS 5</text>
+    <rect x="260" y="140" width="310" height="115" rx="18" fill="#fef2f2" stroke="#dc2626" stroke-width="4"/>
+    <path d="M260 198 L570 198" stroke="#dc2626" stroke-width="8"/>
+    <rect x="285" y="154" width="60" height="32" rx="6" fill="#ffffff"/>
+    <rect x="360" y="154" width="60" height="32" rx="6" fill="#ffffff"/>
+    <rect x="435" y="154" width="60" height="32" rx="6" fill="#ffffff"/>
+    <text x="335" y="302" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="21" font-weight="800" fill="#111827">Abfahrt 10:39 · Sparangebot 49,90 €</text>
+  </g>
+  <!-- Wohnungssuche 3ZKB Ad Card -->
+  <g filter="url(#sh9)">
+    <rect x="675" y="100" width="540" height="240" rx="24" fill="#ffffff" stroke="#e5e7eb" stroke-width="3"/>
+    <rect x="705" y="130" width="150" height="44" rx="10" fill="#05b865"/>
+    <text x="780" y="159" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="21" font-weight="800" fill="#ffffff">3ZKB · 85m²</text>
+    <path d="M960 220 L1035 155 L1110 220 L1110 285 L960 285 Z" fill="#ecfdf5" stroke="#048a4b" stroke-width="5"/>
+    <rect x="1015" y="235" width="40" height="50" fill="#048a4b"/>
+    <text x="815" y="225" font-family="Plus Jakarta Sans, sans-serif" font-size="22" font-weight="800" fill="#111827">800 € mit NK</text>
+    <text x="815" y="260" font-family="Plus Jakarta Sans, sans-serif" font-size="18" font-weight="700" fill="#4b5563">2. OG · 2 Blk. · Warm</text>
+  </g>
+  <!-- Form, Doctor & Post / Bank Row -->
+  <g filter="url(#sh9)">
+    <rect x="65" y="385" width="350" height="240" rx="24" fill="#ffffff" stroke="#e5e7eb" stroke-width="3"/>
+    <circle cx="125" cy="445" r="28" fill="#fef2f2"/>
+    <path d="M125 430 L125 460 M110 445 L140 445" stroke="#dc2626" stroke-width="7" stroke-linecap="round"/>
+    <text x="172" y="453" font-family="Plus Jakarta Sans, sans-serif" font-size="22" font-weight="800" fill="#111827">ARZT &amp; REZEPT</text>
+    <text x="95" y="512" font-family="Plus Jakarta Sans, sans-serif" font-size="19" font-weight="700" fill="#374151">Was fehlt Ihnen denn?</text>
+    <text x="95" y="546" font-family="Plus Jakarta Sans, sans-serif" font-size="19" font-weight="700" fill="#374151">3x am Tag · Gute Besserung</text>
+  </g>
+  <g filter="url(#sh9)">
+    <rect x="465" y="385" width="350" height="240" rx="24" fill="#ffffff" stroke="#e5e7eb" stroke-width="3"/>
+    <rect x="495" y="418" width="160" height="36" rx="18" fill="#eff6ff"/>
+    <text x="575" y="442" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="17" font-weight="800" fill="#1e4fa8">POST &amp; BANK</text>
+    <text x="495" y="505" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="700" fill="#111827">🟢 das Paket · 🔴 Briefmarke</text>
+    <text x="495" y="544" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="700" fill="#111827">🟢 Girokonto · überweisen</text>
+  </g>
+  <g filter="url(#sh9)">
+    <rect x="865" y="385" width="350" height="240" rx="24" fill="#111827"/>
+    <circle cx="920" cy="445" r="26" fill="#05b865"/>
+    <path d="M908 445 L917 454 L934 436" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="962" y="453" font-family="Plus Jakarta Sans, sans-serif" font-size="22" font-weight="800" fill="#ffffff">GOETHE A1</text>
+    <text x="895" y="508" font-family="Plus Jakarta Sans, sans-serif" font-size="19" font-weight="700" fill="#86efac">Formular · Sehr geehrte</text>
+    <text x="895" y="545" font-family="Plus Jakarta Sans, sans-serif" font-size="19" font-weight="700" fill="#d1d5db">Hören · Lesen · Schreiben · Sprechen</text>
+  </g>
+</svg>

@@ -1327,6 +1327,202 @@
       flex-wrap: wrap;
       gap: 12px;
     }
+
+    /* Dedicated Visual Lesson Textbook View (#view-lesson) */
+    .lesson-hero-shell {
+      background: #ffffff;
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 18px;
+    }
+    .lesson-hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 22px;
+      align-items: center;
+    }
+    .lesson-poster {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 10px;
+      text-align: center;
+    }
+    .lesson-poster img {
+      width: 100%;
+      height: auto;
+      max-height: 240px;
+      object-fit: contain;
+      border-radius: 10px;
+      display: block;
+    }
+    .lesson-poster-cap {
+      font-size: 0.76rem;
+      color: var(--muted);
+      font-weight: 600;
+      margin-top: 8px;
+    }
+    .lesson-mode-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .lesson-mode-btn {
+      padding: 10px 18px;
+      border-radius: 11px;
+      border: 1.5px solid var(--border-strong);
+      background: #ffffff;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .lesson-mode-btn.active {
+      background: var(--jet);
+      border-color: var(--jet);
+      color: #ffffff;
+    }
+    .diagram-box {
+      background: #ffffff;
+      border: 1.5px solid #dbeafe;
+      border-radius: 16px;
+      padding: 18px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .diagram-title {
+      font-size: 0.95rem;
+      font-weight: 800;
+      color: var(--royal);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .guide-sec {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+    .guide-sec h3 {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+    .guide-sec p {
+      font-size: 0.93rem;
+      line-height: 1.65;
+      color: #1f2937;
+      margin-bottom: 12px;
+    }
+    .guide-table-wrap {
+      overflow-x: auto;
+      margin: 12px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+    }
+    .guide-table th {
+      background: #f1f5f9;
+      text-align: left;
+      padding: 10px 12px;
+      font-weight: 800;
+      color: #0f172a;
+      border-bottom: 1px solid var(--border);
+    }
+    .guide-table td {
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--border);
+      color: #1f2937;
+      vertical-align: top;
+      line-height: 1.45;
+    }
+    .guide-table tr:last-child td { border-bottom: none; }
+    .trick-card {
+      background: var(--emerald-soft);
+      border: 1px solid #a7f3d0;
+      border-left: 4px solid var(--emerald);
+      border-radius: 11px;
+      padding: 12px 14px;
+      font-size: 0.88rem;
+      line-height: 1.55;
+      color: #064e3b;
+      margin: 12px 0;
+    }
+    .trap-card {
+      background: #fff7ed;
+      border: 1px solid #fed7aa;
+      border-left: 4px solid #f97316;
+      border-radius: 11px;
+      padding: 12px 14px;
+      font-size: 0.87rem;
+      line-height: 1.55;
+      color: #7c2d12;
+      margin-top: 12px;
+    }
+    .ex-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin: 12px 0;
+    }
+    .ex-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 10px 14px;
+      flex-wrap: wrap;
+    }
+    .ex-de {
+      font-weight: 800;
+      font-size: 0.94rem;
+      color: #111827;
+    }
+    .ex-en {
+      font-size: 0.83rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .exam-street-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+    .es-box {
+      border-radius: 14px;
+      padding: 16px;
+      font-size: 0.88rem;
+      line-height: 1.55;
+    }
+    .es-box.exam { background: var(--royal-soft); border: 1.5px solid #bfdbfe; color: #1e3a8a; }
+    .es-box.street { background: #f5f3ff; border: 1.5px solid #ddd6fe; color: #4c1d95; }
+    .checklist-card {
+      background: #ffffff;
+      border: 1.5px solid #d1fae5;
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 820px) {
+      .lesson-hero-grid, .exam-street-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
@@ -1564,6 +1760,15 @@
       <div id="moduleDetailBody"></div>
     </section>
 
+    <!-- SCREEN 4B: DEDICATED LESSON TEXTBOOK & PRACTICE WORKSPACE -->
+    <section id="view-lesson" class="page-view">
+      <div class="top-crumb-bar">
+        <button class="btn" onclick="openModule(CURRENT_MODULE_NUM || 1)">← Back to Module</button>
+        <span id="lessonCrumb" class="crumb-trail">Home / Levels / A1 / Module / Lesson</span>
+      </div>
+      <div id="lessonDetailBody"></div>
+    </section>
+
     <!-- SCREEN 5: A2 / B1 / B2 TRACK OVERVIEW PAGE -->
     <section id="view-track" class="page-view">
       <div class="top-crumb-bar">
@@ -1794,6 +1999,7 @@
     let CURRICULUM = null;
     let COURSE_MAP = null;
     let PRACTICES = null;
+    let GUIDES = null;
     let VOCAB = [];
     let TODAY = null;
     let PROGRESS = { reps: {}, videos_watched: {}, dictation_correct: 0, daily_checklist: {}, lesson_practices: {} };
@@ -2578,15 +2784,19 @@
     document.getElementById('nextPage').onclick = () => { currentPage++; renderVocabPage(); };
 
     let CURRENT_MODULE_NUM = null;
+    let CURRENT_LESSON_NUM = null;
+    let LESSON_TAB = 'guide';
 
     function goToView(viewId, updateHash = true) {
       document.querySelectorAll('.page-view').forEach(v => v.classList.remove('active'));
       const target = document.getElementById('view-' + viewId);
       if (target) target.classList.add('active');
-      const navKey = (viewId === 'a1' || viewId === 'module' || viewId === 'track') ? 'levels' : viewId;
+      const navKey = (viewId === 'a1' || viewId === 'module' || viewId === 'lesson' || viewId === 'track') ? 'levels' : viewId;
       document.querySelectorAll('.nav-link-btn').forEach(b => b.classList.toggle('active', b.dataset.view === navKey));
       if (updateHash) {
-        const nextHash = viewId === 'module' && CURRENT_MODULE_NUM ? `#a1/m${CURRENT_MODULE_NUM}` : `#${viewId}`;
+        let nextHash = `#${viewId}`;
+        if (viewId === 'module' && CURRENT_MODULE_NUM) nextHash = `#a1/m${CURRENT_MODULE_NUM}`;
+        else if (viewId === 'lesson' && CURRENT_MODULE_NUM && CURRENT_LESSON_NUM) nextHash = `#a1/m${CURRENT_MODULE_NUM}/l${CURRENT_LESSON_NUM}`;
         if (window.location.hash !== nextHash) history.pushState(null, '', nextHash);
       }
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -2604,8 +2814,17 @@
 
     function openModule(modNum) {
       CURRENT_MODULE_NUM = modNum;
+      CURRENT_LESSON_NUM = null;
       renderModuleDetail(modNum);
       goToView('module');
+    }
+
+    function openLesson(modNum, lessonNum, initialTab = 'guide') {
+      CURRENT_MODULE_NUM = modNum;
+      CURRENT_LESSON_NUM = lessonNum;
+      LESSON_TAB = initialTab;
+      renderLessonDetail(modNum, lessonNum);
+      goToView('lesson');
     }
 
     function openTrackOverview(levelCode) {
@@ -2697,6 +2916,9 @@
       if (CURRENT_MODULE_NUM) {
         renderModuleDetail(CURRENT_MODULE_NUM);
       }
+      if (CURRENT_MODULE_NUM && CURRENT_LESSON_NUM) {
+        renderLessonDetail(CURRENT_MODULE_NUM, CURRENT_LESSON_NUM);
+      }
     }
 
     async function toggleModuleLessons(lessonNums, done) {
@@ -2729,6 +2951,12 @@
 
     function escHtml(s) {
       return String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
+    function formatRichText(s) {
+      return escHtml(s)
+        .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+        .replace(/`([^`]+)`/g, '<code style="background:#f1f5f9;padding:1px 6px;border-radius:5px;font-weight:700;color:#0f172a;font-family:inherit;">$1</code>');
     }
 
     function cleanCompare(str, ignoreCase, ignorePunct) {
@@ -2900,10 +3128,15 @@
       closeBtn.type = 'button';
       closeBtn.className = 'btn';
       closeBtn.style.cssText = 'padding:5px 10px;font-size:0.78rem;';
-      closeBtn.textContent = '✕ Hide';
+      closeBtn.textContent = cardEl ? '✕ Hide' : '← Back to Lesson Guide';
       closeBtn.onclick = () => {
-        OPEN_PRACTICE_LESSONS.delete(lessonNum);
-        renderLessonPracticePanel(lessonNum, panelEl, cardEl);
+        if (cardEl) {
+          OPEN_PRACTICE_LESSONS.delete(lessonNum);
+          renderLessonPracticePanel(lessonNum, panelEl, cardEl);
+        } else {
+          LESSON_TAB = 'guide';
+          renderLessonDetail(CURRENT_MODULE_NUM, lessonNum);
+        }
       };
       rightCtrl.appendChild(spMini);
       rightCtrl.appendChild(closeBtn);
@@ -3385,15 +3618,16 @@
           <div class="ex-box"><b>Rule:</b> ${l.key_rule}</div>
           <div class="ex-en"><b>Practice:</b> ${l.practice_target}</div>
           <div class="actions">
-            ${total ? `<button type="button" class="btn primary act-practice">${OPEN_PRACTICE_LESSONS.has(l.num) ? '✕ Hide Practice' : (allSolved ? `📝 Review Practice (${solvedCount}/${total})` : `📝 Open Micro-Practice (${solvedCount}/${total})`)}</button>` : ''}
-            <a class="btn" href="${l.url}" target="_blank" rel="noopener">▶ Watch in Chrome</a>
-            ${l.worksheet_url ? `<a class="btn" href="${l.worksheet_url}" target="_blank" rel="noopener">📄 Worksheet PDF</a>` : ''}
+            <button type="button" class="btn primary act-study">📖 Teach Me (Rules, Visuals &amp; Tricks)</button>
+            ${total ? `<button type="button" class="btn act-practice">${OPEN_PRACTICE_LESSONS.has(l.num) ? '✕ Hide Practice' : (allSolved ? `📝 Review Practice (${solvedCount}/${total})` : `📝 Micro-Practice (${solvedCount}/${total})`)}</button>` : ''}
+            <a class="btn" href="${l.url}" target="_blank" rel="noopener">▶ Video</a>
+            ${l.worksheet_url ? `<a class="btn" href="${l.worksheet_url}" target="_blank" rel="noopener">📄 PDF</a>` : ''}
             <button type="button" class="btn ${isDone ? 'green' : ''} act-chk">${isDone ? '✓ Completed' : '✓ Mark Completed'}</button>
           </div>
           <div class="practice-panel" style="display:none;"></div>
         `;
         const panelEl = card.querySelector('.practice-panel');
-        const pracBtn = card.querySelector('.act-practice');
+      const pracBtn = card.querySelector('.act-practice');
         if (pracBtn) {
           pracBtn.onclick = () => {
             if (OPEN_PRACTICE_LESSONS.has(l.num)) OPEN_PRACTICE_LESSONS.delete(l.num);
@@ -3401,6 +3635,8 @@
             renderLessonPracticePanel(l.num, panelEl, card);
           };
         }
+        const studyBtn = card.querySelector('.act-study');
+        if (studyBtn) studyBtn.onclick = () => openLesson(modNum, l.num, 'guide');
         card.querySelector('.act-chk').onclick = () => toggleSyllabusLesson(l.num, !isDone);
         if (OPEN_PRACTICE_LESSONS.has(l.num)) {
           renderLessonPracticePanel(l.num, panelEl, card);
@@ -3409,16 +3645,228 @@
       });
     }
 
+    function renderLessonDetail(modNum, lessonNum) {
+      if (!COURSE_MAP) return;
+      const mod = COURSE_MAP.modules.find((m, i) => (m.number || (i + 1)) === modNum);
+      if (!mod) return;
+      const lesson = mod.lessons.find(l => l.num === lessonNum);
+      if (!lesson) return;
+
+      const allLessons = COURSE_MAP.modules.flatMap((m, i) => m.lessons.map(ls => ({ modNum: m.number || (i + 1), lesson: ls })));
+      const flatIdx = allLessons.findIndex(x => x.lesson.num === lessonNum);
+      const prevEntry = flatIdx > 0 ? allLessons[flatIdx - 1] : null;
+      const nextEntry = flatIdx < allLessons.length - 1 ? allLessons[flatIdx + 1] : null;
+
+      const guide = GUIDES?.guides?.[String(lessonNum)] || null;
+      const checked = new Set(TODAY?.checked_lessons || []);
+      const isDone = checked.has(lessonNum);
+      const { total, solvedCount, allSolved } = getLessonPracticeStats(lessonNum);
+
+      document.getElementById('lessonCrumb').textContent = `Home / Levels / A1 / Module ${modNum} / L${String(lessonNum).padStart(2, '0')}`;
+      const body = document.getElementById('lessonDetailBody');
+      body.innerHTML = '';
+
+      // 1. Hero Card (Title + Big Idea + Illustrated Visual Banner)
+      const hero = document.createElement('div');
+      hero.className = 'lesson-hero-shell';
+      hero.innerHTML = `
+        <div class="lesson-hero-grid">
+          <div>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px;">
+              <span class="cube-mod-num ${isDone ? 'done' : ''}">Module ${modNum} · L${String(lessonNum).padStart(2, '0')}</span>
+              <span class="tag ${isDone ? 'done' : ''}">${isDone ? '✓ Completed' : `Practice ${solvedCount}/${total}`}</span>
+            </div>
+            <h2 style="font-size:1.5rem;font-weight:800;margin-bottom:10px;line-height:1.25;">${escHtml(lesson.title)}</h2>
+            <p style="font-size:0.95rem;line-height:1.6;color:#374151;margin-bottom:14px;">${formatRichText(guide?.bigIdea || lesson.key_rule)}</p>
+            <div class="actions">
+              <button type="button" id="lessonTabGuideBtn" class="lesson-mode-btn ${LESSON_TAB === 'guide' ? 'active' : ''}">📖 1. Visual Guide, Rules & Tricks</button>
+              <button type="button" id="lessonTabPracBtn" class="lesson-mode-btn ${LESSON_TAB === 'practice' ? 'active' : ''}">📝 2. Interactive Practice (${solvedCount}/${total})</button>
+            </div>
+          </div>
+          ${guide?.heroImage ? `
+            <div class="lesson-poster">
+              <img src="${escHtml(guide.heroImage)}" alt="Visual illustration for ${escHtml(lesson.title)}" />
+              <div class="lesson-poster-cap">${escHtml(guide.heroCaption || '')}</div>
+            </div>
+          ` : ''}
+        </div>
+      `;
+      body.appendChild(hero);
+
+      document.getElementById('lessonTabGuideBtn').onclick = () => { LESSON_TAB = 'guide'; renderLessonDetail(modNum, lessonNum); };
+      document.getElementById('lessonTabPracBtn').onclick = () => { LESSON_TAB = 'practice'; renderLessonDetail(modNum, lessonNum); };
+
+      if (LESSON_TAB === 'practice') {
+        const pWrap = document.createElement('div');
+        pWrap.className = 'guide-sec';
+        pWrap.innerHTML = `<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:8px;">
+          <h3>Interactive Micro-Practice — L${String(lessonNum).padStart(2, '0')}</h3>
+          <button type="button" class="btn ${isDone ? 'green' : ''}" id="lessonManualDoneBtn">${isDone ? '✓ Lesson Completed' : '✓ Mark Completed'}</button>
+        </div><div id="lessonPracticeSlot"></div>`;
+        body.appendChild(pWrap);
+        document.getElementById('lessonManualDoneBtn').onclick = () => toggleSyllabusLesson(lessonNum, !isDone);
+        OPEN_PRACTICE_LESSONS.add(lessonNum);
+        renderLessonPracticePanel(lessonNum, document.getElementById('lessonPracticeSlot'), null);
+      } else if (guide) {
+        // Quick speed bar for lesson audio examples
+        const bar = document.createElement('div');
+        bar.style.cssText = 'display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px;';
+        bar.innerHTML = `<span style="font-size:0.84rem;color:var(--muted);font-weight:700;">🔊 Click "Hear" on any example below — change speech speed anytime:</span>`;
+        const spMini = document.createElement('div');
+        spMini.className = 'speed-mini';
+        [0.7, 0.85, 1.0].forEach(sp => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.textContent = sp.toFixed(2).replace(/\.00$/, '.0') + 'x';
+          if (Math.abs(SPEED - sp) < 0.02) b.classList.add('active');
+          b.onclick = () => { SPEED = sp; renderLessonDetail(modNum, lessonNum); };
+          spMini.appendChild(b);
+        });
+        bar.appendChild(spMini);
+        body.appendChild(bar);
+
+        // Crisp SVG Visual Diagram
+        if (guide.diagramSvg) {
+          const dBox = document.createElement('div');
+          dBox.className = 'diagram-box';
+          dBox.innerHTML = `<div class="diagram-title">📐 ${escHtml(guide.diagramTitle || 'Visual Pattern & Rules')}</div>${guide.diagramSvg}`;
+          body.appendChild(dBox);
+        }
+
+        // Subtopic Deep-Dive Sections
+        (guide.sections || []).forEach(sec => {
+          const sCard = document.createElement('div');
+          sCard.className = 'guide-sec';
+          const h3 = document.createElement('h3');
+          h3.textContent = sec.title;
+          sCard.appendChild(h3);
+
+          const p = document.createElement('p');
+          p.innerHTML = formatRichText(sec.explanation);
+          sCard.appendChild(p);
+
+          if (sec.table?.headers && sec.table?.rows) {
+            const wrap = document.createElement('div');
+            wrap.className = 'guide-table-wrap';
+            const tbl = document.createElement('table');
+            tbl.className = 'guide-table';
+            tbl.innerHTML = `
+              <thead><tr>${sec.table.headers.map(h => `<th>${formatRichText(h)}</th>`).join('')}</tr></thead>
+              <tbody>${sec.table.rows.map(row => `<tr>${row.map(cell => `<td>${formatRichText(cell)}</td>`).join('')}</tr>`).join('')}</tbody>
+            `;
+            wrap.appendChild(tbl);
+            sCard.appendChild(wrap);
+          }
+
+          if (sec.memoryTrick) {
+            const tk = document.createElement('div');
+            tk.className = 'trick-card';
+            tk.innerHTML = `<strong>🧠 Trick to Remember Forever:</strong> ${formatRichText(sec.memoryTrick)}`;
+            sCard.appendChild(tk);
+          }
+
+          if (sec.examples?.length) {
+            const exList = document.createElement('div');
+            exList.className = 'ex-list';
+            sec.examples.forEach(ex => {
+              const row = document.createElement('div');
+              row.className = 'ex-row';
+              const left = document.createElement('div');
+              left.innerHTML = `
+                <div class="ex-de">${formatRichText(ex.de)} ${ex.tag ? `<span class="pq-badge" style="margin-left:6px;">${escHtml(ex.tag)}</span>` : ''}</div>
+                <div class="ex-en">${formatRichText(ex.en)}</div>
+              `;
+              const hearBtn = document.createElement('button');
+              hearBtn.type = 'button';
+              hearBtn.className = 'btn';
+              hearBtn.textContent = '🔊 Hear';
+              const cleanSpeech = (ex.de || '').replace(/[🔵🔴🟢🟡]/g, '').trim();
+              hearBtn.onclick = () => playFile(ex.audio || '', SPEED, cleanSpeech);
+              row.appendChild(left);
+              row.appendChild(hearBtn);
+              exList.appendChild(row);
+            });
+            sCard.appendChild(exList);
+          }
+
+          if (sec.trap) {
+            const tp = document.createElement('div');
+            tp.className = 'trap-card';
+            tp.innerHTML = `<strong>⚠️ Common Mistake to Avoid:</strong> ${formatRichText(sec.trap)}`;
+            sCard.appendChild(tp);
+          }
+
+          body.appendChild(sCard);
+        });
+
+        // Exam vs Street Comparison
+        if (guide.examVsStreet) {
+          const es = document.createElement('div');
+          es.className = 'exam-street-grid';
+          es.innerHTML = `
+            <div class="es-box exam"><strong>🏛️ Goethe A1 Exam German</strong><p style="margin-top:6px;">${formatRichText(guide.examVsStreet.exam)}</p></div>
+            <div class="es-box street"><strong>🚶 Real Everyday Street German (Alltagsdeutsch)</strong><p style="margin-top:6px;">${formatRichText(guide.examVsStreet.street)}</p></div>
+          `;
+          body.appendChild(es);
+        }
+
+        // Checklist + Big CTA to start interactive Practice
+        if (guide.checklist?.length) {
+          const ck = document.createElement('div');
+          ck.className = 'checklist-card';
+          ck.innerHTML = `
+            <div style="font-weight:800;font-size:0.96rem;margin-bottom:8px;">✅ Before Moving On — Can You Do All This?</div>
+            <ul style="padding-left:20px;font-size:0.88rem;line-height:1.65;color:#1f2937;margin-bottom:14px;">
+              ${guide.checklist.map(c => `<li>${formatRichText(c)}</li>`).join('')}
+            </ul>
+            <div class="actions">
+              <button type="button" id="jumpToPracticeBtn" class="btn primary" style="padding:10px 20px;">${allSolved ? `📝 Review Solved Micro-Practice (${solvedCount}/${total}) →` : `📝 Ready! Start L${String(lessonNum).padStart(2, '0')} Interactive Practice (${solvedCount}/${total}) →`}</button>
+              <a class="btn" href="${lesson.url}" target="_blank" rel="noopener">▶ Optional Video</a>
+              ${lesson.worksheet_url ? `<a class="btn" href="${lesson.worksheet_url}" target="_blank" rel="noopener">📄 Worksheet PDF</a>` : ''}
+            </div>
+          `;
+          body.appendChild(ck);
+          document.getElementById('jumpToPracticeBtn').onclick = () => {
+            LESSON_TAB = 'practice';
+            renderLessonDetail(modNum, lessonNum);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          };
+        }
+      }
+
+      // Bottom Prev/Next Lesson Navigator
+      const navFooter = document.createElement('div');
+      navFooter.style.cssText = 'display:flex;justify-content:space-between;gap:12px;margin-top:20px;flex-wrap:wrap;';
+      navFooter.innerHTML = `
+        ${prevEntry ? `<button type="button" class="btn" id="prevLessonNavBtn">← L${String(prevEntry.lesson.num).padStart(2, '0')}</button>` : '<span></span>'}
+        <button type="button" class="btn" onclick="openModule(${modNum})">📚 All Module ${modNum} Lessons</button>
+        ${nextEntry ? `<button type="button" class="btn primary" id="nextLessonNavBtn">Next: L${String(nextEntry.lesson.num).padStart(2, '0')} →</button>` : `<button type="button" class="btn primary" onclick="openTrackOverview('A2')">Explore A2 Track →</button>`}
+      `;
+      body.appendChild(navFooter);
+      if (prevEntry) document.getElementById('prevLessonNavBtn').onclick = () => openLesson(prevEntry.modNum, prevEntry.lesson.num, 'guide');
+      if (nextEntry) document.getElementById('nextLessonNavBtn').onclick = () => openLesson(nextEntry.modNum, nextEntry.lesson.num, 'guide');
+    }
+
     function applyHashRoute() {
       const h = (window.location.hash || '#home').toLowerCase();
       if (h === '#levels') return goToView('levels', false);
       if (h === '#a1') return goToView('a1', false);
       if (h === '#a2' || h === '#b1' || h === '#b2') return openTrackOverview(h.slice(1).toUpperCase());
+      const lm = h.match(/^#a1\/m(\d+)\/l(\d+)$/);
+      if (lm) {
+        const mn = parseInt(lm[1], 10);
+        const ln = parseInt(lm[2], 10);
+        CURRENT_MODULE_NUM = mn;
+        CURRENT_LESSON_NUM = ln;
+        renderLessonDetail(mn, ln);
+        return goToView('lesson', false);
+      }
       if (h.startsWith('#a1/m')) {
         const n = parseInt(h.replace('#a1/m', ''), 10);
         const maxMods = COURSE_MAP?.modules?.length || 9;
         if (n >= 1 && n <= maxMods) {
           CURRENT_MODULE_NUM = n;
+          CURRENT_LESSON_NUM = null;
           renderModuleDetail(n);
           return goToView('module', false);
         }
@@ -3439,16 +3887,18 @@
         chromeBtn.onclick = () => alert('Running live on the web! Your spoken reps, dictations, and checkboxes auto-save in this browser.');
       }
 
-      const [cRes, cmRes, vRes, pRes] = await Promise.all([
+      const [cRes, cmRes, vRes, pRes, gRes] = await Promise.all([
         fetch('./data/curriculum.json'),
         fetch('./data/course_map.json'),
         fetch('./data/vocab.json'),
-        fetch('./data/lesson_practices.json')
+        fetch('./data/lesson_practices.json'),
+        fetch('./data/lesson_guides.json')
       ]);
       CURRICULUM = await cRes.json();
       COURSE_MAP = await cmRes.json();
       VOCAB = await vRes.json();
       PRACTICES = await pRes.json();
+      GUIDES = await gRes.json();
 
       if (IS_LOCAL) {
         try { TODAY = await (await fetch('./api/today')).json(); } catch {}

@@ -1534,6 +1534,36 @@
           ],
           "answer": 0,
           "explanation": "Plural rule again: 🟡 die Kinder -> \"Die Kinder tanzen.\"!"
+        },
+        {
+          "id": "L19-B1",
+          "type": "mcq",
+          "tag": "Suffix Cheat Hack",
+          "prompt": "Even if you have NEVER seen the word before, what article MUST \"___ Gesundheit\" take (suffix -heit)?",
+          "audio": "",
+          "audioText": "",
+          "options": [
+            "die (100% of -heit nouns are feminine!)",
+            "der",
+            "das"
+          ],
+          "answer": 0,
+          "explanation": "All nouns ending in -ung, -heit, -keit, -schaft, -tät, -ion are ALWAYS 🔴 die!"
+        },
+        {
+          "id": "L19-B2",
+          "type": "mcq",
+          "tag": "Diminutive & Compound Trap",
+          "prompt": "Pick BOTH correct articles: \"___ Mädchen (girl, -chen!) öffnet ___ Haustür (das Haus + die Tür).\"",
+          "audio": "",
+          "audioText": "",
+          "options": [
+            "Das Mädchen ... die Haustür",
+            "Die Mädchen ... das Haustür",
+            "Das Mädchen ... das Haustür"
+          ],
+          "answer": 0,
+          "explanation": "-chen ALWAYS overrides natural sex -> 🟢 das Mädchen! And Compound nouns copy the LAST word (🔴 die Tür -> 🔴 die Haustür)!"
         }
       ]
     },
@@ -1694,6 +1724,36 @@
           "ignoreCase": false,
           "ignorePunctuation": true,
           "explanation": "🟢 das Haus (die Häuser)."
+        },
+        {
+          "id": "L21-B1",
+          "type": "mcq",
+          "tag": "nicht vs kein",
+          "prompt": "How do you negate \"I do not work today\" (negating the VERB)?",
+          "audio": "",
+          "audioText": "",
+          "options": [
+            "Ich arbeite heute nicht.",
+            "Ich nicht arbeite heute.",
+            "Ich arbeite heute kein."
+          ],
+          "answer": 0,
+          "explanation": "Negating verbs/actions uses \"nicht\" AFTER the verb (at the end!). Use \"kein\" ONLY before bare/indefinite nouns."
+        },
+        {
+          "id": "L21-B2",
+          "type": "mcq",
+          "tag": "nicht vs kein",
+          "prompt": "Negate the hotel room adjective: \"Das Hotel ist ___ billig.\"",
+          "audio": "",
+          "audioText": "",
+          "options": [
+            "nicht",
+            "kein",
+            "keine"
+          ],
+          "answer": 0,
+          "explanation": "Before adjectives (`billig`), ALWAYS put `nicht` directly in front (`nicht billig`)."
         }
       ]
     },
@@ -1774,6 +1834,21 @@
           ],
           "answer": 0,
           "explanation": "sechzehn = 16, zweiundzwanzig = 22 -> 16:22!"
+        },
+        {
+          "id": "L22-B1",
+          "type": "mcq",
+          "tag": "Time Prepositions",
+          "prompt": "Fill the 3 time prepositions: \"___ Samstag fahren wir ___ August ___ 10 Uhr ab.\"",
+          "audio": "",
+          "audioText": "",
+          "options": [
+            "Am Samstag ... im August ... um 10 Uhr",
+            "Im Samstag ... am August ... um 10 Uhr",
+            "Um Samstag ... im August ... am 10 Uhr"
+          ],
+          "answer": 0,
+          "explanation": "Days/Dates = am · Months/Seasons = im · Exact clock times = um! (Night exception: in der Nacht!)"
         }
       ]
     },
@@ -2259,6 +2334,34 @@
           "ignoreCase": false,
           "ignorePunctuation": true,
           "explanation": "Profession after \"werden\" drops the article too."
+        },
+        {
+          "id": "L28-B1",
+          "type": "mcq",
+          "tag": "All Modals + nicht dürfen",
+          "prompt": "Goethe Lesen Sign: \"Hier ist Rauchverbot (No Smoking).\" Which German modal matches \"You must NOT smoke here\"?",
+          "audio": "",
+          "audioText": "",
+          "options": [
+            "Sie dürfen hier nicht rauchen.",
+            "Sie müssen hier nicht rauchen.",
+            "Sie kannt hier nicht rauchen."
+          ],
+          "answer": 0,
+          "explanation": "Prohibition (\"must NOT\") ALWAYS uses `nicht dürfen`! (`nicht müssen` means optional \"don’t have to\")."
+        },
+        {
+          "id": "L28-B2",
+          "type": "fill_blank",
+          "tag": "Modal Twin Rule (no -t!)",
+          "prompt": "Conjugate \"können\" for 3rd person \"er\":",
+          "sentence": "Er ___ sehr gut Deutsch sprechen.",
+          "hint": "Watch the twin rule: ich = er/sie/es (loses umlaut & ZERO -t!)",
+          "answers": [
+            "kann"
+          ],
+          "ignoreCase": false,
+          "explanation": "ich kann = er/sie/es kann (NEVER kannt!)."
         }
       ]
     },
@@ -3226,6 +3329,36 @@
           "ignoreCase": false,
           "ignorePunctuation": true,
           "explanation": "\"Gehen Sie immer geradeaus!\""
+        },
+        {
+          "id": "L40-B1",
+          "type": "mcq",
+          "tag": "Preposition Cases",
+          "prompt": "Pick the correct cases after \"für\" (Akk) and \"mit\" (Dat) for 🔵 der Freund:",
+          "audio": "",
+          "audioText": "",
+          "options": [
+            "für den Freund ... mit dem Freund",
+            "für dem Freund ... mit den Freund",
+            "für der Freund ... mit der Freund"
+          ],
+          "answer": 0,
+          "explanation": "für ALWAYS triggers Accusative (`den Freund`), while mit ALWAYS triggers Dative (`dem Freund`)!"
+        },
+        {
+          "id": "L40-B2",
+          "type": "mcq",
+          "tag": "Wo (Dat) vs Wohin (Akk)",
+          "prompt": "Compare static vs motion (🟢 das Kino): \"Am Abend gehe ich ___ Kino, jetzt sitze ich schon ___ Kino.\"",
+          "audio": "",
+          "audioText": "",
+          "options": [
+            "ins Kino (Wohin=Akk) ... im Kino (Wo=Dat)",
+            "im Kino ... ins Kino",
+            "nach Kino ... zu Kino"
+          ],
+          "answer": 0,
+          "explanation": "Movement into -> `in + das = ins Kino`; Static inside -> `in + dem = im Kino`!"
         }
       ]
     },
@@ -4036,6 +4169,21 @@
           "ignoreCase": false,
           "ignorePunctuation": true,
           "explanation": "Super common polite acceptance in Germany."
+        },
+        {
+          "id": "L50-B1",
+          "type": "mcq",
+          "tag": "Connectors (ADUSO vs deshalb)",
+          "prompt": "Choose the 100% accurate sentence connecting with \"denn\" (Pos 0 = normal order) vs \"deshalb\" (Pos 1 = Verb second!):",
+          "audio": "",
+          "audioText": "",
+          "options": [
+            "Ich bleibe zu Hause, denn ich bin krank. / Deshalb bleibe ich zu Hause.",
+            "Ich bleibe zu Hause, denn bin ich krank. / Deshalb ich bleibe zu Hause.",
+            "Ich bleibe zu Hause, aber ich bin denn krank."
+          ],
+          "answer": 0,
+          "explanation": "ADUSO (`aber, denn, und, sondern, oder`) stays OUTSIDE at Pos 0 (`denn ich bin`), while `deshalb` takes Pos 1 and forces the verb (`Deshalb bleibe ich`)!"
         }
       ]
     },
@@ -4217,6 +4365,21 @@
           ],
           "answer": 0,
           "explanation": "\"gefallen\" triggers Dativ (mir/dir/Ihnen); \"finden\" triggers Akkusativ!"
+        },
+        {
+          "id": "L52-B1",
+          "type": "mcq",
+          "tag": "gefallen (Plural) + lieber",
+          "prompt": "Say \"I like these shoes (🟡 die Schuhe), but I prefer wearing sneakers!\"",
+          "audio": "",
+          "audioText": "",
+          "options": [
+            "Die Schuhe gefallen mir, aber lieber trage ich Turnschuhe!",
+            "Die Schuhe gefällt mir, aber mehr gern trage ich Turnschuhe!",
+            "Die Schuhe gefallen mich, aber am liebsten nicht trage ich sie."
+          ],
+          "answer": 0,
+          "explanation": "Plural `die Schuhe` takes plural `gefallen` + Dative `mir`! And \"prefer\" is ALWAYS `lieber` (NEVER `mehr gern`)!"
         }
       ]
     },
@@ -5475,5 +5638,6 @@
         }
       ]
     }
-  }
+  },
+  "totalExercises": 342
 }

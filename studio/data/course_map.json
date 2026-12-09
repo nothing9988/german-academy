@@ -275,12 +275,15 @@
         },
         {
           "num": 19,
-          "title": "L19: Definite Articles — Nominative (Bestimmte Artikel)",
+          "title": "L19: Definite Articles & Plurals (der / die / das — Tips, Suffix Hacks & Patterns)",
           "url": "https://www.youtube.com/watch?v=b2feLAJX9gI",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-19-Bestimmte-Artikel.pdf",
           "subtopics": [
-            "What is Nominative (`wer?` / `was?`) and Substantive (ALL nouns capitalized!)",
-            "Gender + Plural table: `🔵 der Mann`, `🔴 die Frau`, `🟢 das Baby`, `🟡 die Bücher / die Kinder (Pl.)`"
+            "Biological vs grammatical gender (why das Mädchen = das!)",
+            "Masculine 🔵 der (-er, -ling, -ig, -ismus, days, months, seasons, weather)",
+            "Feminine 🔴 die (100% suffixes: -ung, -heit, -keit, -schaft, -tät, -ion, -ei, -in, -e)",
+            "Neuter 🟢 das (-chen, -lein, -um, -ment, colors, infinitive-nouns like das Essen)",
+            "Compound Last-Word Rule + Plural 🟡 die + Plural patterns (-e, -er, -en, -s)"
           ],
           "key_rule": "Plural definite article is ALWAYS `die` regardless of singular gender (`🟢 das Buch -> die Bücher`, `🟢 das Kind -> die Kinder`).",
           "practice_target": "Write the correct definite article for Baby, Frau, Bücher, Mann, Kinder (Worksheet L19)."
@@ -300,12 +303,14 @@
         },
         {
           "num": 21,
-          "title": "L21: Negative Articles (Negative Artikel: kein / keine)",
+          "title": "L21: Negation Mastery (kein / keine vs nicht)",
           "url": "https://www.youtube.com/watch?v=LULFzldtkyk",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-21-Negative-Artikel.pdf",
           "subtopics": [
-            "Negating nouns: `kein` (der/das: `kein Baby`, `kein Kuli`, `kein Buch`, `kein Haus`) vs `keine` (die/Pl.: `keine Blume`)",
-            "Correction contrast taught in L21: `Das ist kein Baby, aber ein Hund` / `keine Blume, aber ein Buch`"
+            "kein / keine / keinen replacing bare & indefinite nouns (plus Plural keine!)",
+            "When to use nicht (verbs, adjectives, proper names, der/die/das/mein)",
+            "Exact placement of nicht (end of verb clause vs before target phrase)",
+            "Contrast pattern: nicht ..., sondern ..."
           ],
           "key_rule": "`kein/keine` takes the exact same ending pattern as `mein/dein` (`ein` vs `eine`, plus `keine` for Plural nouns!).",
           "practice_target": "Practice contrasting negative vs positive nouns with `kein/keine` (Worksheet L21)."
@@ -325,12 +330,13 @@
       "lessons": [
         {
           "num": 22,
-          "title": "L22: Official 24h Time (Offizielle Uhrzeit)",
+          "title": "L22: Official 24h Time & Time Prepositions (um / am / im)",
           "url": "https://www.youtube.com/watch?v=MQhR0AMNr_U",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-22-Time-official.pdf",
           "subtopics": [
-            "`Wie spät ist es?` / `Wie viel Uhr ist es?` -> `Es ist zwanzig Uhr fünfzig.` (20:50)",
-            "Strict official formula: Hour (1–24) + `Uhr` + Minutes (`13:35`, `10:11`, `23:15`, `16:22`)"
+            "24-hour railway, airport & Goethe Hören timetables ([Hour] Uhr [Min], ein Uhr trap)",
+            "Time prepositions: um (clock), am (weekdays/dates/times of day), im (months/seasons)",
+            "The classic Night exception: in der Nacht + von ... bis ..."
           ],
           "key_rule": "`🔴 die Uhr (die Uhren)`: Official time (trains, doctors, Goethe Hören) ALWAYS puts `Uhr` between hours and minutes.",
           "practice_target": "Say 5 official 24h times aloud from Worksheet L22."
@@ -413,13 +419,13 @@
         },
         {
           "num": 28,
-          "title": "L28: Modal Verb 'möchten' & Sentence Bracket",
+          "title": "L28: Modal Verbs Core (möchten, können, müssen, wollen, dürfen, sollen)",
           "url": "https://www.youtube.com/watch?v=aS5ZdypKsZE",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-28-Modalverben-möchten.pdf",
           "subtopics": [
-            "Conjugation: `ich möchte, du möchtest, er/sie/es möchte, wir möchten, ihr möchtet, sie/Sie möchten` (note `ich` = `er`!)",
-            "Sentence Bracket (*Satzklammer*): conjugated `möchten` at Pos 2 + Infinitive at the VERY END (`Wir möchten eine Pizza essen`)",
-            "Yes/No Modal Question: `Möchtet ihr mitkommen?`"
+            "All 6 A1 modal verbs + the Lazy Twin conjugation rule (ich = er/sie/es, zero -t!)",
+            "Satzklammer bracket: conjugated modal at Pos 2 + infinitive at VERY END",
+            "Critical meaning trap: nicht dürfen (must NOT) vs nicht müssen (don’t have to)"
           ],
           "key_rule": "Notice `ich` and `er/sie/es` share the exact same form `möchte` (no `-t`!). Second verb MUST go to the end.",
           "practice_target": "Speak 5 `möchten` sentences aloud + complete Worksheet L28."
@@ -575,12 +581,13 @@
         },
         {
           "num": 40,
-          "title": "L40: Giving Directions (Wegbeschreibung)",
+          "title": "L40: Directions & Core A1 Prepositions (Akkusativ / Dativ / Wo vs Wohin)",
           "url": "https://www.youtube.com/watch?v=JsH6DAh0Pqw",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-40-Wegbeschreibung.pdf",
           "subtopics": [
-            "Asking: `Wie komme ich zum Bahnhof?` (`zu + dem = zum`, `zu + der = zur`)",
-            "Exact L40 direction chunks: `bis zur Kreuzung gehen`, `nach links fahren`, `an der Kirche vorbei gehen`, `an der Ampel überqueren`"
+            "Street directions: bis zur Kreuzung, nach links/rechts, an der Kirche vorbei, zum Bahnhof",
+            "Always Dativ prepositions (aus, bei, mit, nach, seit, von, zu) + zum/zur/beim",
+            "Always Accusative (für, ohne, um, durch, gegen) + Two-Way Wo (Dat) vs Wohin (Akk)"
           ],
           "key_rule": "`🔵 der Bahnhof (die Bahnhöfe)`, `🔴 die Kreuzung (die Kreuzungen)`, `🔴 die Ampel (die Ampeln)` — chain with `Sie`-Imperative!",
           "practice_target": "Complete all 5 direction phrases in Worksheet L40."
@@ -710,12 +717,13 @@
         },
         {
           "num": 50,
-          "title": "L50: Making Plans & Appointments (Verabredungen)",
+          "title": "L50: Making Appointments & A1 Connectors (und / aber / oder / denn / sondern)",
           "url": "https://www.youtube.com/watch?v=bIUOSQZGVZ8",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-50-Verabredungen.pdf",
           "subtopics": [
-            "Inviting with `wollen`: `Wollen wir heute ins Kino gehen?` / `Willst du mitkommen?`",
-            "Accepting & declining politely: `Ja gern, wann denn?`, `Ja, das passt.`, `Tut mir leid, heute kann ich nicht.`"
+            "Accepting, proposing times & politely declining (Das passt!, Tut mir leid...)",
+            "Position-0 ADUSO connectors (aber, denn, und, sondern, oder)",
+            "Why denn replaces weil cleanly in A1 + Pos-1 adverbs (dann, deshalb)"
           ],
           "key_rule": "Use modal verbs (`wollen, können`) + time (`am Freitag`, `heute Abend`) to propose, accept, or reject plans!",
           "practice_target": "Complete both invitation dialogues in Worksheet L50 + practice accepting/declining."
