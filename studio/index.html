@@ -4,22 +4,35 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="light" />
-  <title>German Academy OS — Speaking &amp; Shadowing Studio</title>
+  <title>German Academy OS — Course &amp; Speaking Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #f8fafc;
+      --bg: #ffffff;
+      --bg-subtle: #f8fafc;
       --surface: #ffffff;
       --card: #ffffff;
-      --card-2: #f1f5f9;
-      --border: #e2e8f0;
-      --border-strong: #cbd5e1;
-      --text: #0f172a;
-      --muted: #475569;
-      --accent: #2563eb;
-      --accent-hover: #1d4ed8;
-      --accent-soft: #eff6ff;
-      --accent-2: #16a34a;
-      --accent-2-soft: #f0fdf4;
+      --card-2: #f8fafc;
+      --border: #e5e7eb;
+      --border-strong: #d1d5db;
+      --text: #111827;
+      --muted: #4b5563;
+      --emerald: #05b865;
+      --emerald-dark: #048a4b;
+      --emerald-soft: #ecfdf5;
+      --royal: #1e4fa8;
+      --royal-soft: #eff6ff;
+      --charcoal: #2d3136;
+      --jet: #0b0d10;
+      --coral: #f97316;
+      --lavender: #c4b5fd;
+      --accent: #05b865;
+      --accent-hover: #049a54;
+      --accent-soft: #ecfdf5;
+      --accent-2: #059669;
+      --accent-2-soft: #ecfdf5;
       --warn: #b45309;
       --warn-soft: #fffbeb;
       --danger: #dc2626;
@@ -29,59 +42,100 @@
       --der: #1d4ed8;
       --die: #dc2626;
       --das: #15803d;
-      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
-      --shadow-md: 0 6px 18px rgba(15, 23, 42, 0.06);
+      --shadow-sm: 0 1px 3px rgba(17, 24, 39, 0.05);
+      --shadow-md: 0 10px 26px rgba(17, 24, 39, 0.07);
       --radius: 14px;
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
       margin: 0;
-      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.55;
       -webkit-font-smoothing: antialiased;
     }
+    /* Figma Top Navbar */
     header {
       position: sticky;
       top: 0;
-      z-index: 30;
-      background: rgba(255, 255, 255, 0.92);
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.96);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
-      box-shadow: var(--shadow-sm);
       padding: 12px 24px;
+    }
+    .nav-shell {
+      max-width: 1240px;
+      margin: 0 auto;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 14px;
     }
     .brand { display: flex; flex-direction: column; gap: 2px; }
-    .brand-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-    .brand h1 { margin: 0; font-size: 1.15rem; font-weight: 800; letter-spacing: -0.015em; color: var(--text); }
+    .brand-row { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; }
+    .brand h1 { margin: 0; font-size: 1.12rem; font-weight: 800; letter-spacing: -0.02em; color: var(--text); }
     .cefr-badge {
       display: inline-flex;
       align-items: center;
-      gap: 5px;
-      font-size: 0.72rem;
+      gap: 4px;
+      font-size: 0.69rem;
       font-weight: 700;
-      letter-spacing: 0.03em;
+      letter-spacing: 0.04em;
       text-transform: uppercase;
       padding: 3px 9px;
       border-radius: 999px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      border: 1px solid #bfdbfe;
+      background: var(--emerald-soft);
+      color: var(--emerald-dark);
+      border: 1px solid #a7f3d0;
     }
-    .brand p { margin: 0; color: var(--muted); font-size: 0.82rem; font-weight: 500; }
+    .brand p { margin: 0; color: var(--muted); font-size: 0.77rem; font-weight: 500; }
+    .nav-search {
+      flex: 1 1 260px;
+      max-width: 390px;
+      display: flex;
+      align-items: center;
+      background: #f9fafb;
+      border: 1px solid var(--border-strong);
+      border-radius: 999px;
+      padding: 4px 5px 4px 16px;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    .nav-search:focus-within { border-color: var(--emerald); box-shadow: 0 0 0 3px rgba(5, 184, 101, 0.14); background: #fff; }
+    .nav-search input {
+      border: none;
+      background: transparent;
+      width: 100%;
+      font-size: 0.85rem;
+      color: var(--text);
+      outline: none;
+      padding: 4px 8px 4px 0;
+    }
+    .nav-search-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      border: none;
+      background: var(--emerald);
+      color: #ffffff;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: background 0.15s;
+    }
+    .nav-search-btn:hover { background: var(--emerald-dark); }
     .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
     .speed-group {
       display: inline-flex;
-      background: var(--card-2);
+      background: #f3f4f6;
       border: 1px solid var(--border);
-      border-radius: 10px;
+      border-radius: 999px;
       padding: 3px;
       gap: 2px;
     }
@@ -89,20 +143,20 @@
       background: transparent;
       border: none;
       color: var(--muted);
-      padding: 6px 10px;
-      font-size: 0.8rem;
+      padding: 5px 10px;
+      font-size: 0.77rem;
       font-weight: 600;
-      border-radius: 7px;
+      border-radius: 999px;
       cursor: pointer;
       transition: all 0.15s ease;
     }
-    .speed-btn:hover { color: var(--text); background: rgba(255, 255, 255, 0.7); }
-    .speed-btn.active { background: var(--surface); color: var(--accent); box-shadow: var(--shadow-sm); font-weight: 700; }
+    .speed-btn:hover { color: var(--text); }
+    .speed-btn.active { background: var(--surface); color: var(--emerald-dark); box-shadow: var(--shadow-sm); font-weight: 700; }
     nav {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      padding: 16px 24px 0;
+      padding: 14px 24px 0;
       max-width: 1240px;
       margin: 0 auto;
     }
@@ -110,27 +164,201 @@
       background: var(--surface);
       color: var(--muted);
       border: 1px solid var(--border);
-      padding: 9px 14px;
-      border-radius: 11px;
+      padding: 8px 15px;
+      border-radius: 999px;
       cursor: pointer;
-      font-size: 0.86rem;
+      font-size: 0.84rem;
       font-weight: 600;
       box-shadow: var(--shadow-sm);
       transition: all 0.15s ease;
     }
-    .tab-btn:hover { border-color: var(--border-strong); color: var(--text); transform: translateY(-1px); }
+    .tab-btn:hover { border-color: var(--emerald); color: var(--emerald-dark); }
     .tab-btn.active {
-      background: var(--accent);
+      background: var(--emerald);
       color: #ffffff;
-      border-color: var(--accent);
-      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+      border-color: var(--emerald);
+      box-shadow: 0 4px 12px rgba(5, 184, 101, 0.25);
     }
-    main { max-width: 1240px; margin: 0 auto; padding: 16px 24px 64px; }
+    main { max-width: 1240px; margin: 0 auto; padding: 18px 24px 52px; }
     .panel { display: none; }
     .panel.active { display: block; }
+
+    /* Figma Split Hero Section */
+    .figma-hero {
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 32px;
+      align-items: center;
+      padding: 20px 6px 26px;
+    }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--emerald-dark);
+      background: var(--emerald-soft);
+      border: 1px solid #a7f3d0;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .hero-title {
+      margin: 0 0 12px;
+      font-size: clamp(2rem, 3.6vw, 2.95rem);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      color: #0f172a;
+    }
+    .hero-sub {
+      margin: 0 0 22px;
+      font-size: 0.98rem;
+      color: var(--muted);
+      max-width: 520px;
+    }
+    .hero-ctas { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    .btn-hero {
+      background: var(--emerald);
+      color: #ffffff;
+      border: none;
+      border-radius: 999px;
+      padding: 12px 22px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      box-shadow: 0 8px 20px rgba(5, 184, 101, 0.25);
+      transition: all 0.15s ease;
+    }
+    .btn-hero:hover { background: var(--emerald-dark); transform: translateY(-1px); }
+    .hero-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 18px;
+      min-height: 290px;
+      padding: 12px 0;
+    }
+    .pill-frame {
+      position: relative;
+      width: 175px;
+      height: 256px;
+      border-radius: 999px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      text-align: center;
+      box-shadow: var(--shadow-md);
+    }
+    .pill-frame.lavender {
+      background: linear-gradient(160deg, #ddd6fe, #c4b5fd);
+      margin-top: 26px;
+      color: #1e1b4b;
+    }
+    .pill-frame.lavender::before {
+      content: "";
+      position: absolute;
+      inset: -7px;
+      border-radius: 999px;
+      border: 2px solid var(--coral);
+      transform: translate(-6px, -6px);
+      pointer-events: none;
+    }
+    .pill-frame.royal {
+      background: linear-gradient(160deg, #1d4ed8, #1e3a8a);
+      margin-bottom: 24px;
+      color: #ffffff;
+    }
+    .pill-frame.royal::before {
+      content: "";
+      position: absolute;
+      inset: -7px;
+      border-radius: 999px;
+      border: 2px solid var(--emerald);
+      transform: translate(6px, 6px);
+      pointer-events: none;
+    }
+    .pill-icon-badge {
+      width: 56px;
+      height: 56px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.7rem;
+      margin-bottom: 10px;
+      box-shadow: var(--shadow-sm);
+    }
+    .hero-stat-pill {
+      position: absolute;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 7px 14px;
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.12);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text);
+      white-space: nowrap;
+      z-index: 2;
+    }
+    .hero-stat-pill.top { top: 8px; left: 4%; }
+    .hero-stat-pill.bottom { bottom: 6px; right: 2%; }
+    .dot-stack { display: inline-flex; align-items: center; }
+    .dot-stack span {
+      width: 14px;
+      height: 14px;
+      border-radius: 999px;
+      border: 2px solid #fff;
+      margin-left: -4px;
+    }
+    .dot-stack span:first-child { margin-left: 0; }
+
+    /* Dark Charcoal Metrics Bar (Figma Frame 2) */
+    .metrics-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin: 6px 0 18px;
+    }
+    .metric-card {
+      background: var(--charcoal);
+      color: #ffffff;
+      border-radius: 14px;
+      padding: 16px 18px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+    }
+    .metric-val {
+      font-size: 1.55rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+    .metric-stars { color: var(--emerald); font-size: 0.95rem; letter-spacing: 1px; margin-left: 4px; }
+    .metric-label {
+      margin-top: 4px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #d1d5db;
+    }
+
     .banner {
-      background: linear-gradient(135deg, #eff6ff 0%, #ffffff 55%, #f0fdf4 100%);
-      border: 1px solid #dbeafe;
+      background: linear-gradient(135deg, #ecfdf5 0%, #ffffff 55%, #eff6ff 100%);
+      border: 1px solid #d1fae5;
       border-radius: var(--radius);
       padding: 18px 20px;
       margin-bottom: 16px;
@@ -156,14 +384,14 @@
     .core-strip {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 11px 15px;
-      margin-bottom: 18px;
+      border-radius: 14px;
+      padding: 11px 16px;
+      margin-bottom: 22px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 10px;
-      font-size: 0.84rem;
+      gap: 9px;
+      font-size: 0.83rem;
       box-shadow: var(--shadow-sm);
     }
     .core-item {
@@ -171,23 +399,22 @@
       align-items: center;
       gap: 6px;
       cursor: pointer;
-      padding: 5px 10px;
-      border-radius: 8px;
-      background: var(--card-2);
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: #f9fafb;
       border: 1px solid var(--border);
       color: var(--text);
-      font-weight: 500;
+      font-weight: 600;
       transition: all 0.15s ease;
     }
-    .core-item:hover { border-color: var(--border-strong); }
+    .core-item:hover { border-color: var(--emerald); }
     .core-item.checked {
-      background: var(--accent-2-soft);
-      border-color: #86efac;
-      color: #15803d;
-      font-weight: 600;
+      background: var(--emerald-soft);
+      border-color: #6ee7b7;
+      color: var(--emerald-dark);
     }
     .status-pill {
-      font-size: 0.79rem;
+      font-size: 0.78rem;
       font-weight: 600;
       color: var(--muted);
       padding: 4px 11px;
@@ -197,9 +424,9 @@
       box-shadow: var(--shadow-sm);
     }
     .status-pill.ok {
-      background: var(--accent-2-soft);
-      color: #15803d;
-      border-color: #bbf7d0;
+      background: var(--emerald-soft);
+      color: var(--emerald-dark);
+      border-color: #a7f3d0;
     }
     .video-strip {
       display: grid;
@@ -219,30 +446,30 @@
       box-shadow: var(--shadow-sm);
       transition: border-color 0.15s ease, box-shadow 0.15s ease;
     }
-    .video-card:hover { border-color: var(--border-strong); box-shadow: var(--shadow-md); }
+    .video-card:hover { border-color: var(--emerald); box-shadow: var(--shadow-md); }
     .tag {
       display: inline-flex;
       align-items: center;
-      font-size: 0.72rem;
+      font-size: 0.71rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.03em;
       padding: 3px 9px;
       border-radius: 999px;
-      background: var(--accent-soft);
-      color: var(--accent);
+      background: var(--royal-soft);
+      color: var(--royal);
       border: 1px solid #bfdbfe;
       width: fit-content;
     }
     .tag.gold { background: var(--warn-soft); color: var(--warn); border-color: #fde68a; }
-    .tag.done { background: var(--accent-2-soft); color: #15803d; border-color: #bbf7d0; }
+    .tag.done { background: var(--emerald-soft); color: var(--emerald-dark); border-color: #a7f3d0; }
     .tag.violet { background: var(--violet-soft); color: var(--violet); border-color: #ddd6fe; }
     .btn {
       background: var(--surface);
       color: var(--text);
       border: 1px solid var(--border-strong);
-      border-radius: 9px;
-      padding: 7px 12px;
+      border-radius: 999px;
+      padding: 7px 14px;
       cursor: pointer;
       font-size: 0.81rem;
       font-weight: 600;
@@ -252,12 +479,12 @@
       gap: 5px;
       transition: all 0.15s ease;
     }
-    .btn:hover:not(:disabled) { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+    .btn:hover:not(:disabled) { border-color: var(--emerald); background: var(--emerald-soft); color: var(--emerald-dark); }
     .btn:disabled { opacity: 0.45; cursor: not-allowed; }
-    .btn.primary { background: var(--accent); border-color: var(--accent); color: #ffffff; }
-    .btn.primary:hover:not(:disabled) { background: var(--accent-hover); border-color: var(--accent-hover); color: #ffffff; }
-    .btn.green { background: #15803d; border-color: #16a34a; color: #ffffff; }
-    .btn.green:hover:not(:disabled) { background: #166534; border-color: #15803d; color: #ffffff; }
+    .btn.primary { background: var(--emerald); border-color: var(--emerald); color: #ffffff; }
+    .btn.primary:hover:not(:disabled) { background: var(--emerald-dark); border-color: var(--emerald-dark); color: #ffffff; }
+    .btn.green { background: #047857; border-color: #059669; color: #ffffff; }
+    .btn.green:hover:not(:disabled) { background: #065f46; border-color: #047857; color: #ffffff; }
     .btn.speak { background: #6d28d9; border-color: #7c3aed; color: #ffffff; }
     .btn.speak:hover:not(:disabled) { background: #5b21b6; border-color: #6d28d9; color: #ffffff; }
     .btn.speak.listening { background: #dc2626; border-color: #ef4444; color: #ffffff; animation: pulse 1s infinite; }
@@ -278,35 +505,47 @@
     .cards-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
-      gap: 13px;
+      gap: 14px;
     }
     .word-card {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px 15px;
+      border-radius: 14px;
+      padding: 15px 16px;
       display: flex;
       flex-direction: column;
       gap: 8px;
       box-shadow: var(--shadow-sm);
-      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
     }
-    .word-card:hover { border-color: var(--border-strong); box-shadow: var(--shadow-md); }
-    .word-card.playing { border-color: var(--accent); box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2); }
-    .word-card.mastered { border-color: #86efac; background: #fcfffd; box-shadow: 0 0 0 1px rgba(22, 163, 74, 0.18); }
+    .word-card:hover { border-color: #a7f3d0; box-shadow: var(--shadow-md); transform: translateY(-1px); }
+    .word-card.playing { border-color: var(--emerald); box-shadow: 0 0 0 2px rgba(5, 184, 101, 0.25); }
+    .word-card.mastered { border-color: #6ee7b7; background: #fcfffd; box-shadow: 0 0 0 1px rgba(5, 184, 101, 0.2); }
     .word-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
-    .word-title { font-size: 1.08rem; font-weight: 700; color: var(--text); }
-    .rep-badge {
+    .word-title { font-size: 1.06rem; font-weight: 700; color: var(--text); }
+    .lesson-card-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
       font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--emerald-dark);
+      background: #f3f4f6;
+      padding: 6px 10px;
+      border-radius: 9px;
+      margin-bottom: 2px;
+    }
+    .rep-badge {
+      font-size: 0.73rem;
       font-weight: 700;
       padding: 3px 9px;
       border-radius: 999px;
       border: 1px solid var(--border);
-      background: var(--card-2);
+      background: #f9fafb;
       color: var(--muted);
       white-space: nowrap;
     }
-    .rep-badge.done { background: var(--accent-2-soft); border-color: #86efac; color: #15803d; }
+    .rep-badge.done { background: var(--emerald-soft); border-color: #6ee7b7; color: var(--emerald-dark); }
     .rep-badge.blind { background: var(--warn-soft); border-color: #fde68a; color: var(--warn); }
     .art-der { color: var(--der); }
     .art-die { color: var(--die); }
@@ -314,11 +553,11 @@
     .plural { font-size: 0.78rem; color: var(--muted); font-weight: 500; }
     .trans { color: var(--muted); font-size: 0.89rem; font-weight: 500; }
     .ex-box {
-      background: var(--card-2);
+      background: #f9fafb;
       border: 1px solid var(--border);
-      border-radius: 9px;
+      border-radius: 10px;
       padding: 8px 11px;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       color: var(--text);
     }
     .ex-en { color: var(--muted); font-size: 0.8rem; margin-top: 2px; }
@@ -326,13 +565,13 @@
     .speech-box {
       background: #f8fafc;
       border: 1px dashed var(--border-strong);
-      border-radius: 9px;
+      border-radius: 10px;
       padding: 8px 11px;
       font-size: 0.82rem;
       min-height: 36px;
       color: var(--text);
     }
-    .w-ok { color: #15803d; font-weight: 700; }
+    .w-ok { color: #047857; font-weight: 700; }
     .w-miss { color: #dc2626; font-weight: 600; text-decoration: underline wavy; }
     .actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
     .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 14px; }
@@ -340,16 +579,16 @@
       background: var(--surface);
       color: var(--text);
       border: 1px solid var(--border-strong);
-      border-radius: 9px;
-      padding: 8px 12px;
+      border-radius: 999px;
+      padding: 8px 14px;
       font-size: 0.9rem;
     }
     input[type="text"]:focus, select:focus {
       outline: none;
-      border-color: var(--accent);
-      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+      border-color: var(--emerald);
+      box-shadow: 0 0 0 3px rgba(5, 184, 101, 0.14);
     }
-    .dict-input { width: 100%; max-width: 520px; font-size: 1.05rem; padding: 10px 14px; }
+    .dict-input { width: 100%; max-width: 520px; font-size: 1.05rem; padding: 10px 16px; }
     .umlaut-bar { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
     .alpha-grid {
       display: grid;
@@ -360,7 +599,7 @@
     .alpha-pill {
       background: var(--card-2);
       border: 1px solid var(--border);
-      border-radius: 9px;
+      border-radius: 10px;
       padding: 9px 11px;
       font-size: 0.85rem;
     }
@@ -368,15 +607,15 @@
       font-size: 2.2rem;
       font-weight: 800;
       font-variant-numeric: tabular-nums;
-      color: var(--accent-2);
+      color: var(--emerald-dark);
       margin: 8px 0;
     }
     .starter-list { margin: 8px 0 12px; padding-left: 20px; color: var(--text); }
-    .starter-list li { margin-bottom: 5px; font-size: 0.88rem; }
+    .starter-list li { margin-bottom: 5px; font-size: 0.87rem; }
     .playlist-table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
     .playlist-table th {
       color: var(--muted);
-      font-size: 0.78rem;
+      font-size: 0.77rem;
       text-transform: uppercase;
       letter-spacing: 0.03em;
       background: var(--card-2);
@@ -387,68 +626,80 @@
       text-align: left;
     }
 
-    /* Course Map Production UI (A1 Modules 1-8 + A2 Preview) */
+    /* Course Map & Catalog Section (Figma Frame 2/3) */
+    .catalog-header {
+      text-align: center;
+      margin: 26px 0 16px;
+    }
+    .catalog-header h2 {
+      margin: 0 0 6px;
+      font-size: 1.6rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .catalog-header p { margin: 0 auto 14px; color: var(--muted); max-width: 680px; font-size: 0.92rem; }
     .course-overview-grid {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
-      margin-top: 12px;
+      gap: 12px;
+      background: #f9fafb;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 16px;
+      margin-bottom: 14px;
     }
     .progress-track {
       flex: 1 1 260px;
       height: 10px;
-      background: #dbeafe;
+      background: #e5e7eb;
       border-radius: 999px;
       overflow: hidden;
     }
     .progress-fill {
       height: 100%;
-      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      background: linear-gradient(90deg, var(--emerald), #10b981);
       border-radius: 999px;
       transition: width 0.25s ease;
     }
     .jump-bar {
       display: flex;
       flex-wrap: wrap;
+      justify-content: center;
       align-items: center;
-      gap: 7px;
-      margin-bottom: 16px;
-      padding: 10px 14px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      box-shadow: var(--shadow-sm);
+      gap: 8px;
+      margin-bottom: 20px;
     }
     .jump-pill {
       display: inline-flex;
       align-items: center;
       gap: 5px;
-      padding: 5px 11px;
+      padding: 7px 14px;
       border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--card-2);
+      border: 1px solid var(--border-strong);
+      background: #ffffff;
       color: var(--text);
-      font-size: 0.79rem;
-      font-weight: 700;
+      font-size: 0.8rem;
+      font-weight: 600;
       cursor: pointer;
       text-decoration: none;
       transition: all 0.15s ease;
     }
-    .jump-pill:hover { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
-    .jump-pill.active { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
-    .jump-pill.done { background: var(--accent-2-soft); border-color: #86efac; color: #15803d; }
-    .jump-pill.a2 { background: var(--violet-soft); border-color: #ddd6fe; color: var(--violet); }
+    .jump-pill:hover { border-color: var(--emerald); color: var(--emerald-dark); }
+    .jump-pill.active { background: var(--emerald); border-color: var(--emerald); color: #ffffff; font-weight: 700; }
+    .jump-pill.done { background: var(--emerald-soft); border-color: #6ee7b7; color: var(--emerald-dark); }
+    .jump-pill.a2 { background: var(--royal-soft); border-color: #bfdbfe; color: var(--royal); }
     .section-heading {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 8px;
-      margin: 18px 0 10px;
+      margin: 18px 0 12px;
     }
-    .section-heading h3 { margin: 0; font-size: 1rem; font-weight: 800; color: var(--text); }
+    .section-heading h3 { margin: 0; font-size: 1.05rem; font-weight: 800; color: var(--text); }
     .module-card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -458,7 +709,7 @@
       overflow: hidden;
       transition: border-color 0.15s ease, box-shadow 0.15s ease;
     }
-    .module-card[open] { border-color: #bfdbfe; box-shadow: var(--shadow-md); }
+    .module-card[open] { border-color: #a7f3d0; box-shadow: var(--shadow-md); }
     .module-summary {
       list-style: none;
       cursor: pointer;
@@ -472,77 +723,199 @@
       background: var(--surface);
     }
     .module-summary::-webkit-details-marker { display: none; }
-    .module-summary:hover { background: #fafcff; }
+    .module-summary:hover { background: #fafafa; }
     .module-title-wrap { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
     .mod-num-badge {
-      font-size: 0.73rem;
+      font-size: 0.72rem;
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.03em;
+      letter-spacing: 0.04em;
       padding: 4px 10px;
-      border-radius: 8px;
-      background: var(--accent);
+      border-radius: 999px;
+      background: var(--charcoal);
       color: #ffffff;
     }
-    .mod-num-badge.done { background: var(--accent-2); }
-    .mod-chevron {
-      font-size: 0.85rem;
-      color: var(--muted);
-      transition: transform 0.2s ease;
-    }
+    .mod-num-badge.done { background: var(--emerald); }
+    .mod-chevron { font-size: 0.82rem; color: var(--muted); transition: transform 0.2s ease; }
     .module-card[open] .mod-chevron { transform: rotate(180deg); }
     .module-body {
-      padding: 0 18px 18px;
+      padding: 16px 18px 20px;
       border-top: 1px solid var(--border);
-      padding-top: 14px;
-      background: #fcfdff;
+      background: #fafafa;
     }
-    .a2-card {
-      background: linear-gradient(135deg, #f5f3ff 0%, #ffffff 60%, #eff6ff 100%);
-      border: 1px solid #ddd6fe;
-      border-radius: var(--radius);
-      padding: 18px 20px;
-      margin-top: 20px;
-      box-shadow: var(--shadow-sm);
+
+    /* Royal Blue Full-Width Mid-Page Promo Banner (Figma Frame 2) */
+    .royal-banner {
+      background: linear-gradient(135deg, #1e4fa8 0%, #1d4ed8 100%);
+      color: #ffffff;
+      border-radius: 18px;
+      padding: 34px 28px;
+      margin: 28px 0;
+      text-align: center;
+      box-shadow: 0 14px 30px rgba(30, 79, 168, 0.22);
     }
-    .topic-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+    .royal-banner h3 { margin: 8px 0 8px; font-size: 1.5rem; font-weight: 800; letter-spacing: -0.02em; }
+    .royal-banner p { margin: 0 auto 14px; color: #dbeafe; max-width: 640px; font-size: 0.92rem; }
+    .topic-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 14px 0 18px; }
     .topic-chip {
-      background: #ffffff;
-      border: 1px solid #ddd6fe;
-      color: #4c1d95;
-      padding: 5px 11px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #ffffff;
+      padding: 5px 12px;
       border-radius: 999px;
-      font-size: 0.81rem;
+      font-size: 0.79rem;
       font-weight: 600;
+    }
+
+    /* Expert Mentors / Free Coaches 3x2 Dark-Overlay Cards (Figma Frame 2) */
+    .mentors-section { margin: 30px 0 10px; }
+    .mentors-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .mentor-card {
+      position: relative;
+      height: 215px;
+      border-radius: 14px;
+      overflow: hidden;
+      text-decoration: none;
+      color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      box-shadow: var(--shadow-md);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    .mentor-card:hover { transform: translateY(-3px); box-shadow: 0 14px 28px rgba(17, 24, 39, 0.14); }
+    .mentor-bg-icon {
+      position: absolute;
+      top: 18px;
+      left: 18px;
+      font-size: 2.3rem;
+      opacity: 0.92;
+    }
+    .mentor-share {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.18);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      color: #ffffff;
+    }
+    .mentor-overlay {
+      position: relative;
+      background: linear-gradient(180deg, rgba(11, 13, 16, 0) 0%, #0b0d10 42%);
+      padding: 26px 16px 14px;
+      z-index: 1;
+    }
+    .mentor-corner {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      width: 44px;
+      height: 44px;
+      background: var(--coral);
+      clip-path: polygon(100% 0, 0 100%, 100% 100%);
+      z-index: 2;
+    }
+    .mentor-name { font-size: 0.98rem; font-weight: 800; color: #ffffff; }
+    .mentor-role { font-size: 0.78rem; color: #d1d5db; margin-top: 2px; }
+
+    /* Jet Black Figma Footer (Frames 2 & 3) */
+    footer.site-footer {
+      background: var(--jet);
+      color: #f9fafb;
+      padding: 40px 24px 22px;
+      margin-top: 32px;
+    }
+    .footer-grid {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 28px;
+      padding-bottom: 26px;
+      border-bottom: 1px solid #1f2937;
+    }
+    .footer-brand p { color: #9ca3af; font-size: 0.83rem; max-width: 310px; margin: 10px 0 0; }
+    .footer-col h4 { margin: 0 0 10px; font-size: 0.85rem; font-weight: 700; color: #ffffff; }
+    .footer-col ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 7px; }
+    .footer-col a, .footer-col button {
+      background: none;
+      border: none;
+      padding: 0;
+      color: #9ca3af;
+      font-size: 0.82rem;
+      text-decoration: none;
+      cursor: pointer;
+      text-align: left;
+      font-family: inherit;
+    }
+    .footer-col a:hover, .footer-col button:hover { color: var(--emerald); }
+    .footer-bottom {
+      max-width: 1240px;
+      margin: 16px auto 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.77rem;
+      color: #9ca3af;
+    }
+
+    @media (max-width: 900px) {
+      .figma-hero { grid-template-columns: 1fr; gap: 20px; }
+      .metrics-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .mentors-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
     }
     @media (max-width: 680px) {
       header, nav, main { padding-left: 14px; padding-right: 14px; }
-      .cards-grid { grid-template-columns: 1fr; }
+      .cards-grid, .mentors-grid, .footer-grid { grid-template-columns: 1fr; }
+      .nav-search { order: 3; max-width: 100%; flex-basis: 100%; }
       .toolbar input[type="text"], .toolbar select { width: 100%; }
     }
   </style>
 </head>
 <body>
   <header>
-    <div class="brand">
-      <div class="brand-row">
-        <h1>🇩🇪 German Academy OS</h1>
-        <span class="cefr-badge">CEFR 0 → A1 → A2</span>
+    <div class="nav-shell">
+      <div class="brand">
+        <div class="brand-row">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2L14.2 8.2L20.5 6.5L16.5 11.8L22 15.5L15.4 16L16.5 22L12 17.5L7.5 22L8.6 16L2 15.5L7.5 11.8L3.5 6.5L9.8 8.2L12 2Z" fill="#05b865"/>
+          </svg>
+          <h1>German Academy OS</h1>
+          <span class="cefr-badge">CEFR 0 → A1 → A2</span>
+        </div>
+        <p id="headerSub">Loading live state...</p>
       </div>
-      <p id="headerSub">Loading live state...</p>
-    </div>
-    <div class="controls">
-      <div class="speed-group" title="Native playback speed">
-        <button class="speed-btn" data-speed="0.7">0.70x Slow</button>
-        <button class="speed-btn active" data-speed="0.85">0.85x Shadow</button>
-        <button class="speed-btn" data-speed="1">1.00x Native</button>
+
+      <div class="nav-search" role="search">
+        <input id="navSearchInput" type="text" placeholder="What German word or topic do you want to learn?" aria-label="Search German deck or topic" />
+        <button id="navSearchBtn" class="nav-search-btn" title="Search 826 Cards">🔍</button>
       </div>
-      <button id="openStudioChromeBtn" class="btn primary">🌐 Open Studio in Chrome</button>
+
+      <div class="controls">
+        <div class="speed-group" title="Native playback speed">
+          <button class="speed-btn" data-speed="0.7">0.70x</button>
+          <button class="speed-btn active" data-speed="0.85">0.85x</button>
+          <button class="speed-btn" data-speed="1">1.00x</button>
+        </div>
+        <button id="openStudioChromeBtn" class="btn primary">🌐 Open in Chrome</button>
+      </div>
     </div>
   </header>
 
   <nav>
-    <button class="tab-btn active" data-tab="coursemap">📚 0. A1 Course (Modules 1–8)</button>
+    <button class="tab-btn active" data-tab="coursemap">🏠 0. A1 Course (Modules 1–8)</button>
     <button class="tab-btn" data-tab="bootcamp">🔊 1. Sound Bootcamp</button>
     <button class="tab-btn" data-tab="l15">🗣️ 2. L01–L15 + Chunks</button>
     <button class="tab-btn" data-tab="videos">🎬 3. Playlist &amp; 826 Cards</button>
@@ -559,28 +932,129 @@
     <div id="liveStatsBar" class="stats-bar"></div>
     <div id="coreStrip" class="core-strip"></div>
 
-    <!-- TAB 0: A1 MODULES 1-8 + A2 PREVIEW -->
+    <!-- TAB 0: FIGMA COURSE PLATFORM LANDING + A1 MODULES 1-8 + A2 BRIDGE -->
     <section id="tab-coursemap" class="panel active">
-      <div class="banner">
-        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; margin-bottom:6px;">
-          <div style="display:flex; flex-wrap:wrap; gap:6px;">
-            <span class="tag">CEFR A1 Active · Modules 1–8</span>
-            <span class="tag violet">CEFR A2 Unlocks After Promotion Gate</span>
-          </div>
-          <div class="actions" style="margin:0;">
-            <button id="expandAllModsBtn" class="btn">Expand All</button>
-            <button id="collapseAllModsBtn" class="btn">Collapse All</button>
+      <!-- Hero Showcase -->
+      <div class="figma-hero">
+        <div>
+          <span class="hero-eyebrow">100% Free Personal Goethe A1 → A2 Academy</span>
+          <h2 class="hero-title">Master German<br>Yourself, Anywhere<br>Anytime.</h2>
+          <p id="courseMapIntro" class="hero-sub">Build native speaking muscle memory from Day 1 with 66 verified video lessons, 826 audio Anki cards, blind-recall checks, and structured Goethe-Zertifikat prep.</p>
+          <div class="hero-ctas">
+            <button id="heroStartBtn" class="btn-hero">▶ Start Learning Now</button>
+            <button id="heroBootcampBtn" class="btn">🔊 Sound Bootcamp</button>
           </div>
         </div>
-        <h2>Structured Path: CEFR A1 (Modules 1 → 8) &amp; A2 Bridge</h2>
-        <p id="courseMapIntro">Loading structured 0→A1 blueprint...</p>
-        <div class="course-overview-grid">
-          <div class="progress-track" aria-label="A1 syllabus progress"><div id="courseProgressFill" class="progress-fill" style="width:0%"></div></div>
-          <span id="courseProgressLabel" class="status-pill ok">0 / 65 Lessons Done (0%)</span>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-stat-pill top">
+            <div class="dot-stack">
+              <span style="background:#1d4ed8"></span>
+              <span style="background:#dc2626"></span>
+              <span style="background:#05b865"></span>
+            </div>
+            <span>826+ Native Cards</span>
+          </div>
+          <div class="pill-frame lavender">
+            <div class="pill-icon-badge">🎧</div>
+            <div style="font-weight:800;font-size:0.95rem;">Audio First</div>
+            <div style="font-size:0.77rem;opacity:0.85;margin-top:4px;">Shadow 5× &amp; Speak Aloud</div>
+          </div>
+          <div class="pill-frame royal">
+            <div class="pill-icon-badge" style="color:#1e3a8a;">🇩🇪</div>
+            <div style="font-weight:800;font-size:0.95rem;">Modules 1 → 8</div>
+            <div style="font-size:0.77rem;color:#dbeafe;margin-top:4px;">Goethe A1 → A2 Ready</div>
+          </div>
+          <div class="hero-stat-pill bottom">
+            <span style="color:#05b865;">●</span>
+            <span>66 Verified Videos</span>
+          </div>
         </div>
       </div>
+
+      <!-- Dark Charcoal 4-Metric Bar -->
+      <div class="metrics-strip">
+        <div class="metric-card">
+          <div id="metricLessonsVal" class="metric-val">0 / 66</div>
+          <div class="metric-label">A1 Lessons Completed</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val">826+</div>
+          <div class="metric-label">Native Anki Audio Cards</div>
+        </div>
+        <div class="metric-card">
+          <div id="metricSpokenVal" class="metric-val">0</div>
+          <div class="metric-label">Cards Spoken 5/5</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val">A1→A2<span class="metric-stars">★★★★★</span></div>
+          <div class="metric-label">Goethe Exam · Feb 1, 2027</div>
+        </div>
+      </div>
+
+      <!-- Explore Inspiring A1 Modules Catalog -->
+      <div id="modulesCatalog" class="catalog-header">
+        <h2>Explore Inspiring A1 Modules</h2>
+        <p>Every topic, grammar rule, color-coded noun article, and verified shadowing video arranged strictly in CEFR order: <b>A1 Modules 1 → 8</b> followed by <b>A2 Bridge</b>.</p>
+      </div>
+
+      <div class="course-overview-grid">
+        <div class="progress-track" aria-label="A1 syllabus progress"><div id="courseProgressFill" class="progress-fill" style="width:0%"></div></div>
+        <span id="courseProgressLabel" class="status-pill ok">0 / 66 Lessons Done (0%)</span>
+        <div class="actions" style="margin:0;">
+          <button id="expandAllModsBtn" class="btn">Expand All</button>
+          <button id="collapseAllModsBtn" class="btn">Collapse All</button>
+        </div>
+      </div>
+
       <div id="courseJumpBar" class="jump-bar"></div>
       <div id="courseMapModules"></div>
+
+      <!-- 3x2 Dark-Overlay Coaches & Free Native Resources Grid -->
+      <section class="mentors-section">
+        <div class="catalog-header" style="margin-top:26px;">
+          <h2>Our Native Coaches &amp; Free Platforms</h2>
+          <p>100% free native audio, street German, and official Goethe exam tools built into your daily plan.</p>
+        </div>
+        <div class="mentors-grid">
+          <a class="mentor-card" style="background:linear-gradient(135deg,#1e293b,#334155);" href="https://www.youtube.com/playlist?list=PLF9mJC4RrjIhS4MMm0x72-qWEn1LRvPuW" target="_blank" rel="noopener">
+            <span class="mentor-bg-icon">🎬</span>
+            <span class="mentor-share">↗</span>
+            <div class="mentor-overlay"><div class="mentor-name">@LearnGermanOriginal</div><div class="mentor-role">66 A1 Grammar &amp; Core Playlist</div></div>
+            <div class="mentor-corner"></div>
+          </a>
+          <a class="mentor-card" style="background:linear-gradient(135deg,#1e3a8a,#1d4ed8);" href="https://learngerman.dw.com/en/nicos-weg/c-36519789" target="_blank" rel="noopener">
+            <span class="mentor-bg-icon">📺</span>
+            <span class="mentor-share">↗</span>
+            <div class="mentor-overlay"><div class="mentor-name">DW Nicos Weg A1 &amp; A2</div><div class="mentor-role">Interactive Video &amp; Listening</div></div>
+            <div class="mentor-corner"></div>
+          </a>
+          <a class="mentor-card" style="background:linear-gradient(135deg,#065f46,#059669);" href="https://www.youtube.com/watch?v=4-eDoThe6qo" target="_blank" rel="noopener">
+            <span class="mentor-bg-icon">🗣️</span>
+            <span class="mentor-share">↗</span>
+            <div class="mentor-overlay"><div class="mentor-name">YourGermanTeacher</div><div class="mentor-role">Pronunciation &amp; Sound Drills</div></div>
+            <div class="mentor-corner"></div>
+          </a>
+          <a class="mentor-card" style="background:linear-gradient(135deg,#4c1d95,#6d28d9);" href="https://www.youtube.com/watch?v=7mX10iW3h4Y" target="_blank" rel="noopener">
+            <span class="mentor-bg-icon">🏙️</span>
+            <span class="mentor-share">↗</span>
+            <div class="mentor-overlay"><div class="mentor-name">Easy / Super Easy German</div><div class="mentor-role">Real Street Alltagsdeutsch</div></div>
+            <div class="mentor-corner"></div>
+          </a>
+          <a class="mentor-card" style="background:linear-gradient(135deg,#7c2d12,#c2410c);" href="https://www.goethe.de/de/spr/prf/tam/gzsd1/ubg.html" target="_blank" rel="noopener">
+            <span class="mentor-bg-icon">🎓</span>
+            <span class="mentor-share">↗</span>
+            <div class="mentor-overlay"><div class="mentor-name">Goethe-Institut A1</div><div class="mentor-role">Official Wortliste &amp; Modellsatz</div></div>
+            <div class="mentor-corner"></div>
+          </a>
+          <a class="mentor-card" style="background:linear-gradient(135deg,#0f172a,#1e293b);" href="https://youglish.com/german" target="_blank" rel="noopener">
+            <span class="mentor-bg-icon">🎧</span>
+            <span class="mentor-share">↗</span>
+            <div class="mentor-overlay"><div class="mentor-name">YouGlish &amp; Anki FSRS</div><div class="mentor-role">Real Context &amp; 826 Audio Cards</div></div>
+            <div class="mentor-corner"></div>
+          </a>
+        </div>
+      </section>
     </section>
 
     <!-- TAB 1: SOUND BOOTCAMP -->
@@ -716,6 +1190,51 @@
       </div>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand-row">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2L14.2 8.2L20.5 6.5L16.5 11.8L22 15.5L15.4 16L16.5 22L12 17.5L7.5 22L8.6 16L2 15.5L7.5 11.8L3.5 6.5L9.8 8.2L12 2Z" fill="#05b865"/>
+          </svg>
+          <span style="font-weight:800;font-size:1.05rem;color:#fff;">German Academy OS</span>
+        </div>
+        <p>Persistent AI-guided German learning studio built around free native audio, color-coded articles (🔵 der / 🔴 die / 🟢 das), and daily Goethe A1 → A2 execution.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Curriculum</h4>
+        <ul>
+          <li><a href="#modulesCatalog" onclick="switchTab('coursemap')">A1 Modules 1–8</a></li>
+          <li><a href="#mod-a2-preview" onclick="switchTab('coursemap')">A2 Integration Bridge</a></li>
+          <li><button type="button" onclick="switchTab('l15')">L01–L15 Survival Chunks</button></li>
+          <li><button type="button" onclick="switchTab('videos')">826-Word Anki Deck</button></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Practice Labs</h4>
+        <ul>
+          <li><button type="button" onclick="switchTab('bootcamp')">Sound Bootcamp</button></li>
+          <li><button type="button" onclick="switchTab('solo')">60s Selbstgespräch</button></li>
+          <li><button type="button" onclick="switchTab('spelling')">Hör-Diktat &amp; Buchstabieren</button></li>
+          <li><a href="https://youglish.com/german" target="_blank" rel="noopener">YouGlish German</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Free Official Sources</h4>
+        <ul>
+          <li><a href="https://learngerman.dw.com/en/nicos-weg/c-36519789" target="_blank" rel="noopener">DW Nicos Weg A1</a></li>
+          <li><a href="https://learngerman.dw.com/en/nicos-weg-a2/c-38051791" target="_blank" rel="noopener">DW Nicos Weg A2</a></li>
+          <li><a href="https://www.goethe.de/de/spr/prf/tam/gzsd1/ubg.html" target="_blank" rel="noopener">Goethe-Zertifikat A1</a></li>
+          <li><a href="https://www.dict.cc" target="_blank" rel="noopener">dict.cc / LEO.org</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>German Academy OS · Free CEFR 0 → A1 → A2 Learning Platform</span>
+      <span>Milestones: Goethe A1 Exam (Feb 1, 2027) · Germany Relocation (Mar 15, 2027)</span>
+    </div>
+  </footer>
 
   <script>
     let SPEED = 0.85;
@@ -1099,6 +1618,14 @@
         <span class="status-pill">${SpeechRec ? '🎙️ Speech Check Ready (Chrome)' : '⚠️ Open in Chrome for Speech Check'}</span>
       `;
       document.getElementById('dictScorePill').textContent = `Solved: ${dictCount}`;
+      const mLessonsEl = document.getElementById('metricLessonsVal');
+      const mSpokenEl = document.getElementById('metricSpokenVal');
+      if (mLessonsEl) {
+        const totalMods = COURSE_MAP?.modules ? COURSE_MAP.modules.reduce((a, m) => a + m.lessons.length, 0) : 66;
+        const doneMods = TODAY?.checked_lessons?.length || 0;
+        mLessonsEl.textContent = `${doneMods} / ${totalMods}`;
+      }
+      if (mSpokenEl) mSpokenEl.textContent = `${masteredCount} / 5+`;
       renderCoreChecklist(dateStr);
     }
 
@@ -1492,6 +2019,35 @@
     document.getElementById('prevPage').onclick = () => { if (currentPage > 1) { currentPage--; renderVocabPage(); } };
     document.getElementById('nextPage').onclick = () => { currentPage++; renderVocabPage(); };
 
+    function switchTab(tabName) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tabName));
+      document.querySelectorAll('.panel').forEach(p => p.classList.toggle('active', p.id === 'tab-' + tabName));
+    }
+
+    function runNavbarSearch() {
+      const q = (document.getElementById('navSearchInput')?.value || '').trim();
+      const vocabEl = document.getElementById('vocabSearch');
+      if (vocabEl) {
+        vocabEl.value = q;
+        currentPage = 1;
+        renderVocabPage();
+      }
+      switchTab('videos');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    document.getElementById('navSearchBtn').onclick = runNavbarSearch;
+    document.getElementById('navSearchInput').addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') runNavbarSearch();
+    });
+    document.getElementById('heroBootcampBtn').onclick = () => {
+      switchTab('bootcamp');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+    document.getElementById('heroStartBtn').onclick = () => {
+      const target = document.querySelector('#courseMapModules details[open]') || document.getElementById('modulesCatalog');
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+
     document.getElementById('expandAllModsBtn').onclick = () => {
       document.querySelectorAll('#courseMapModules .module-card').forEach(d => d.open = true);
     };
@@ -1501,7 +2057,6 @@
 
     function renderCourseMap() {
       if (!COURSE_MAP) return;
-      document.getElementById('courseMapIntro').textContent = COURSE_MAP.philosophy;
       const root = document.getElementById('courseMapModules');
       const jumpBar = document.getElementById('courseJumpBar');
       root.innerHTML = '';
@@ -1513,18 +2068,24 @@
       const pct = totalLessons ? Math.round((doneLessons / totalLessons) * 100) : 0;
       document.getElementById('courseProgressFill').style.width = `${pct}%`;
       document.getElementById('courseProgressLabel').textContent = `${doneLessons} / ${totalLessons} Lessons Done (${pct}%)`;
+      const mLessonsEl = document.getElementById('metricLessonsVal');
+      if (mLessonsEl) mLessonsEl.textContent = `${doneLessons} / ${totalLessons}`;
 
       const firstIncompleteIdx = COURSE_MAP.modules.findIndex(m => m.lessons.some(l => !checked.has(l.num)));
       const activeIdx = firstIncompleteIdx === -1 ? 0 : firstIncompleteIdx;
 
-      const jumpTitle = document.createElement('span');
-      jumpTitle.style.cssText = 'font-size:0.78rem;font-weight:700;color:var(--muted);margin-right:4px;';
-      jumpTitle.textContent = 'Jump to Module:';
-      jumpBar.appendChild(jumpTitle);
+      const allPill = document.createElement('button');
+      allPill.type = 'button';
+      allPill.className = 'jump-pill active';
+      allPill.textContent = 'All Modules';
+      allPill.onclick = () => {
+        document.querySelectorAll('#courseMapModules .module-card').forEach(d => d.open = true);
+      };
+      jumpBar.appendChild(allPill);
 
       const a1Head = document.createElement('div');
       a1Head.className = 'section-heading';
-      a1Head.innerHTML = `<h3>CEFR A1 Foundation &amp; Goethe Start Deutsch 1 (Modules 1–8)</h3><span class="status-pill">${COURSE_MAP.modules.length} Modules · ${totalLessons} Videos</span>`;
+      a1Head.innerHTML = `<h3>CEFR A1 Curriculum (Modules 1–8)</h3><span class="status-pill">${COURSE_MAP.modules.length} Modules · ${totalLessons} Videos</span>`;
       root.appendChild(a1Head);
 
       COURSE_MAP.modules.forEach((mod, idx) => {
@@ -1535,9 +2096,11 @@
 
         const pill = document.createElement('a');
         pill.href = `#${modAnchor}`;
-        pill.className = `jump-pill ${modDone ? 'done' : idx === activeIdx ? 'active' : ''}`;
+        pill.className = `jump-pill ${modDone ? 'done' : idx === activeIdx ? '' : ''}`;
         pill.textContent = `${modDone ? '✓ ' : ''}M${mod.number || (idx + 1)} (${doneInMod}/${mod.lessons.length})`;
         pill.onclick = () => {
+          document.querySelectorAll('#courseJumpBar .jump-pill').forEach(p => p.classList.remove('active'));
+          pill.classList.add('active');
           const el = document.getElementById(modAnchor);
           if (el) el.open = true;
         };
@@ -1562,8 +2125,8 @@
           <div class="module-body">
             <p class="group-rule">${mod.goal}</p>
             <div class="actions" style="margin-bottom: 14px;">
-              ${mod.shadowing_video ? `<a class="btn green" href="${mod.shadowing_video.url}" target="_blank" rel="noopener">🎧 Shadowing Video: ${mod.shadowing_video.title}</a>` : ''}
-              ${mod.extra_video ? `<a class="btn primary" href="${mod.extra_video.url}" target="_blank" rel="noopener">📺 Extra Guide: ${mod.extra_video.title}</a>` : ''}
+              ${mod.shadowing_video ? `<a class="btn primary" href="${mod.shadowing_video.url}" target="_blank" rel="noopener">🎧 Shadowing Video: ${mod.shadowing_video.title}</a>` : ''}
+              ${mod.extra_video ? `<a class="btn" href="${mod.extra_video.url}" target="_blank" rel="noopener">📺 Extra Guide: ${mod.extra_video.title}</a>` : ''}
             </div>
             <div class="cards-grid mod-lessons"></div>
           </div>
@@ -1574,18 +2137,22 @@
           const card = document.createElement('div');
           card.className = 'word-card' + (isDone ? ' mastered' : '');
           card.innerHTML = `
+            <div class="lesson-card-strip">
+              <span>${badgeLabel} · L${String(l.num).padStart(2, '0')}</span>
+              <span>📚 ${l.subtopics.length} Subtopics</span>
+            </div>
             <div class="word-head">
               <div class="word-title" style="font-size:0.98rem;">${l.title}</div>
               <span class="rep-badge ${isDone ? 'done' : ''}">${isDone ? '✓ Done' : 'Pending'}</span>
             </div>
-            <ul class="starter-list" style="margin:2px 0 4px; font-size:0.84rem; padding-left:18px;">
+            <ul class="starter-list" style="margin:2px 0 4px; font-size:0.83rem; padding-left:18px;">
               ${l.subtopics.map(st => `<li>${st}</li>`).join('')}
             </ul>
             <div class="ex-box"><b>Rule:</b> ${l.key_rule}</div>
             <div class="ex-en"><b>Practice:</b> ${l.practice_target}</div>
             <div class="actions">
-              <a class="btn primary" href="${l.url}" target="_blank" rel="noopener">▶ Watch in Chrome</a>
-              <button class="btn ${isDone ? 'green' : ''} act-chk">${isDone ? '✓ Completed' : '✓ Mark Completed'}</button>
+              <a class="btn" href="${l.url}" target="_blank" rel="noopener">▶ Watch in Chrome</a>
+              <button class="btn ${isDone ? 'green' : 'primary'} act-chk">${isDone ? '✓ Completed' : '✓ Mark Completed'}</button>
             </div>
           `;
           card.querySelector('.act-chk').onclick = () => toggleSyllabusLesson(l.num, !isDone);
@@ -1603,19 +2170,17 @@
 
         const a2Block = document.createElement('div');
         a2Block.id = 'mod-a2-preview';
-        a2Block.className = 'a2-card';
+        a2Block.className = 'royal-banner';
         a2Block.innerHTML = `
-          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;">
-            <span class="tag violet">Next Milestone · CEFR A2 Integration</span>
-            <span class="status-pill">Unlocks via Early Promotion Gate (A1 100% + 2 Mocks ≥80%)</span>
-          </div>
-          <h3 style="margin:4px 0 6px;font-size:1.06rem;">${COURSE_MAP.a2_preview.title}</h3>
-          <p class="group-rule" style="margin-bottom:8px;">Real-life Germany readiness for <b>March 15, 2027</b>: grammar &amp; conversation beyond A1.</p>
+          <span class="tag" style="background:rgba(255,255,255,0.18);color:#fff;border-color:rgba(255,255,255,0.35);margin:0 auto;">Next Milestone · CEFR A2 Integration</span>
+          <h3>${COURSE_MAP.a2_preview.title}</h3>
+          <p>Unlocks early before Feb 1 once you finish 100% A1 + 2 Goethe Mocks ≥80% + 0 critical ledger errors — preparing you for real life in Germany on March 15, 2027.</p>
           <div class="topic-chips">
             ${(COURSE_MAP.a2_preview.topics || []).map(t => `<span class="topic-chip">${t}</span>`).join('')}
           </div>
-          <div class="actions">
-            <a class="btn speak" href="${COURSE_MAP.a2_preview.url}" target="_blank" rel="noopener">🌐 Preview DW Nicos Weg A2 in Chrome</a>
+          <div class="actions" style="justify-content:center;gap:10px;">
+            <a class="btn primary" style="padding:10px 20px;" href="${COURSE_MAP.a2_preview.url}" target="_blank" rel="noopener">🌐 Preview DW Nicos Weg A2</a>
+            <button type="button" class="btn" style="background:rgba(255,255,255,0.14);border-color:rgba(255,255,255,0.35);color:#fff;" onclick="switchTab('solo')">⏱️ Try 60s Solo Speaking</button>
           </div>
         `;
         root.appendChild(a2Block);
