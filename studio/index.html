@@ -870,6 +870,167 @@
       color: #9ca3af;
     }
 
+    /* Multi-Page Clean Views & Big Level/Module Cubes */
+    .page-view { display: none; }
+    .page-view.active { display: block; animation: fadeIn 0.16s ease; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .nav-link-btn {
+      background: none;
+      border: none;
+      padding: 6px 2px;
+      font-family: inherit;
+      font-size: 0.89rem;
+      font-weight: 600;
+      color: var(--muted);
+      cursor: pointer;
+      border-bottom: 2px solid transparent;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    .nav-link-btn:hover { color: var(--text); }
+    .nav-link-btn.active { color: var(--emerald-dark); border-bottom-color: var(--emerald); font-weight: 700; }
+
+    .top-crumb-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .crumb-trail { font-size: 0.85rem; color: var(--muted); font-weight: 600; }
+
+    .cube-page-head {
+      text-align: center;
+      margin: 6px auto 28px;
+      max-width: 640px;
+    }
+    .cube-page-head h2 {
+      margin: 0 0 8px;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--text);
+    }
+    .cube-page-head p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+
+    /* Big Left-Right Cubes (A1 | A2, B1 | B2, Module 1 | Module 2...) */
+    .cube-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      max-width: 960px;
+      margin: 0 auto 28px;
+    }
+    .level-cube {
+      position: relative;
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      padding: 28px 26px;
+      min-height: 220px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: left;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+      font-family: inherit;
+      color: var(--text);
+    }
+    .level-cube:hover {
+      transform: translateY(-4px);
+      border-color: var(--emerald);
+      box-shadow: 0 18px 34px rgba(5, 184, 101, 0.12);
+    }
+    .level-cube.a1-accent {
+      border-color: #a7f3d0;
+      background: linear-gradient(145deg, #ffffff 0%, #f0fdf4 100%);
+    }
+    .level-cube.a2-accent {
+      border-color: #bfdbfe;
+      background: linear-gradient(145deg, #ffffff 0%, #eff6ff 100%);
+    }
+    .level-cube.muted-accent {
+      background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%);
+    }
+    .cube-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      width: 100%;
+    }
+    .cube-big-code {
+      font-size: 2.3rem;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      line-height: 1;
+      color: var(--text);
+    }
+    .cube-big-code.emerald { color: var(--emerald-dark); }
+    .cube-big-code.royal { color: var(--royal); }
+    .cube-mod-num {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--charcoal);
+      color: #ffffff;
+    }
+    .cube-mod-num.done { background: var(--emerald); }
+    .cube-title {
+      margin: 14px 0 6px;
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.3;
+    }
+    .cube-desc {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .cube-foot {
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(17, 24, 39, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      font-size: 0.83rem;
+      font-weight: 700;
+    }
+    .cube-arrow { color: var(--emerald-dark); font-weight: 800; }
+
+    .module-hero-card {
+      background: linear-gradient(135deg, #f0fdf4 0%, #ffffff 55%, #eff6ff 100%);
+      border: 1px solid #d1fae5;
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+    .module-hero-card h2 { margin: 6px 0 6px; font-size: 1.45rem; font-weight: 800; }
+    .practice-subtabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 14px 0 18px;
+    }
+
     @media (max-width: 900px) {
       .figma-hero { grid-template-columns: 1fr; gap: 20px; }
       .metrics-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -877,72 +1038,47 @@
       .footer-grid { grid-template-columns: 1fr 1fr; }
     }
     @media (max-width: 680px) {
-      header, nav, main { padding-left: 14px; padding-right: 14px; }
-      .cards-grid, .mentors-grid, .footer-grid { grid-template-columns: 1fr; }
-      .nav-search { order: 3; max-width: 100%; flex-basis: 100%; }
+      header, main { padding-left: 14px; padding-right: 14px; }
+      .cards-grid, .mentors-grid, .footer-grid, .cube-grid { grid-template-columns: 1fr; }
       .toolbar input[type="text"], .toolbar select { width: 100%; }
     }
   </style>
 </head>
 <body>
+  <!-- Ultra-Clean Sticky Navbar -->
   <header>
     <div class="nav-shell">
-      <div class="brand">
+      <div class="brand" style="cursor:pointer;" onclick="goToView('home')">
         <div class="brand-row">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <path d="M12 2L14.2 8.2L20.5 6.5L16.5 11.8L22 15.5L15.4 16L16.5 22L12 17.5L7.5 22L8.6 16L2 15.5L7.5 11.8L3.5 6.5L9.8 8.2L12 2Z" fill="#05b865"/>
           </svg>
           <h1>German Academy OS</h1>
-          <span class="cefr-badge">CEFR 0 → A1 → A2</span>
         </div>
-        <p id="headerSub">Loading live state...</p>
       </div>
 
-      <div class="nav-search" role="search">
-        <input id="navSearchInput" type="text" placeholder="What German word or topic do you want to learn?" aria-label="Search German deck or topic" />
-        <button id="navSearchBtn" class="nav-search-btn" title="Search 826 Cards">🔍</button>
+      <div class="nav-links">
+        <button class="nav-link-btn active" data-view="home" onclick="goToView('home')">Home</button>
+        <button class="nav-link-btn" data-view="levels" onclick="goToView('levels')">Curriculum</button>
+        <button class="nav-link-btn" data-view="practice" onclick="goToView('practice')">Practice Lab</button>
       </div>
 
       <div class="controls">
-        <div class="speed-group" title="Native playback speed">
-          <button class="speed-btn" data-speed="0.7">0.70x</button>
-          <button class="speed-btn active" data-speed="0.85">0.85x</button>
-          <button class="speed-btn" data-speed="1">1.00x</button>
-        </div>
-        <button id="openStudioChromeBtn" class="btn primary">🌐 Open in Chrome</button>
+        <button id="navStartBtn" class="btn primary" onclick="goToView('levels')">Start Learning →</button>
       </div>
     </div>
   </header>
 
-  <nav>
-    <button class="tab-btn active" data-tab="coursemap">🏠 0. A1 Course (Modules 1–8)</button>
-    <button class="tab-btn" data-tab="bootcamp">🔊 1. Sound Bootcamp</button>
-    <button class="tab-btn" data-tab="l15">🗣️ 2. L01–L15 + Chunks</button>
-    <button class="tab-btn" data-tab="videos">🎬 3. Playlist &amp; 826 Cards</button>
-    <button class="tab-btn" data-tab="solo">⏱️ 4. 60s Selbstgespräch</button>
-    <button class="tab-btn" data-tab="spelling">✍️ 5. Spelling &amp; Dictation</button>
-  </nav>
-
   <main>
-    <div id="speechWarning" class="warn-banner" style="display:none;">
-      <span>⚠️ <b>Live German Speech Detection (`de-DE`) needs Google Chrome!</b> Open this Studio in Chrome so your microphone transcribes &amp; checks your German automatically (and keeps your logged-in YouTube history).</span>
-      <button class="btn primary" onclick="openInChrome('http://127.0.0.1:8765/')">🌐 Launch in My Chrome</button>
-    </div>
-
-    <div id="liveStatsBar" class="stats-bar"></div>
-    <div id="coreStrip" class="core-strip"></div>
-
-    <!-- TAB 0: FIGMA COURSE PLATFORM LANDING + A1 MODULES 1-8 + A2 BRIDGE -->
-    <section id="tab-coursemap" class="panel active">
-      <!-- Hero Showcase -->
+    <!-- SCREEN 1: CLEAN LANDING HOME -->
+    <section id="view-home" class="page-view active">
       <div class="figma-hero">
         <div>
-          <span class="hero-eyebrow">100% Free Personal Goethe A1 → A2 Academy</span>
+          <span class="hero-eyebrow">CEFR A1 → B2 Personal German Academy</span>
           <h2 class="hero-title">Master German<br>Yourself, Anywhere<br>Anytime.</h2>
-          <p id="courseMapIntro" class="hero-sub">Build native speaking muscle memory from Day 1 with 66 verified video lessons, 826 audio Anki cards, blind-recall checks, and structured Goethe-Zertifikat prep.</p>
+          <p class="hero-sub">Build real speaking fluency step-by-step from zero to Germany integration with structured CEFR modules, native audio, and guided practice.</p>
           <div class="hero-ctas">
-            <button id="heroStartBtn" class="btn-hero">▶ Start Learning Now</button>
-            <button id="heroBootcampBtn" class="btn">🔊 Sound Bootcamp</button>
+            <button id="heroStartBtn" class="btn-hero" onclick="goToView('levels')">▶ Start Learning</button>
           </div>
         </div>
 
@@ -953,21 +1089,21 @@
               <span style="background:#dc2626"></span>
               <span style="background:#05b865"></span>
             </div>
-            <span>826+ Native Cards</span>
+            <span>826+ Native Words</span>
           </div>
           <div class="pill-frame lavender">
             <div class="pill-icon-badge">🎧</div>
             <div style="font-weight:800;font-size:0.95rem;">Audio First</div>
-            <div style="font-size:0.77rem;opacity:0.85;margin-top:4px;">Shadow 5× &amp; Speak Aloud</div>
+            <div style="font-size:0.77rem;opacity:0.85;margin-top:4px;">Shadow &amp; Speak Aloud</div>
           </div>
           <div class="pill-frame royal">
             <div class="pill-icon-badge" style="color:#1e3a8a;">🇩🇪</div>
-            <div style="font-weight:800;font-size:0.95rem;">Modules 1 → 8</div>
-            <div style="font-size:0.77rem;color:#dbeafe;margin-top:4px;">Goethe A1 → A2 Ready</div>
+            <div style="font-weight:800;font-size:0.95rem;">A1 → B2 Track</div>
+            <div style="font-size:0.77rem;color:#dbeafe;margin-top:4px;">Structured Modules</div>
           </div>
           <div class="hero-stat-pill bottom">
             <span style="color:#05b865;">●</span>
-            <span>66 Verified Videos</span>
+            <span>66 Verified Lessons</span>
           </div>
         </div>
       </div>
@@ -980,41 +1116,23 @@
         </div>
         <div class="metric-card">
           <div class="metric-val">826+</div>
-          <div class="metric-label">Native Anki Audio Cards</div>
+          <div class="metric-label">Native Anki Cards</div>
         </div>
         <div class="metric-card">
-          <div id="metricSpokenVal" class="metric-val">0</div>
-          <div class="metric-label">Cards Spoken 5/5</div>
+          <div class="metric-val">A1 – B2</div>
+          <div class="metric-label">Structured CEFR Levels</div>
         </div>
         <div class="metric-card">
-          <div class="metric-val">A1→A2<span class="metric-stars">★★★★★</span></div>
+          <div class="metric-val">4.8<span class="metric-stars">★★★★★</span></div>
           <div class="metric-label">Goethe Exam · Feb 1, 2027</div>
         </div>
       </div>
 
-      <!-- Explore Inspiring A1 Modules Catalog -->
-      <div id="modulesCatalog" class="catalog-header">
-        <h2>Explore Inspiring A1 Modules</h2>
-        <p>Every topic, grammar rule, color-coded noun article, and verified shadowing video arranged strictly in CEFR order: <b>A1 Modules 1 → 8</b> followed by <b>A2 Bridge</b>.</p>
-      </div>
-
-      <div class="course-overview-grid">
-        <div class="progress-track" aria-label="A1 syllabus progress"><div id="courseProgressFill" class="progress-fill" style="width:0%"></div></div>
-        <span id="courseProgressLabel" class="status-pill ok">0 / 66 Lessons Done (0%)</span>
-        <div class="actions" style="margin:0;">
-          <button id="expandAllModsBtn" class="btn">Expand All</button>
-          <button id="collapseAllModsBtn" class="btn">Collapse All</button>
-        </div>
-      </div>
-
-      <div id="courseJumpBar" class="jump-bar"></div>
-      <div id="courseMapModules"></div>
-
       <!-- 3x2 Dark-Overlay Coaches & Free Native Resources Grid -->
       <section class="mentors-section">
-        <div class="catalog-header" style="margin-top:26px;">
+        <div class="catalog-header" style="margin-top:24px;">
           <h2>Our Native Coaches &amp; Free Platforms</h2>
-          <p>100% free native audio, street German, and official Goethe exam tools built into your daily plan.</p>
+          <p>100% free native audio, street German, and official Goethe exam tools connected to your curriculum.</p>
         </div>
         <div class="mentors-grid">
           <a class="mentor-card" style="background:linear-gradient(135deg,#1e293b,#334155);" href="https://www.youtube.com/playlist?list=PLF9mJC4RrjIhS4MMm0x72-qWEn1LRvPuW" target="_blank" rel="noopener">
@@ -1057,15 +1175,164 @@
       </section>
     </section>
 
-    <!-- TAB 1: SOUND BOOTCAMP -->
-    <section id="tab-bootcamp" class="panel">
-      <div class="banner">
-        <h2>Muscle-Memory Method: 5 Spoken Reps (3 Shadow + 2 Blind Recall 🔒)</h2>
-        <p>Click <b>🗣️ Speak &amp; Check</b> and say the German sentence aloud. Reps <b>1–3</b> keep text visible; Reps <b>4–5 hide the German text</b> so your brain retrieves &amp; speaks it from memory! Hit <b>5/5</b> to mark Mastered.</p>
+    <!-- SCREEN 2: LEVEL CUBES (A1 | A2 | B1 | B2) -->
+    <section id="view-levels" class="page-view">
+      <div class="top-crumb-bar">
+        <button class="btn" onclick="goToView('home')">← Back to Home</button>
+        <span class="crumb-trail">Home / Choose Level</span>
       </div>
-      <div id="pronVideos" class="video-strip"></div>
-      <div id="soundGroups"></div>
+
+      <div class="cube-page-head">
+        <h2>Choose Your German Level</h2>
+        <p>Start with <b>A1</b> modules now, or inspect your upcoming <b>A2</b>, <b>B1</b>, and <b>B2</b> milestones.</p>
+      </div>
+
+      <div class="cube-grid">
+        <button id="cubeA1" class="level-cube a1-accent" onclick="goToView('a1')">
+          <div class="cube-top">
+            <span class="cube-big-code emerald">A1</span>
+            <span class="tag done">Active Track</span>
+          </div>
+          <div>
+            <div class="cube-title">Beginner Foundation · Start Deutsch 1</div>
+            <p class="cube-desc">8 structured modules covering Alphabet, Numbers, Verbs, Cases, Daily Life, and Goethe A1 Exam Prep.</p>
+          </div>
+          <div class="cube-foot">
+            <span id="cubeA1Prog">0 / 66 Lessons Done</span>
+            <span class="cube-arrow">Enter A1 Modules →</span>
+          </div>
+        </button>
+
+        <button id="cubeA2" class="level-cube a2-accent" onclick="openTrackOverview('A2')">
+          <div class="cube-top">
+            <span class="cube-big-code royal">A2</span>
+            <span class="tag">Germany Integration</span>
+          </div>
+          <div>
+            <div class="cube-title">Elementary · Real-Life Germany Readiness</div>
+            <p class="cube-desc">Nebensätze (weil/dass/wenn), Dativ, Perfekt, Konjunktiv II, Bürgeramt, DB Trains &amp; DW Nicos Weg A2.</p>
+          </div>
+          <div class="cube-foot">
+            <span>Unlocks via Early Promotion Gate</span>
+            <span class="cube-arrow">Preview A2 →</span>
+          </div>
+        </button>
+
+        <button id="cubeB1" class="level-cube muted-accent" onclick="openTrackOverview('B1')">
+          <div class="cube-top">
+            <span class="cube-big-code">B1</span>
+            <span class="tag violet">Next After A2</span>
+          </div>
+          <div>
+            <div class="cube-title">Intermediate Independent Speaker</div>
+            <p class="cube-desc">Relative clauses, Passive voice, Workplace discussions, Opinions, and Goethe-Zertifikat B1 readiness.</p>
+          </div>
+          <div class="cube-foot">
+            <span>Planned Post-Arrival Track</span>
+            <span class="cube-arrow">View Overview →</span>
+          </div>
+        </button>
+
+        <button id="cubeB2" class="level-cube muted-accent" onclick="openTrackOverview('B2')">
+          <div class="cube-top">
+            <span class="cube-big-code">B2</span>
+            <span class="tag gold">Advanced Fluency</span>
+          </div>
+          <div>
+            <div class="cube-title">Upper-Intermediate Professional German</div>
+            <p class="cube-desc">Abstract debates, academic/professional writing, nuanced native idioms, and effortless everyday fluency.</p>
+          </div>
+          <div class="cube-foot">
+            <span>Long-Term Fluency Target</span>
+            <span class="cube-arrow">View Overview →</span>
+          </div>
+        </button>
+      </div>
     </section>
+
+    <!-- SCREEN 3: A1 MODULE CUBES (MODULE 1 .. MODULE 8) -->
+    <section id="view-a1" class="page-view">
+      <div class="top-crumb-bar">
+        <button class="btn" onclick="goToView('levels')">← All Levels (A1–B2)</button>
+        <span class="crumb-trail">Home / Levels / A1 Modules</span>
+      </div>
+
+      <div class="cube-page-head" style="margin-bottom:18px;">
+        <h2>CEFR A1 — Select a Module</h2>
+        <p id="a1Subtitle">Every A1 topic ordered from zero pronunciation basics to Goethe-Zertifikat A1 readiness.</p>
+      </div>
+
+      <div class="course-overview-grid" style="max-width:960px;margin:0 auto 24px;">
+        <div class="progress-track" aria-label="A1 syllabus progress"><div id="courseProgressFill" class="progress-fill" style="width:0%"></div></div>
+        <span id="courseProgressLabel" class="status-pill ok">0 / 66 Lessons Done (0%)</span>
+      </div>
+
+      <div id="a1ModuleCubes" class="cube-grid"></div>
+    </section>
+
+    <!-- SCREEN 4: SINGLE MODULE LESSONS WORKSPACE -->
+    <section id="view-module" class="page-view">
+      <div class="top-crumb-bar">
+        <button class="btn" onclick="goToView('a1')">← Back to A1 Modules</button>
+        <span id="moduleCrumb" class="crumb-trail">Home / Levels / A1 / Module</span>
+      </div>
+      <div id="moduleDetailBody"></div>
+    </section>
+
+    <!-- SCREEN 5: A2 / B1 / B2 TRACK OVERVIEW PAGE -->
+    <section id="view-track" class="page-view">
+      <div class="top-crumb-bar">
+        <button class="btn" onclick="goToView('levels')">← Back to Levels</button>
+        <span id="trackCrumb" class="crumb-trail">Home / Levels / Overview</span>
+      </div>
+      <div id="trackDetailBody"></div>
+    </section>
+
+    <!-- SCREEN 6: DEDICATED PRACTICE LAB (ALL TOOLS ISOLATED HERE!) -->
+    <section id="view-practice" class="page-view">
+      <div class="top-crumb-bar">
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+          <button class="btn" onclick="goToView('home')">← Back to Home</button>
+          <div>
+            <div style="font-weight:800;font-size:1rem;">Speaking, Audio &amp; Drill Lab</div>
+            <div id="headerSub" style="font-size:0.78rem;color:var(--muted);">Loading live state...</div>
+          </div>
+        </div>
+        <div class="controls">
+          <div class="speed-group" title="Native playback speed">
+            <button class="speed-btn" data-speed="0.7">0.70x</button>
+            <button class="speed-btn active" data-speed="0.85">0.85x</button>
+            <button class="speed-btn" data-speed="1">1.00x</button>
+          </div>
+          <button id="openStudioChromeBtn" class="btn primary">🌐 Open in Chrome</button>
+        </div>
+      </div>
+
+      <div id="speechWarning" class="warn-banner" style="display:none;">
+        <span>⚠️ <b>Live German Speech Detection (`de-DE`) needs Google Chrome!</b> Open this Studio in Chrome so your microphone transcribes &amp; checks your German automatically (and keeps your logged-in YouTube history).</span>
+        <button class="btn primary" onclick="openInChrome('http://127.0.0.1:8765/')">🌐 Launch in My Chrome</button>
+      </div>
+
+      <div id="liveStatsBar" class="stats-bar"></div>
+      <div id="coreStrip" class="core-strip"></div>
+
+      <div class="practice-subtabs">
+        <button class="tab-btn active" data-tab="bootcamp">🔊 Sound Bootcamp</button>
+        <button class="tab-btn" data-tab="l15">🗣️ L01–L15 + Chunks</button>
+        <button class="tab-btn" data-tab="videos">🎬 826 Anki Cards &amp; Playlist</button>
+        <button class="tab-btn" data-tab="solo">⏱️ 60s Selbstgespräch</button>
+        <button class="tab-btn" data-tab="spelling">✍️ Spelling &amp; Dictation</button>
+      </div>
+
+      <!-- TAB 1: SOUND BOOTCAMP -->
+      <section id="tab-bootcamp" class="panel active">
+        <div class="banner">
+          <h2>Muscle-Memory Method: 5 Spoken Reps (3 Shadow + 2 Blind Recall 🔒)</h2>
+          <p>Click <b>🗣️ Speak &amp; Check</b> and say the German sentence aloud. Reps <b>1–3</b> keep text visible; Reps <b>4–5 hide the German text</b> so your brain retrieves &amp; speaks it from memory! Hit <b>5/5</b> to mark Mastered.</p>
+        </div>
+        <div id="pronVideos" class="video-strip"></div>
+        <div id="soundGroups"></div>
+      </section>
 
     <!-- TAB 2: L01-L15 SPEAK NOW + LIVE CHUNK BANK -->
     <section id="tab-l15" class="panel">
@@ -1189,6 +1456,7 @@
         <div id="buchGrid" class="cards-grid"></div>
       </div>
     </section>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -1200,24 +1468,24 @@
           </svg>
           <span style="font-weight:800;font-size:1.05rem;color:#fff;">German Academy OS</span>
         </div>
-        <p>Persistent AI-guided German learning studio built around free native audio, color-coded articles (🔵 der / 🔴 die / 🟢 das), and daily Goethe A1 → A2 execution.</p>
+        <p>Structured CEFR A1 → B2 German learning academy built around native audio, color-coded noun articles, and Goethe exam prep.</p>
       </div>
       <div class="footer-col">
-        <h4>Curriculum</h4>
+        <h4>Levels &amp; Modules</h4>
         <ul>
-          <li><a href="#modulesCatalog" onclick="switchTab('coursemap')">A1 Modules 1–8</a></li>
-          <li><a href="#mod-a2-preview" onclick="switchTab('coursemap')">A2 Integration Bridge</a></li>
-          <li><button type="button" onclick="switchTab('l15')">L01–L15 Survival Chunks</button></li>
-          <li><button type="button" onclick="switchTab('videos')">826-Word Anki Deck</button></li>
+          <li><button type="button" onclick="goToView('levels')">Choose Level (A1–B2)</button></li>
+          <li><button type="button" onclick="goToView('a1')">A1 Modules 1–8</button></li>
+          <li><button type="button" onclick="openTrackOverview('A2')">A2 Integration Bridge</button></li>
+          <li><button type="button" onclick="openTrackOverview('B1')">B1 &amp; B2 Roadmap</button></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Practice Labs</h4>
+        <h4>Practice Lab</h4>
         <ul>
-          <li><button type="button" onclick="switchTab('bootcamp')">Sound Bootcamp</button></li>
-          <li><button type="button" onclick="switchTab('solo')">60s Selbstgespräch</button></li>
-          <li><button type="button" onclick="switchTab('spelling')">Hör-Diktat &amp; Buchstabieren</button></li>
-          <li><a href="https://youglish.com/german" target="_blank" rel="noopener">YouGlish German</a></li>
+          <li><button type="button" onclick="openPracticeTab('bootcamp')">Sound Bootcamp</button></li>
+          <li><button type="button" onclick="openPracticeTab('l15')">L01–L15 + Chunks</button></li>
+          <li><button type="button" onclick="openPracticeTab('videos')">826 Anki Cards</button></li>
+          <li><button type="button" onclick="openPracticeTab('spelling')">Hör-Diktat &amp; Spelling</button></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -1231,7 +1499,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>German Academy OS · Free CEFR 0 → A1 → A2 Learning Platform</span>
+      <span>German Academy OS · Clean Multi-Screen CEFR Studio</span>
       <span>Milestones: Goethe A1 Exam (Feb 1, 2027) · Germany Relocation (Mar 15, 2027)</span>
     </div>
   </footer>
@@ -2019,173 +2287,208 @@
     document.getElementById('prevPage').onclick = () => { if (currentPage > 1) { currentPage--; renderVocabPage(); } };
     document.getElementById('nextPage').onclick = () => { currentPage++; renderVocabPage(); };
 
+    let CURRENT_MODULE_NUM = null;
+
+    function goToView(viewId, updateHash = true) {
+      document.querySelectorAll('.page-view').forEach(v => v.classList.remove('active'));
+      const target = document.getElementById('view-' + viewId);
+      if (target) target.classList.add('active');
+      const navKey = (viewId === 'a1' || viewId === 'module' || viewId === 'track') ? 'levels' : viewId;
+      document.querySelectorAll('.nav-link-btn').forEach(b => b.classList.toggle('active', b.dataset.view === navKey));
+      if (updateHash) {
+        const nextHash = viewId === 'module' && CURRENT_MODULE_NUM ? `#a1/m${CURRENT_MODULE_NUM}` : `#${viewId}`;
+        if (window.location.hash !== nextHash) history.pushState(null, '', nextHash);
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
     function switchTab(tabName) {
       document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tabName));
       document.querySelectorAll('.panel').forEach(p => p.classList.toggle('active', p.id === 'tab-' + tabName));
     }
 
-    function runNavbarSearch() {
-      const q = (document.getElementById('navSearchInput')?.value || '').trim();
-      const vocabEl = document.getElementById('vocabSearch');
-      if (vocabEl) {
-        vocabEl.value = q;
-        currentPage = 1;
-        renderVocabPage();
-      }
-      switchTab('videos');
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+    function openPracticeTab(tabName) {
+      goToView('practice');
+      switchTab(tabName || 'bootcamp');
     }
-    document.getElementById('navSearchBtn').onclick = runNavbarSearch;
-    document.getElementById('navSearchInput').addEventListener('keydown', (e) => {
-      if (e.key === 'Enter') runNavbarSearch();
-    });
-    document.getElementById('heroBootcampBtn').onclick = () => {
-      switchTab('bootcamp');
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    };
-    document.getElementById('heroStartBtn').onclick = () => {
-      const target = document.querySelector('#courseMapModules details[open]') || document.getElementById('modulesCatalog');
-      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    };
 
-    document.getElementById('expandAllModsBtn').onclick = () => {
-      document.querySelectorAll('#courseMapModules .module-card').forEach(d => d.open = true);
-    };
-    document.getElementById('collapseAllModsBtn').onclick = () => {
-      document.querySelectorAll('#courseMapModules .module-card').forEach(d => d.open = false);
-    };
+    function openModule(modNum) {
+      CURRENT_MODULE_NUM = modNum;
+      renderModuleDetail(modNum);
+      goToView('module');
+    }
+
+    function openTrackOverview(levelCode) {
+      const crumb = document.getElementById('trackCrumb');
+      const body = document.getElementById('trackDetailBody');
+      crumb.textContent = `Home / Levels / ${levelCode}`;
+      if (levelCode === 'A2' && COURSE_MAP?.a2_preview) {
+        body.innerHTML = `
+          <div class="royal-banner" style="margin-top:0;">
+            <span class="tag" style="background:rgba(255,255,255,0.18);color:#fff;border-color:rgba(255,255,255,0.35);margin:0 auto;">Next Milestone · CEFR A2 Integration</span>
+            <h3>${COURSE_MAP.a2_preview.title}</h3>
+            <p>Unlocks automatically before Feb 1 once you finish 100% A1 + 2 Goethe Mocks ≥80% + 0 critical ledger errors — preparing you for real life in Germany on March 15, 2027.</p>
+            <div class="topic-chips">
+              ${(COURSE_MAP.a2_preview.topics || []).map(t => `<span class="topic-chip">${t}</span>`).join('')}
+            </div>
+            <div class="actions" style="justify-content:center;gap:10px;">
+              <a class="btn primary" style="padding:10px 20px;" href="${COURSE_MAP.a2_preview.url}" target="_blank" rel="noopener">🌐 Preview DW Nicos Weg A2</a>
+              <button type="button" class="btn" style="background:rgba(255,255,255,0.14);border-color:rgba(255,255,255,0.35);color:#fff;" onclick="goToView('a1')">← Train A1 Modules First</button>
+            </div>
+          </div>
+        `;
+      } else {
+        const desc = levelCode === 'B1'
+          ? 'Independent intermediate German: relative clauses, passive voice, workplace communication, opinions, and Goethe-Zertifikat B1 preparation.'
+          : 'Upper-intermediate fluency: structured debates, academic/professional writing, nuanced idioms, and native media comprehension.';
+        body.innerHTML = `
+          <div class="module-hero-card" style="text-align:center;padding:36px 24px;">
+            <span class="tag violet">${levelCode === 'B1' ? 'Post-Arrival Target' : 'Long-Term Goal'}</span>
+            <h2>CEFR ${levelCode} Roadmap</h2>
+            <p class="group-rule" style="max-width:580px;margin:8px auto 18px;">${desc}</p>
+            <button class="btn primary" onclick="goToView('a1')">Start with A1 Modules →</button>
+          </div>
+        `;
+      }
+      goToView('track', false);
+      history.pushState(null, '', `#${levelCode.toLowerCase()}`);
+    }
 
     function renderCourseMap() {
       if (!COURSE_MAP) return;
-      const root = document.getElementById('courseMapModules');
-      const jumpBar = document.getElementById('courseJumpBar');
-      root.innerHTML = '';
-      jumpBar.innerHTML = '';
       const checked = new Set(TODAY?.checked_lessons || []);
-
       const totalLessons = COURSE_MAP.modules.reduce((acc, m) => acc + m.lessons.length, 0);
       const doneLessons = COURSE_MAP.modules.reduce((acc, m) => acc + m.lessons.filter(l => checked.has(l.num)).length, 0);
       const pct = totalLessons ? Math.round((doneLessons / totalLessons) * 100) : 0;
-      document.getElementById('courseProgressFill').style.width = `${pct}%`;
-      document.getElementById('courseProgressLabel').textContent = `${doneLessons} / ${totalLessons} Lessons Done (${pct}%)`;
+
+      const progFill = document.getElementById('courseProgressFill');
+      const progLbl = document.getElementById('courseProgressLabel');
+      const cubeA1Prog = document.getElementById('cubeA1Prog');
       const mLessonsEl = document.getElementById('metricLessonsVal');
+      if (progFill) progFill.style.width = `${pct}%`;
+      if (progLbl) progLbl.textContent = `${doneLessons} / ${totalLessons} Lessons Done (${pct}%)`;
+      if (cubeA1Prog) cubeA1Prog.textContent = `${doneLessons} / ${totalLessons} Lessons Done`;
       if (mLessonsEl) mLessonsEl.textContent = `${doneLessons} / ${totalLessons}`;
 
-      const firstIncompleteIdx = COURSE_MAP.modules.findIndex(m => m.lessons.some(l => !checked.has(l.num)));
-      const activeIdx = firstIncompleteIdx === -1 ? 0 : firstIncompleteIdx;
+      const grid = document.getElementById('a1ModuleCubes');
+      if (grid) {
+        grid.innerHTML = '';
+        COURSE_MAP.modules.forEach((mod, idx) => {
+          const modNum = mod.number || (idx + 1);
+          const doneInMod = mod.lessons.filter(l => checked.has(l.num)).length;
+          const modDone = doneInMod === mod.lessons.length;
+          const cleanName = mod.name.replace(/^A1\s*·\s*Module\s*\d+:\s*/i, '');
+          const firstL = String(mod.lessons[0]?.num || 1).padStart(2, '0');
+          const lastL = String(mod.lessons[mod.lessons.length - 1]?.num || 1).padStart(2, '0');
 
-      const allPill = document.createElement('button');
-      allPill.type = 'button';
-      allPill.className = 'jump-pill active';
-      allPill.textContent = 'All Modules';
-      allPill.onclick = () => {
-        document.querySelectorAll('#courseMapModules .module-card').forEach(d => d.open = true);
-      };
-      jumpBar.appendChild(allPill);
-
-      const a1Head = document.createElement('div');
-      a1Head.className = 'section-heading';
-      a1Head.innerHTML = `<h3>CEFR A1 Curriculum (Modules 1–8)</h3><span class="status-pill">${COURSE_MAP.modules.length} Modules · ${totalLessons} Videos</span>`;
-      root.appendChild(a1Head);
-
-      COURSE_MAP.modules.forEach((mod, idx) => {
-        const doneInMod = mod.lessons.filter(l => checked.has(l.num)).length;
-        const modDone = doneInMod === mod.lessons.length;
-        const modAnchor = `mod-${mod.id || ('a1-m' + (idx + 1))}`;
-        const badgeLabel = `A1 · Module ${mod.number || (idx + 1)}`;
-
-        const pill = document.createElement('a');
-        pill.href = `#${modAnchor}`;
-        pill.className = `jump-pill ${modDone ? 'done' : idx === activeIdx ? '' : ''}`;
-        pill.textContent = `${modDone ? '✓ ' : ''}M${mod.number || (idx + 1)} (${doneInMod}/${mod.lessons.length})`;
-        pill.onclick = () => {
-          document.querySelectorAll('#courseJumpBar .jump-pill').forEach(p => p.classList.remove('active'));
-          pill.classList.add('active');
-          const el = document.getElementById(modAnchor);
-          if (el) el.open = true;
-        };
-        jumpBar.appendChild(pill);
-
-        const details = document.createElement('details');
-        details.id = modAnchor;
-        details.className = 'module-card';
-        if (idx === activeIdx) details.open = true;
-
-        details.innerHTML = `
-          <summary class="module-summary">
-            <div class="module-title-wrap">
-              <span class="mod-num-badge ${modDone ? 'done' : ''}">${badgeLabel}</span>
-              <span style="font-weight:700;font-size:1rem;color:var(--text);">${mod.name.replace(/^A1\s*·\s*Module\s*\d+:\s*/i, '')}</span>
-            </div>
-            <div style="display:flex;align-items:center;gap:10px;">
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.id = `mod-cube-${modNum}`;
+          btn.className = `level-cube ${modDone ? 'a1-accent' : ''}`;
+          btn.onclick = () => openModule(modNum);
+          btn.innerHTML = `
+            <div class="cube-top">
+              <span class="cube-mod-num ${modDone ? 'done' : ''}">Module ${modNum}</span>
               <span class="tag ${modDone ? 'done' : ''}">${doneInMod} / ${mod.lessons.length} Done</span>
-              <span class="mod-chevron">▼</span>
             </div>
-          </summary>
-          <div class="module-body">
-            <p class="group-rule">${mod.goal}</p>
-            <div class="actions" style="margin-bottom: 14px;">
-              ${mod.shadowing_video ? `<a class="btn primary" href="${mod.shadowing_video.url}" target="_blank" rel="noopener">🎧 Shadowing Video: ${mod.shadowing_video.title}</a>` : ''}
-              ${mod.extra_video ? `<a class="btn" href="${mod.extra_video.url}" target="_blank" rel="noopener">📺 Extra Guide: ${mod.extra_video.title}</a>` : ''}
+            <div>
+              <div class="cube-title">${cleanName}</div>
+              <p class="cube-desc">${mod.goal}</p>
             </div>
-            <div class="cards-grid mod-lessons"></div>
-          </div>
-        `;
-        const grid = details.querySelector('.mod-lessons');
-        mod.lessons.forEach(l => {
-          const isDone = checked.has(l.num);
-          const card = document.createElement('div');
-          card.className = 'word-card' + (isDone ? ' mastered' : '');
-          card.innerHTML = `
-            <div class="lesson-card-strip">
-              <span>${badgeLabel} · L${String(l.num).padStart(2, '0')}</span>
-              <span>📚 ${l.subtopics.length} Subtopics</span>
-            </div>
-            <div class="word-head">
-              <div class="word-title" style="font-size:0.98rem;">${l.title}</div>
-              <span class="rep-badge ${isDone ? 'done' : ''}">${isDone ? '✓ Done' : 'Pending'}</span>
-            </div>
-            <ul class="starter-list" style="margin:2px 0 4px; font-size:0.83rem; padding-left:18px;">
-              ${l.subtopics.map(st => `<li>${st}</li>`).join('')}
-            </ul>
-            <div class="ex-box"><b>Rule:</b> ${l.key_rule}</div>
-            <div class="ex-en"><b>Practice:</b> ${l.practice_target}</div>
-            <div class="actions">
-              <a class="btn" href="${l.url}" target="_blank" rel="noopener">▶ Watch in Chrome</a>
-              <button class="btn ${isDone ? 'green' : 'primary'} act-chk">${isDone ? '✓ Completed' : '✓ Mark Completed'}</button>
+            <div class="cube-foot">
+              <span>Lessons L${firstL}–L${lastL}</span>
+              <span class="cube-arrow">Open Module →</span>
             </div>
           `;
-          card.querySelector('.act-chk').onclick = () => toggleSyllabusLesson(l.num, !isDone);
-          grid.appendChild(card);
+          grid.appendChild(btn);
         });
-        root.appendChild(details);
-      });
+      }
 
-      if (COURSE_MAP.a2_preview) {
-        const a2Pill = document.createElement('a');
-        a2Pill.href = '#mod-a2-preview';
-        a2Pill.className = 'jump-pill a2';
-        a2Pill.textContent = '🔒 A2 Preview';
-        jumpBar.appendChild(a2Pill);
-
-        const a2Block = document.createElement('div');
-        a2Block.id = 'mod-a2-preview';
-        a2Block.className = 'royal-banner';
-        a2Block.innerHTML = `
-          <span class="tag" style="background:rgba(255,255,255,0.18);color:#fff;border-color:rgba(255,255,255,0.35);margin:0 auto;">Next Milestone · CEFR A2 Integration</span>
-          <h3>${COURSE_MAP.a2_preview.title}</h3>
-          <p>Unlocks early before Feb 1 once you finish 100% A1 + 2 Goethe Mocks ≥80% + 0 critical ledger errors — preparing you for real life in Germany on March 15, 2027.</p>
-          <div class="topic-chips">
-            ${(COURSE_MAP.a2_preview.topics || []).map(t => `<span class="topic-chip">${t}</span>`).join('')}
-          </div>
-          <div class="actions" style="justify-content:center;gap:10px;">
-            <a class="btn primary" style="padding:10px 20px;" href="${COURSE_MAP.a2_preview.url}" target="_blank" rel="noopener">🌐 Preview DW Nicos Weg A2</a>
-            <button type="button" class="btn" style="background:rgba(255,255,255,0.14);border-color:rgba(255,255,255,0.35);color:#fff;" onclick="switchTab('solo')">⏱️ Try 60s Solo Speaking</button>
-          </div>
-        `;
-        root.appendChild(a2Block);
+      if (CURRENT_MODULE_NUM) {
+        renderModuleDetail(CURRENT_MODULE_NUM);
       }
     }
+
+    function renderModuleDetail(modNum) {
+      if (!COURSE_MAP) return;
+      const idx = COURSE_MAP.modules.findIndex((m, i) => (m.number || (i + 1)) === modNum);
+      if (idx === -1) return;
+      const mod = COURSE_MAP.modules[idx];
+      const checked = new Set(TODAY?.checked_lessons || []);
+      const doneInMod = mod.lessons.filter(l => checked.has(l.num)).length;
+      const cleanName = mod.name.replace(/^A1\s*·\s*Module\s*\d+:\s*/i, '');
+      const prevMod = idx > 0 ? (COURSE_MAP.modules[idx - 1].number || idx) : null;
+      const nextMod = idx < COURSE_MAP.modules.length - 1 ? (COURSE_MAP.modules[idx + 1].number || (idx + 2)) : null;
+
+      document.getElementById('moduleCrumb').textContent = `Home / Levels / A1 / Module ${modNum}`;
+      const body = document.getElementById('moduleDetailBody');
+      body.innerHTML = `
+        <div class="module-hero-card">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;">
+            <span class="cube-mod-num ${doneInMod === mod.lessons.length ? 'done' : ''}">A1 · Module ${modNum}</span>
+            <span class="tag ${doneInMod === mod.lessons.length ? 'done' : ''}">${doneInMod} / ${mod.lessons.length} Lessons Done</span>
+          </div>
+          <h2>${cleanName}</h2>
+          <p class="group-rule" style="margin-bottom:14px;">${mod.goal}</p>
+          <div class="actions">
+            ${mod.shadowing_video ? `<a class="btn primary" href="${mod.shadowing_video.url}" target="_blank" rel="noopener">🎧 Shadowing Video: ${mod.shadowing_video.title}</a>` : ''}
+            ${mod.extra_video ? `<a class="btn" href="${mod.extra_video.url}" target="_blank" rel="noopener">📺 Extra Guide: ${mod.extra_video.title}</a>` : ''}
+            <button type="button" class="btn" onclick="openPracticeTab('bootcamp')">🛠️ Practice in Lab</button>
+          </div>
+        </div>
+        <div id="singleModuleLessons" class="cards-grid"></div>
+        <div style="display:flex;justify-content:space-between;gap:12px;margin-top:24px;flex-wrap:wrap;">
+          ${prevMod ? `<button class="btn" onclick="openModule(${prevMod})">← Module ${prevMod}</button>` : '<span></span>'}
+          ${nextMod ? `<button class="btn primary" onclick="openModule(${nextMod})">Next: Module ${nextMod} →</button>` : `<button class="btn primary" onclick="openTrackOverview('A2')">Explore A2 Bridge →</button>`}
+        </div>
+      `;
+
+      const grid = document.getElementById('singleModuleLessons');
+      mod.lessons.forEach(l => {
+        const isDone = checked.has(l.num);
+        const card = document.createElement('div');
+        card.className = 'word-card' + (isDone ? ' mastered' : '');
+        card.innerHTML = `
+          <div class="lesson-card-strip">
+            <span>Module ${modNum} · L${String(l.num).padStart(2, '0')}</span>
+            <span>📚 ${l.subtopics.length} Subtopics</span>
+          </div>
+          <div class="word-head">
+            <div class="word-title" style="font-size:0.98rem;">${l.title}</div>
+            <span class="rep-badge ${isDone ? 'done' : ''}">${isDone ? '✓ Done' : 'Pending'}</span>
+          </div>
+          <ul class="starter-list" style="margin:2px 0 4px; font-size:0.83rem; padding-left:18px;">
+            ${l.subtopics.map(st => `<li>${st}</li>`).join('')}
+          </ul>
+          <div class="ex-box"><b>Rule:</b> ${l.key_rule}</div>
+          <div class="ex-en"><b>Practice:</b> ${l.practice_target}</div>
+          <div class="actions">
+            <a class="btn" href="${l.url}" target="_blank" rel="noopener">▶ Watch in Chrome</a>
+            <button class="btn ${isDone ? 'green' : 'primary'} act-chk">${isDone ? '✓ Completed' : '✓ Mark Completed'}</button>
+          </div>
+        `;
+        card.querySelector('.act-chk').onclick = () => toggleSyllabusLesson(l.num, !isDone);
+        grid.appendChild(card);
+      });
+    }
+
+    function applyHashRoute() {
+      const h = (window.location.hash || '#home').toLowerCase();
+      if (h === '#levels') return goToView('levels', false);
+      if (h === '#a1') return goToView('a1', false);
+      if (h === '#a2' || h === '#b1' || h === '#b2') return openTrackOverview(h.slice(1).toUpperCase());
+      if (h.startsWith('#a1/m')) {
+        const n = parseInt(h.replace('#a1/m', ''), 10);
+        if (n >= 1 && n <= 8) {
+          CURRENT_MODULE_NUM = n;
+          renderModuleDetail(n);
+          return goToView('module', false);
+        }
+      }
+      if (h === '#practice') return goToView('practice', false);
+      goToView('home', false);
+    }
+    window.addEventListener('hashchange', applyHashRoute);
 
     async function init() {
       if (!SpeechRec) {
@@ -2237,6 +2540,7 @@
       renderVocabPage();
       renderSoloPrompts();
       renderSpellingTab();
+      applyHashRoute();
     }
     init();
   </script>
