@@ -1195,7 +1195,7 @@
           </div>
           <div>
             <div class="cube-title">Beginner Foundation · Start Deutsch 1</div>
-            <p class="cube-desc">8 structured modules covering Alphabet, Numbers, Verbs, Cases, Daily Life, and Goethe A1 Exam Prep.</p>
+            <p class="cube-desc">9 structured modules covering Alphabet, Numbers, Verbs, Cases, Daily Life, and Goethe A1 Exam Prep.</p>
           </div>
           <div class="cube-foot">
             <span id="cubeA1Prog">0 / 66 Lessons Done</span>
@@ -2498,6 +2498,7 @@
           <div class="ex-en"><b>Practice:</b> ${l.practice_target}</div>
           <div class="actions">
             <a class="btn" href="${l.url}" target="_blank" rel="noopener">▶ Watch in Chrome</a>
+            ${l.worksheet_url ? `<a class="btn" href="${l.worksheet_url}" target="_blank" rel="noopener">📄 Worksheet PDF</a>` : ''}
             <button class="btn ${isDone ? 'green' : 'primary'} act-chk">${isDone ? '✓ Completed' : '✓ Mark Completed'}</button>
           </div>
         `;
@@ -2513,7 +2514,8 @@
       if (h === '#a2' || h === '#b1' || h === '#b2') return openTrackOverview(h.slice(1).toUpperCase());
       if (h.startsWith('#a1/m')) {
         const n = parseInt(h.replace('#a1/m', ''), 10);
-        if (n >= 1 && n <= 8) {
+        const maxMods = COURSE_MAP?.modules?.length || 9;
+        if (n >= 1 && n <= maxMods) {
           CURRENT_MODULE_NUM = n;
           renderModuleDetail(n);
           return goToView('module', false);
