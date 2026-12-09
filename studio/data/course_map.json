@@ -27,8 +27,8 @@
             "Casual & regional greetings: Hallo, Tschüss, Bis bald, Grüß Gott! (South Germany/Austria)",
             "Formal farewell: Auf Wiedersehen!"
           ],
-          "key_rule": "Always capitalize German nouns: 🔵 der Morgen (die Morgen), 🔵 der Tag (die Tage), 🔵 der Abend (die Abende), 🔴 die Nacht (die Nächte).",
-          "practice_target": "Shadow Hallo, Tag, Abend, Tschüss in Practice Lab to 5/5 + complete Worksheet L01."
+          "key_rule": "Capitalize every German noun (Morgen, Tag, Abend, Nacht). Learn greetings as whole chunks first — der/die/das article rules start cleanly in Module 3 L19!",
+          "practice_target": "Complete all 5 L01 Micro-Practice drills (greeting match, formal vs casual, & Audio Dictation)."
         },
         {
           "num": 2,
@@ -40,8 +40,8 @@
             "Asking for help: Wie bitte?, Noch einmal, bitte., Sprechen Sie Deutsch?",
             "Quick reactions: Keine Ahnung!, Einen Moment, bitte!"
           ],
-          "key_rule": "Polite standard: 'Entschuldigen Sie, bitte!' + 'Wie bitte?' (`🔴 die Ahnung, die Ahnungen`, `🔵 der Moment, die Momente`).",
-          "practice_target": "Pass Audio Dictation on bitte, danke, Entschuldigung in Practice Lab + Worksheet L02."
+          "key_rule": "Polite standard: 'Entschuldigen Sie, bitte!' + 'Wie bitte?' Learn polite expressions as whole chunks ('Keine Ahnung', 'Einen Moment, bitte').",
+          "practice_target": "Complete all 5 L02 Micro-Practice drills (Audio Dictation on Entschuldigung, Vielen Dank, Keine Ahnung)."
         },
         {
           "num": 3,
@@ -52,8 +52,8 @@
             "Base 0–12 (null, eins, zwei, drei, vier, fünf... zwölf) & reading phone numbers",
             "Teens 13–19 (-zehn) + irregular drops: 16 = sechzehn (drop s), 17 = siebzehn (drop en)"
           ],
-          "key_rule": "Spelling traps (`🔴 die Zahl, die Zahlen`): 'vier' starts with V (not F!), 'zwei/drei' use EI (not AI!), 16 = sechzehn, 17 = siebzehn.",
-          "practice_target": "Speak your phone number digit-by-digit aloud + complete Worksheet L03."
+          "key_rule": "Spelling traps in numbers: 'vier' starts with V (not F!), 'zwei/drei' use EI (not AI!), 16 = sechzehn, 17 = siebzehn.",
+          "practice_target": "Complete all 5 L03 Micro-Practice drills (0–20 Audio Dictation & Goethe Hören number trap)."
         },
         {
           "num": 4,
@@ -65,8 +65,8 @@
             "Drop -s from eins: 21 = einundzwanzig; tell your age using numbers",
             "Tens -zig (20, 40, 50, 60, 70, 80, 90) vs 30 = dreißig (ß!) + sechzig/siebzig"
           ],
-          "key_rule": "Always flip ones before tens (`73 = dreiundsiebzig`) and drop s/en in `sechzig` & `siebzig`.",
-          "practice_target": "Dictate 5 random 2-digit numbers in Practice Lab + complete Worksheet L04."
+          "key_rule": "Always flip ones before tens ('73 = dreiundsiebzig') and drop -s/-en in 'sechzig' & 'siebzig' (30 = dreißig with ß!).",
+          "practice_target": "Complete all 5 L04 Micro-Practice drills (Audio Dictation & flipped 2-digit number decoding)."
         },
         {
           "num": 5,
@@ -78,8 +78,8 @@
             "Special characters: Ä, Ö, Ü, ß + starter nouns (🔴 die Couch, 🔵 der Mann, 🔵 der Joghurt, 🔴 die Sonne, 🔵 der Elefant)",
             "Mandatory Capitalization rule: EVERY noun starts with a capital letter"
           ],
-          "key_rule": "'ei' = 'eye', 'ie' = long 'ee'. Every noun (`🟢 das Alphabet, die Alphabete`) MUST be capitalized.",
-          "practice_target": "Finish Tab 1 Sound Bootcamp + 5 Buchstabieren spellings in Tab 5."
+          "key_rule": "'ei' = 'eye', 'ie' = long 'ee'. Every German noun (Name, Adresse, Stadt) MUST start with a Capital letter.",
+          "practice_target": "Complete all 5 L05 Micro-Practice drills (J/V/W/Z sound traps & Goethe Buchstabieren Audio Dictation)."
         }
       ]
     },
@@ -108,8 +108,8 @@
             "Age & languages: Ich bin 30 Jahre alt, Ich spreche Deutsch und Englisch",
             "First mention of profession (🔵 der Beruf, die Berufe) & hobbies (🟢 das Hobby, die Hobbys)"
           ],
-          "key_rule": "Age ALWAYS uses SEIN ('Ich bin ... Jahre alt'), NEVER haben! Languages/countries (`🟢 das Land, die Länder`).",
-          "practice_target": "Write & record a 5-sentence self-intro in Practice Lab (60s Selbstgespräch)."
+          "key_rule": "Age ALWAYS uses SEIN ('Ich bin 30 Jahre alt'), NEVER haben! Countries & languages take no article here ('aus Österreich', 'in Wien').",
+          "practice_target": "Complete all 5 L06 Micro-Practice drills (self-intro cloze, age verb trap & dictation)."
         },
         {
           "num": 7,
@@ -121,8 +121,8 @@
             "Languages & job: Welche Sprachen sprichst du?, Was machst du beruflich? -> Ich bin Pilot.",
             "Comparing informal 'du' vs formal 'Sie' in dialogues"
           ],
-          "key_rule": "Professions after sein take NO article (`Ich bin Pilot`). Formal titles: `🔴 die Frau (die Frauen)` / `🔵 der Herr (die Herren)`.",
-          "practice_target": "Practice asking and answering all 5 L07 questions with both du and Sie."
+          "key_rule": "Professions after 'sein' take NO article ('Ich bin Pilot'). Formal titles: 'Frau' (Ms/Mrs) and 'Herr' (Mr).",
+          "practice_target": "Complete all 5 L07 Micro-Practice drills (du vs Sie question pairs & family-name check)."
         },
         {
           "num": 8,
@@ -135,7 +135,7 @@
             "Casual street replies: Sehr gut / Gut / Es geht / Nicht so gut"
           ],
           "key_rule": "Never say informal 'wie geht's?' to an examiner or older stranger — use 'Wie geht es Ihnen?'!",
-          "practice_target": "Roleplay both the informal dialogue and formal dialogue aloud."
+          "practice_target": "Complete all 5 L08 Micro-Practice drills (formal vs informal replies & Audio Dictation)."
         },
         {
           "num": 9,
@@ -148,7 +148,7 @@
             "Yes/No-Questions put verb FIRST at Position 1 (`Kommst du aus Italien?`, `Bist du verheiratet?`)"
           ],
           "key_rule": "Statements & W-questions lock the conjugated verb at Position 2; Yes/No questions move the verb to Position 1.",
-          "practice_target": "Unscramble the 5 L09 worksheet sentences (`du – kommst – woher?` etc.)."
+          "practice_target": "Complete all 5 L09 Micro-Practice drills (interactive Word-Order Tile Builder)."
         },
         {
           "num": 10,
@@ -159,8 +159,8 @@
             "How verbs conjugate inside statements & questions for the 3 core speakers: ich, du, Sie",
             "Exact endings: ich -> -e (`Ich wohne`), du -> -st (`Woher kommst du?`), Sie -> -en (`Wie heißen Sie?`)"
           ],
-          "key_rule": "Match the verb ending strictly to the subject: `ich -e`, `du -st`, `Sie -en`.",
-          "practice_target": "Complete all 5 verb-ending blanks in Worksheet L10 (`sprech_, komm_, wohn_, heiß_`)."
+          "key_rule": "Match the verb ending strictly to the subject: ich -e, du -st, Sie -en.",
+          "practice_target": "Complete all 5 L10 Micro-Practice drills (verb-ending cloze & sentence check)."
         },
         {
           "num": 11,
@@ -172,8 +172,8 @@
             "Gender agreement: replacing nouns (`Martina -> Sie`, `Herr Schmidt -> Sie`, `Familie -> Wir`)",
             "Distinguishing singular 'sie' (she), plural 'sie' (they), and formal 'Sie' (you)"
           ],
-          "key_rule": "Pronouns replace `🟢 das Nomen (die Nomen)` by grammatical gender (`der->er`, `die->sie`, `das->es`). Capitalize formal `Sie`!",
-          "practice_target": "Complete Worksheet L11 pronoun substitutions + read sentences aloud."
+          "key_rule": "Pronouns replace nouns cleanly (Preview: masc -> er, fem -> sie, neut -> es; full der/die/das rules unlock in Module 3 L19!). Capitalize formal 'Sie'!",
+          "practice_target": "Complete all 5 L11 Micro-Practice drills (pronoun swap MCQs & Sie vs sie check)."
         },
         {
           "num": 12,
@@ -184,8 +184,8 @@
             "Full 'sein' table (bin, bist, ist, sind, seid, sind) for identity, age, job, marital status",
             "Full 'haben' table (habe, hast, hat, haben, habt, haben) for possessions & family (`Wir haben zwei Kinder`)"
           ],
-          "key_rule": "Drill `bin/bist/ist/sind/seid` and `habe/hast/hat/haben/habt` until automatic (`Seid ihr verheiratet?`).",
-          "practice_target": "Pass 10/10 rapid haben/sein conjugations + Worksheet L12."
+          "key_rule": "Drill bin/bist/ist/sind/seid and habe/hast/hat/haben/habt until automatic ('Seid ihr verheiratet?').",
+          "practice_target": "Complete all 5 L12 Micro-Practice drills (rapid haben/sein cloze & Audio Dictation)."
         },
         {
           "num": 13,
@@ -196,8 +196,8 @@
             "Infinitive structure = Verb Stem + -en/-n (`wohn-en`, `lern-en`, `studier-en`)",
             "Two verb classes taught: Regular (`wohnen, machen, spielen, studieren`) vs Irregular (`essen, schlafen, nehmen, treffen`)"
           ],
-          "key_rule": "`🟢 das Verb (die Verben)`: Spot regular vs vowel-changing irregular verbs early so conjugation rules stay predictable.",
-          "practice_target": "Sort the 8 L13 verbs (`wohnen, essen, machen, schlafen, spielen, nehmen, studieren, treffen`)."
+          "key_rule": "Spot regular vs vowel-changing irregular verbs early so conjugation rules stay predictable.",
+          "practice_target": "Complete all 5 L13 Micro-Practice drills (classify the 8 L13 verbs & predict stems)."
         },
         {
           "num": 14,
@@ -208,8 +208,8 @@
             "Standard endings E-ST-T-EN-T-EN (`spielen`: ich spiele, du spielst, er spielt, wir spielen, ihr spielt, sie/Sie spielen)",
             "Special -t / -d stem rule (`warten`: extra -e- -> `du wartest`, `er wartet`, `ihr wartet`)"
           ],
-          "key_rule": "Stems ending in `-t` or `-d` (`warten, arbeiten, finden`) insert `-e-` before `-st` and `-t`!",
-          "practice_target": "Conjugate spielen and warten across all persons (Worksheet L14)."
+          "key_rule": "Stems ending in -t or -d (warten, arbeiten, finden) insert -e- before -st and -t (du wartest, er wartet).",
+          "practice_target": "Complete all 5 L14 Micro-Practice drills (spielen vs warten conjugation grid)."
         },
         {
           "num": 15,
@@ -221,8 +221,8 @@
             "a -> ä vowel shift: `fahren` (`du fährst, er/sie/es fährt`)",
             "ich, wir, ihr, sie/Sie NEVER take the stem vowel shift!"
           ],
-          "key_rule": "Vowel changes (`e->i`, `e->ie`, `a->ä`) happen ONLY in `du` and `er/sie/es` (`ihr lest`, `ihr fahrt` stay regular!).",
-          "practice_target": "Conjugate lesen & fahren completely (Worksheet L15) + pass Module 2 checkpoint."
+          "key_rule": "Vowel changes (e->i, e->ie, a->ä) happen ONLY in du and er/sie/es (ihr lest, ihr fahrt stay regular!).",
+          "practice_target": "Complete all 5 L15 Micro-Practice drills (lesen/fahren stem shifts & M2 Checkpoint)."
         }
       ]
     },
@@ -246,8 +246,8 @@
             "Hundreds & thousands (`351 = dreihunderteinundfünfzig`, `1520 = tausendfünfhundertzwanzig`, `37854`, `100000`)",
             "Reading 4-digit historical/birth years in hundreds (`1997 = neunzehnhundertsiebenundneunzig`)"
           ],
-          "key_rule": "Read hundreds before the flipped tens (`783 = siebenhundertdreiundachtzig`). Years 1100–1999 split into hundreds!",
-          "practice_target": "Write & say your birth year and 5 large numbers (Worksheet L16)."
+          "key_rule": "Read hundreds before flipped tens ('783 = siebenhundertdreiundachtzig'). Years 1100–1999 split into hundreds!",
+          "practice_target": "Complete all 5 L16 Micro-Practice drills (large-number Audio Dictation & birth-year listening)."
         },
         {
           "num": 17,
@@ -258,8 +258,8 @@
             "Core A1 opposite pairs from L17: `lang – kurz`, `richtig – falsch`, `schwer – leicht`, `langsam – schnell`, `hell – dunkel`",
             "Everyday pairs: `groß – klein`, `neu – alt`, `teuer – billig`, `warm – kalt`"
           ],
-          "key_rule": "`🟢 das Adjektiv (die Adjektive)`: Predicate adjectives after `sein` never change ending (`Die Tasche ist braun`).",
-          "practice_target": "Test all 5 opposite pairs in Worksheet L17 + shadow key adjectives in Tab 3."
+          "key_rule": "Adjectives after 'sein' NEVER change ending ('Die Tasche ist braun', 'Das Buch ist schwer').",
+          "practice_target": "Complete all 5 L17 Micro-Practice drills (5 L17 opposite pairs & Audio Dictation)."
         },
         {
           "num": 18,
@@ -270,8 +270,8 @@
             "Answering 'Wer ist das?': `Das ist Petra. Sie kommt aus Polen. Sie wohnt in Breslau.`",
             "3rd-person details: `Sie ist 25 Jahre alt. Sie ist Kellnerin (von Beruf).`"
           ],
-          "key_rule": "Combine `er/sie/es` + regular/irregular verbs + professions (`🔵 der Kellner / 🔴 die Kellnerin`).",
-          "practice_target": "Write & speak a 5-sentence intro about a friend or family member (Worksheet L18)."
+          "key_rule": "Combine er/sie/es + regular/irregular verbs + professions ('Sie ist Kellnerin von Beruf'). Articles start next in L19!",
+          "practice_target": "Complete all 5 L18 Micro-Practice drills (3rd-person profile & M3 prep)."
         },
         {
           "num": 19,
@@ -371,7 +371,7 @@
             "Building a full family tree (`🔵 der Familienbaum`) with `mein/meine`"
           ],
           "key_rule": "Use `-e` for feminine AND plural family words (`meine Mutter`, `meine Großeltern`, `mein Vater`, `mein Bruder`).",
-          "practice_target": "Draw & speak your own 6-sentence family tree in Tab 4 (60s Selbstgespräch)."
+          "practice_target": "Complete the interactive L25 Micro-Practice inside this card (plus optional Worksheet PDF)."
         }
       ]
     },

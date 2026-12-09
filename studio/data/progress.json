@@ -1,17 +1,19 @@
 {
-    "reps":  {
-                 "ch-ich-ach:ich":  2
-             },
-    "videos_watched":  {
-                           "L16":  false
-                       },
-    "daily_checklist":  {
-                            "2026-12-09":  {
-                                               "anki":  false
-                                           }
-                        },
     "checked_lessons":  [
 
                         ],
-    "updated_at":  "2026-12-09T17:11:42"
+    "lesson_practices":  {
+
+                         },
+    "videos_watched":  {
+
+                       },
+    "dictation_correct":  0,
+    "reps":  {
+
+             },
+    "daily_checklist":  {
+
+                        },
+    "updated_at":  "2026-12-09T17:48:51"
 }

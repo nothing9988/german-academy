@@ -88,10 +88,21 @@ function Save-SnapshotAndSyncState($progressObj) {
             }
         }
         $dictSolved = if ($null -ne $progressObj.dictation_correct) { [int]$progressObj.dictation_correct } else { 0 }
+        $pracDone = 0
+        $pracEx = 0
+        if ($progressObj.lesson_practices) {
+            foreach ($prop in $progressObj.lesson_practices.PSObject.Properties) {
+                $val = $prop.Value
+                if ($val -and $val.completed -eq $true) { $pracDone++ }
+                if ($val -and $val.solved) {
+                    $pracEx += @($val.solved.PSObject.Properties).Count
+                }
+            }
+        }
         $stLines = [System.IO.File]::ReadAllLines($statePath, [System.Text.Encoding]::UTF8)
         for ($j = 0; $j -lt $stLines.Length; $j++) {
             if ($stLines[$j] -match '^\-\s+\*\*studio_practice_progress:\*\*') {
-                $stLines[$j] = "- **studio_practice_progress:** ``Spoken 5/5: $spoken5 cards | Dictations solved: $dictSolved``"
+                $stLines[$j] = "- **studio_practice_progress:** ``Spoken 5/5: $spoken5 cards | Dictations solved: $dictSolved | Micro-practices: $pracDone/66 lessons ($pracEx exercises)``"
             }
         }
         [System.IO.File]::WriteAllLines($statePath, $stLines, [System.Text.UTF8Encoding]::new($false))
