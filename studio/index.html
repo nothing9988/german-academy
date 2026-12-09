@@ -2409,6 +2409,34 @@
       }
     }
 
+    async function toggleModuleLessons(lessonNums, done) {
+      if (IS_LOCAL) {
+        try {
+          const res = await fetch('./api/toggle-lessons', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ lessons: lessonNums, done })
+          });
+          if (res.ok) {
+            const tRes = await fetch('./api/today');
+            TODAY = await tRes.json();
+            renderStatsBar();
+            renderCourseMap();
+            renderVideosAndPlaylist();
+            return;
+          }
+        } catch {}
+      }
+      const set = new Set(TODAY.checked_lessons || []);
+      lessonNums.forEach(n => { if (done) set.add(n); else set.delete(n); });
+      TODAY.checked_lessons = [...set].sort((a, b) => a - b);
+      PROGRESS.checked_lessons = TODAY.checked_lessons;
+      recomputeStaticToday();
+      await saveProgress();
+      renderCourseMap();
+      renderVideosAndPlaylist();
+    }
+
     function renderModuleDetail(modNum) {
       if (!COURSE_MAP) return;
       const idx = COURSE_MAP.modules.findIndex((m, i) => (m.number || (i + 1)) === modNum);
@@ -2416,6 +2444,7 @@
       const mod = COURSE_MAP.modules[idx];
       const checked = new Set(TODAY?.checked_lessons || []);
       const doneInMod = mod.lessons.filter(l => checked.has(l.num)).length;
+      const allDone = doneInMod === mod.lessons.length;
       const cleanName = mod.name.replace(/^A1\s*·\s*Module\s*\d+:\s*/i, '');
       const prevMod = idx > 0 ? (COURSE_MAP.modules[idx - 1].number || idx) : null;
       const nextMod = idx < COURSE_MAP.modules.length - 1 ? (COURSE_MAP.modules[idx + 1].number || (idx + 2)) : null;
@@ -2425,13 +2454,14 @@
       body.innerHTML = `
         <div class="module-hero-card">
           <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;">
-            <span class="cube-mod-num ${doneInMod === mod.lessons.length ? 'done' : ''}">A1 · Module ${modNum}</span>
-            <span class="tag ${doneInMod === mod.lessons.length ? 'done' : ''}">${doneInMod} / ${mod.lessons.length} Lessons Done</span>
+            <span class="cube-mod-num ${allDone ? 'done' : ''}">A1 · Module ${modNum}</span>
+            <span class="tag ${allDone ? 'done' : ''}">${doneInMod} / ${mod.lessons.length} Lessons Done</span>
           </div>
           <h2>${cleanName}</h2>
           <p class="group-rule" style="margin-bottom:14px;">${mod.goal}</p>
           <div class="actions">
-            ${mod.shadowing_video ? `<a class="btn primary" href="${mod.shadowing_video.url}" target="_blank" rel="noopener">🎧 Shadowing Video: ${mod.shadowing_video.title}</a>` : ''}
+            <button type="button" id="toggleWholeModuleBtn" class="btn ${allDone ? 'green' : 'primary'}">${allDone ? '✓ Module Completed (Click to Unmark)' : '✓ Mark Entire Module Completed'}</button>
+            ${mod.shadowing_video ? `<a class="btn" href="${mod.shadowing_video.url}" target="_blank" rel="noopener">🎧 Shadowing Video: ${mod.shadowing_video.title}</a>` : ''}
             ${mod.extra_video ? `<a class="btn" href="${mod.extra_video.url}" target="_blank" rel="noopener">📺 Extra Guide: ${mod.extra_video.title}</a>` : ''}
             <button type="button" class="btn" onclick="openPracticeTab('bootcamp')">🛠️ Practice in Lab</button>
           </div>
@@ -2442,6 +2472,10 @@
           ${nextMod ? `<button class="btn primary" onclick="openModule(${nextMod})">Next: Module ${nextMod} →</button>` : `<button class="btn primary" onclick="openTrackOverview('A2')">Explore A2 Bridge →</button>`}
         </div>
       `;
+
+      document.getElementById('toggleWholeModuleBtn').onclick = () => {
+        toggleModuleLessons(mod.lessons.map(l => l.num), !allDone);
+      };
 
       const grid = document.getElementById('singleModuleLessons');
       mod.lessons.forEach(l => {

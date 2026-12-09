@@ -20,6 +20,7 @@ Read:
 - [ROADMAP.md](../../../ROADMAP.md)
 - [MISTAKE_LEDGER.md](../../../MISTAKE_LEDGER.md)
 - [SYLLABUS_A1_A2.md](../../../SYLLABUS_A1_A2.md)
+- [studio/data/progress.json](../../../studio/data/progress.json) (live spoken `5/5` reps, dictation counts, daily checklist, and checked lessons)
 - The most recent `YYYY-MM-DD.md` file inside `daily_logs/` (if one exists).
 
 ## Step 3: Evaluate Calendar Window, Missed Days & Pace Velocity

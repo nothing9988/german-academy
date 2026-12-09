@@ -71,26 +71,57 @@ function Read-BodyText($request) {
     try { return $reader.ReadToEnd() } finally { $reader.Close() }
 }
 
-function Toggle-SyllabusLesson([int]$lessonNum, [bool]$done) {
+function Save-SnapshotAndSyncState($progressObj) {
+    $snapshotPath = Join-Path $studioRoot "data\today_snapshot.json"
+    $statePath = Join-Path $workspaceRoot "STATE.md"
+    $todayPayload = Get-TodayPayload
+    try {
+        $snapJson = $todayPayload | ConvertTo-Json -Depth 8
+        [System.IO.File]::WriteAllText($snapshotPath, $snapJson, [System.Text.UTF8Encoding]::new($false))
+    } catch {}
+
+    if ($progressObj -and (Test-Path $statePath)) {
+        $spoken5 = 0
+        if ($progressObj.reps) {
+            foreach ($prop in $progressObj.reps.PSObject.Properties) {
+                if ([int]$prop.Value -ge 5) { $spoken5++ }
+            }
+        }
+        $dictSolved = if ($null -ne $progressObj.dictation_correct) { [int]$progressObj.dictation_correct } else { 0 }
+        $stLines = [System.IO.File]::ReadAllLines($statePath, [System.Text.Encoding]::UTF8)
+        for ($j = 0; $j -lt $stLines.Length; $j++) {
+            if ($stLines[$j] -match '^\-\s+\*\*studio_practice_progress:\*\*') {
+                $stLines[$j] = "- **studio_practice_progress:** ``Spoken 5/5: $spoken5 cards | Dictations solved: $dictSolved``"
+            }
+        }
+        [System.IO.File]::WriteAllLines($statePath, $stLines, [System.Text.UTF8Encoding]::new($false))
+    }
+}
+
+function Toggle-SyllabusLessons([int[]]$lessonNums, [bool]$done) {
     $sylPath = Join-Path $workspaceRoot "SYLLABUS_A1_A2.md"
     $statePath = Join-Path $workspaceRoot "STATE.md"
     if (-not (Test-Path $sylPath)) { return @{ ok = $false; error = "SYLLABUS_A1_A2.md missing" } }
 
+    $targetSet = New-Object System.Collections.Generic.HashSet[int]
+    foreach ($ln in $lessonNums) { [void]$targetSet.Add($ln) }
+
     $lines = [System.IO.File]::ReadAllLines($sylPath, [System.Text.Encoding]::UTF8)
-    $targetTag = "**L{0:D2}:**" -f $lessonNum
-    $found = $false
+    $updatedCount = 0
     $doneCount1To65 = 0
+    $checkedAll = @()
     $nextLessonTitle = "All A1 Playlist Lessons Completed!"
 
     for ($i = 0; $i -lt $lines.Length; $i++) {
         if ($lines[$i] -match '^\-\s+\[(x| )\]\s+\*\*L(\d+)(?:\s*\([^)]*\))?:\*\*\s+(.*)$') {
             $num = [int]$matches[2]
-            if ($num -eq $lessonNum) {
+            if ($targetSet.Contains($num)) {
                 $mark = if ($done) { "x" } else { " " }
                 $lines[$i] = $lines[$i] -replace '^\-\s+\[(x| )\]', "- [$mark]"
-                $found = $true
+                $updatedCount++
             }
             $isCheckedNow = ($lines[$i] -match '^\-\s+\[x\]')
+            if ($isCheckedNow) { $checkedAll += $num }
             if ($num -ge 1 -and $num -le 65) {
                 if ($isCheckedNow) { $doneCount1To65++ }
                 elseif ($nextLessonTitle -eq "All A1 Playlist Lessons Completed!") {
@@ -102,7 +133,7 @@ function Toggle-SyllabusLesson([int]$lessonNum, [bool]$done) {
         }
     }
 
-    if ($found) {
+    if ($updatedCount -gt 0) {
         [System.IO.File]::WriteAllLines($sylPath, $lines, [System.Text.UTF8Encoding]::new($false))
         if (Test-Path $statePath) {
             $stLines = [System.IO.File]::ReadAllLines($statePath, [System.Text.Encoding]::UTF8)
@@ -115,8 +146,17 @@ function Toggle-SyllabusLesson([int]$lessonNum, [bool]$done) {
             }
             [System.IO.File]::WriteAllLines($statePath, $stLines, [System.Text.UTF8Encoding]::new($false))
         }
+        $progObj = $null
+        if (Test-Path $progressFile) {
+            try { $progObj = Get-Content $progressFile -Raw -Encoding UTF8 | ConvertFrom-Json } catch {}
+        }
+        if (-not $progObj) { $progObj = [PSCustomObject]@{ reps = @{}; videos_watched = @{}; dictation_correct = 0; daily_checklist = @{} } }
+        $progObj | Add-Member -NotePropertyName "checked_lessons" -NotePropertyValue @($checkedAll) -Force
+        $progObj | Add-Member -NotePropertyName "updated_at" -NotePropertyValue (Get-Date -Format "yyyy-MM-ddTHH:mm:ss") -Force
+        [System.IO.File]::WriteAllText($progressFile, ($progObj | ConvertTo-Json -Depth 8), [System.Text.UTF8Encoding]::new($false))
+        Save-SnapshotAndSyncState $progObj
     }
-    return @{ ok = $found; lesson = $lessonNum; done = $done; progress = "$doneCount1To65 / 65" }
+    return @{ ok = ($updatedCount -gt 0); lessons = $lessonNums; done = $done; progress = "$doneCount1To65 / 65" }
 }
 
 function Get-TodayPayload {
@@ -215,7 +255,16 @@ try {
             if ($rawPath -eq "/api/toggle-lesson" -and $req.HttpMethod -eq "POST") {
                 $body = Read-BodyText $req
                 $payload = $body | ConvertFrom-Json
-                $resObj = Toggle-SyllabusLesson ([int]$payload.lesson) ([bool]$payload.done)
+                $resObj = Toggle-SyllabusLessons @([int]$payload.lesson) ([bool]$payload.done)
+                Send-Json $res $resObj
+                continue
+            }
+
+            if ($rawPath -eq "/api/toggle-lessons" -and $req.HttpMethod -eq "POST") {
+                $body = Read-BodyText $req
+                $payload = $body | ConvertFrom-Json
+                $nums = @($payload.lessons | ForEach-Object { [int]$_ })
+                $resObj = Toggle-SyllabusLessons $nums ([bool]$payload.done)
                 Send-Json $res $resObj
                 continue
             }
@@ -236,6 +285,7 @@ try {
                     $parsed | Add-Member -NotePropertyName "updated_at" -NotePropertyValue (Get-Date -Format "yyyy-MM-ddTHH:mm:ss") -Force
                     $outJson = $parsed | ConvertTo-Json -Depth 8
                     [System.IO.File]::WriteAllText($progressFile, $outJson, [System.Text.UTF8Encoding]::new($false))
+                    Save-SnapshotAndSyncState $parsed
                     Send-Json $res @{ ok = $true; updated_at = $parsed.updated_at }
                     continue
                 }

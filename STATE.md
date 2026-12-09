@@ -13,6 +13,7 @@
 - **anki_a2_words:** `0 / 650`
 - **a2_promotion_gate:** `[ ] Syllabus 100% | [ ] Mock 1 (>=80%) | [ ] Mock 2 (>=80%) | [ ] Mistakes Cleared`
 - **active_3_strike_alerts:** `[SPELLING_UMLAUT] (3/3 — Clearance Drill Active)`
+- **studio_practice_progress:** `Spoken 5/5: 0 cards | Dictations solved: 0`
 
 ---
 

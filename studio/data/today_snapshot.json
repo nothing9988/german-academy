@@ -1,17 +1,18 @@
 {
     "state":  {
-                  "anki_a2_words":  "0 / 650",
-                  "anki_a1_words":  "0 / 650",
-                  "nicos_weg_a1_progress":  "0 / 76",
-                  "pace_status":  "ON_TRACK (0-\u003eA1 Reset)",
-                  "last_verified_date":  "2026-12-09",
-                  "active_3_strike_alerts":  "[SPELLING_UMLAUT] (3/3 — Clearance Drill Active)",
+                  "a2_promotion_gate":  "[ ] Syllabus 100% | [ ] Mock 1 (\u003e=80%) | [ ] Mock 2 (\u003e=80%) | [ ] Mistakes Cleared",
                   "nicos_weg_a2_progress":  "0 / 76",
-                  "playlist_a1_progress":  "0 / 65",
                   "study_streak_days":  "0",
-                  "current_level":  "A1 (Fresh 0 -\u003e A1 Foundation)",
+                  "anki_a1_words":  "0 / 650",
                   "current_mode":  "A1_FOUNDATION",
-                  "a2_promotion_gate":  "[ ] Syllabus 100% | [ ] Mock 1 (\u003e=80%) | [ ] Mock 2 (\u003e=80%) | [ ] Mistakes Cleared"
+                  "playlist_a1_progress":  "0 / 65",
+                  "last_verified_date":  "2026-12-09",
+                  "anki_a2_words":  "0 / 650",
+                  "current_level":  "A1 (Fresh 0 -\u003e A1 Foundation)",
+                  "studio_practice_progress":  "Spoken 5/5: 0 cards | Dictations solved: 0",
+                  "active_3_strike_alerts":  "[SPELLING_UMLAUT] (3/3 — Clearance Drill Active)",
+                  "nicos_weg_a1_progress":  "0 / 76",
+                  "pace_status":  "ON_TRACK (0-\u003eA1 Reset)"
               },
     "next_lessons":  [
                          {
@@ -31,7 +32,7 @@
                          }
                      ],
     "latest_log":  "2026-12-09.md",
-    "media_available":  false,
+    "media_available":  true,
     "chunks":  [
                    {
                        "english":  "All good! / Got it! / Sounds good!",
