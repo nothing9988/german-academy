@@ -1765,25 +1765,110 @@
       gap: 8px;
       margin-top: 10px;
     }
-    .diag-audio-btn {
-      text-align: left;
+    .diag-audio-card {
       background: #f8fafc;
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 8px 11px;
+      padding: 6px 8px;
       min-height: 44px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .diag-audio-card:hover { border-color: var(--emerald); background: #f0fdf4; }
+    .diag-audio-card.speaking { border-color: var(--emerald); background: #dcfce7; }
+    .diag-audio-play {
+      flex: 1 1 auto;
+      min-width: 0;
+      text-align: left;
+      background: transparent;
+      border: none;
+      padding: 2px 4px;
       cursor: pointer;
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 8px;
       font-family: inherit;
-      transition: border-color 0.15s ease, background-color 0.15s ease;
     }
-    .diag-audio-btn:hover { border-color: var(--emerald); background: #f0fdf4; }
-    .diag-audio-btn.speaking { border-color: var(--emerald); background: #dcfce7; }
     .diag-audio-de { font-size: 0.83rem; font-weight: 700; color: #0f172a; display: block; }
     .diag-audio-say { font-size: 0.74rem; font-weight: 600; color: #047857; display: block; margin-top: 2px; }
+    .save-star-btn, .save-star-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      border: 1px solid var(--border-strong);
+      background: #ffffff;
+      color: var(--muted);
+      border-radius: 8px;
+      font-family: inherit;
+      font-weight: 700;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+    }
+    .save-star-btn { padding: 6px 11px; min-height: 36px; font-size: 0.78rem; }
+    .save-star-icon { width: 30px; height: 30px; flex-shrink: 0; font-size: 0.9rem; padding: 0; }
+    .save-star-btn:hover, .save-star-icon:hover { border-color: #d97706; color: #b45309; background: #fffbeb; }
+    .save-star-btn.saved, .save-star-icon.saved {
+      border-color: #f59e0b;
+      background: #fef3c7;
+      color: #92400e;
+    }
+    .mini-save-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3px 7px;
+      min-height: 28px;
+      border-radius: 7px;
+      background: #ffffff;
+      border: 1px solid var(--border-strong);
+      color: var(--muted);
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+    }
+    .mini-save-btn:hover { border-color: #d97706; color: #b45309; background: #fffbeb; }
+    .mini-save-btn.saved { border-color: #f59e0b; background: #fef3c7; color: #92400e; }
+    .saved-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+    .saved-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: var(--shadow-sm);
+    }
+    .saved-card.struggle { border-left: 4px solid #f59e0b; }
+    .saved-card.mastered { border-left: 4px solid var(--emerald); background: #fcfffd; }
+    .saved-note-input {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 10px;
+      font-size: 0.81rem;
+      font-family: inherit;
+      background: #f8fafc;
+      color: var(--text);
+    }
+    .sync-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-top: 24px;
+    }
     .exam-street-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -1942,6 +2027,7 @@
         <button class="nav-link-btn active" data-view="home" onclick="goToView('home')">Home</button>
         <button class="nav-link-btn" data-view="levels" onclick="goToView('levels')">Curriculum</button>
         <button class="nav-link-btn" data-view="practice" onclick="goToView('practice')">Practice Lab</button>
+        <button class="nav-link-btn tabular" data-view="saved" onclick="goToView('saved')">Saved (<span id="navSavedCount">0</span>)</button>
       </div>
 
       <div class="controls">
@@ -2368,6 +2454,15 @@
         <div id="buchGrid" class="cards-grid"></div>
       </div>
     </section>
+    </section>
+
+    <!-- SCREEN 7: SAVED SENTENCES, STRUGGLED FOCUS DECK & PROFILE SYNC -->
+    <section id="view-saved" class="page-view">
+      <div class="top-crumb-bar">
+        <button type="button" class="btn" onclick="goToView('levels')">← Back to Curriculum</button>
+        <span class="crumb-trail">Home / Saved &amp; Focus Deck</span>
+      </div>
+      <div id="savedDeckBody"></div>
     </section>
   </main>
 
@@ -2814,12 +2909,511 @@
       return el;
     }
 
+    let SAVED_FILTER = 'all';
+    let SAVED_SEARCH = '';
+    let savedNoteTimer = null;
+
+    function normPhraseKey(de) {
+      return String(de || '').replace(/[🔵🔴🟢🟡]/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
+    }
+
+    function findModForLesson(lessonNum) {
+      if (!COURSE_MAP?.modules) return 1;
+      const idx = COURSE_MAP.modules.findIndex(m => (m.lessons || []).some(l => l.num === lessonNum));
+      return idx >= 0 ? (COURSE_MAP.modules[idx].number || (idx + 1)) : 1;
+    }
+
+    function isPhraseSaved(de) {
+      const k = normPhraseKey(de);
+      if (!k) return false;
+      return (PROGRESS.saved_phrases || []).some(p => normPhraseKey(p.de) === k);
+    }
+
+    function syncAllSaveButtons() {
+      document.querySelectorAll('[data-save-key]').forEach(btn => {
+        const saved = isPhraseSaved(btn.dataset.saveKey);
+        const variant = btn.dataset.saveVariant || 'btn';
+        btn.classList.toggle('saved', saved);
+        btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+        if (variant === 'icon' || variant === 'mini') {
+          btn.textContent = saved ? '★' : '☆';
+          btn.title = saved ? 'Saved in Focus Deck (click to remove)' : 'Save to Focus Deck';
+        } else {
+          const defLabel = btn.dataset.labelDefault || 'Save';
+          btn.textContent = saved ? '★ Saved' : `☆ ${defLabel}`;
+          btn.title = saved ? 'Saved in Focus Deck (click to remove)' : 'Save sentence to Focus Deck';
+        }
+      });
+    }
+
+    async function toggleSavePhrase(item) {
+      const cleanDe = String(item?.de || '').replace(/[🔵🔴🟢🟡]/g, '').replace(/\s+/g, ' ').trim();
+      if (!cleanDe) return;
+      if (!Array.isArray(PROGRESS.saved_phrases)) PROGRESS.saved_phrases = [];
+      const key = normPhraseKey(cleanDe);
+      const existingIdx = PROGRESS.saved_phrases.findIndex(p => normPhraseKey(p.de) === key);
+      if (existingIdx >= 0) {
+        PROGRESS.saved_phrases.splice(existingIdx, 1);
+      } else {
+        PROGRESS.saved_phrases.unshift({
+          id: 'sp-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6),
+          de: cleanDe,
+          say: (item.say || germanSayIt(cleanDe) || '').trim(),
+          en: String(item.en || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim(),
+          source: String(item.source || '').trim(),
+          modNum: item.modNum || null,
+          lessonNum: item.lessonNum || null,
+          status: 'struggle',
+          note: '',
+          savedAt: TODAY?.server_date || new Date().toISOString().slice(0, 10)
+        });
+      }
+      syncAllSaveButtons();
+      renderStatsBar();
+      if (document.getElementById('view-saved')?.classList.contains('active')) renderSavedView();
+      await saveProgress();
+    }
+
+    function createSaveButton(item, variant = 'btn', defaultLabel = 'Save') {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = variant === 'icon' ? 'save-star-icon' : (variant === 'mini' ? 'mini-save-btn' : 'save-star-btn');
+      b.dataset.saveKey = String(item?.de || '').replace(/[🔵🔴🟢🟡]/g, '').replace(/\s+/g, ' ').trim();
+      b.dataset.saveVariant = variant;
+      b.dataset.labelDefault = defaultLabel;
+      const saved = isPhraseSaved(b.dataset.saveKey);
+      b.classList.toggle('saved', saved);
+      b.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      b.setAttribute('aria-label', `${saved ? 'Remove' : 'Save'} "${b.dataset.saveKey}" in Focus Deck`);
+      b.title = saved ? 'Saved in Focus Deck (click to remove)' : 'Save to Focus Deck';
+      b.textContent = (variant === 'icon' || variant === 'mini')
+        ? (saved ? '★' : '☆')
+        : (saved ? '★ Saved' : `☆ ${defaultLabel}`);
+      b.onclick = (e) => {
+        e.stopPropagation();
+        toggleSavePhrase(item);
+      };
+      return b;
+    }
+
+    async function updateSavedPhraseStatus(id, nextStatus) {
+      const list = PROGRESS.saved_phrases || [];
+      const hit = list.find(p => p.id === id);
+      if (!hit) return;
+      hit.status = nextStatus;
+      await saveProgress();
+      renderStatsBar();
+      renderSavedView();
+    }
+
+    function updateSavedPhraseNote(id, text, immediate = false) {
+      const list = PROGRESS.saved_phrases || [];
+      const hit = list.find(p => p.id === id);
+      if (!hit) return;
+      hit.note = text;
+      try { localStorage.setItem(LS_KEY, JSON.stringify(PROGRESS)); } catch {}
+      clearTimeout(savedNoteTimer);
+      if (immediate) {
+        saveProgress();
+      } else {
+        savedNoteTimer = setTimeout(() => { saveProgress(); }, 180);
+      }
+    }
+
+    async function deleteSavedPhrase(id) {
+      PROGRESS.saved_phrases = (PROGRESS.saved_phrases || []).filter(p => p.id !== id);
+      await saveProgress();
+      syncAllSaveButtons();
+      renderStatsBar();
+      renderSavedView();
+    }
+
+    function formatAnkiGermanHtml(text) {
+      return escHtml(text).replace(/\b(der|die|das)\s+([A-ZÄÖÜ])/g, (_, art, ch) => {
+        const lower = art.toLowerCase();
+        const col = lower === 'der' ? '#1E88E5' : (lower === 'die' ? '#E53935' : '#43A047');
+        return `<span style="color:${col};font-weight:700">${art}</span> ${ch}`;
+      });
+    }
+
+    function exportSavedAnkiTsv() {
+      const items = PROGRESS.saved_phrases || [];
+      if (!items.length) return;
+      const lines = items.map(p => {
+        const cleanCell = (v) => String(v || '').replace(/[\t\r\n]+/g, ' ').trim();
+        const front = formatAnkiGermanHtml(cleanCell(p.de));
+        const parts = [];
+        if (p.en) parts.push(`<b>${escHtml(cleanCell(p.en))}</b>`);
+        if (p.say) parts.push(`<br><i>Say: ${escHtml(cleanCell(p.say))}</i>`);
+        if (p.source) parts.push(`<br><small>Source: ${escHtml(cleanCell(p.source))}</small>`);
+        if (p.note) parts.push(`<br><small>Note: ${escHtml(cleanCell(p.note))}</small>`);
+        const tagState = p.status === 'mastered' ? 'Mastered' : 'Focus';
+        return `${front}\t${parts.join('')}\tGermanAcademy::Saved::${tagState}`;
+      });
+      const blob = new Blob([lines.join('\n') + '\n'], { type: 'text/tab-separated-values;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `anki_focus_deck_${TODAY?.server_date || new Date().toISOString().slice(0, 10)}.tsv`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    }
+
+    function exportFullProfileJson() {
+      const payload = {
+        app: 'GermanAcademyOS',
+        exportedAt: new Date().toISOString(),
+        progress: PROGRESS
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `german_academy_profile_${TODAY?.server_date || new Date().toISOString().slice(0, 10)}.json`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    }
+
+    async function importFullProfileJson(file, statusEl) {
+      if (!file) return;
+      try {
+        const raw = JSON.parse(await file.text());
+        const incoming = raw?.progress && typeof raw.progress === 'object' ? raw.progress : raw;
+        if (!incoming || typeof incoming !== 'object') throw new Error('Invalid JSON');
+        const nextProg = {
+          ...PROGRESS,
+          ...incoming,
+          reps: { ...(PROGRESS.reps || {}), ...(incoming.reps || {}) },
+          videos_watched: { ...(PROGRESS.videos_watched || {}), ...(incoming.videos_watched || {}) },
+          daily_checklist: { ...(PROGRESS.daily_checklist || {}), ...(incoming.daily_checklist || {}) },
+          lesson_practices: { ...(PROGRESS.lesson_practices || {}), ...(incoming.lesson_practices || {}) },
+          story_words: { ...(PROGRESS.story_words || {}), ...(incoming.story_words || {}) },
+          stories_done: { ...(PROGRESS.stories_done || {}), ...(incoming.stories_done || {}) },
+          saved_phrases: Array.isArray(incoming.saved_phrases) ? incoming.saved_phrases : (PROGRESS.saved_phrases || [])
+        };
+        PROGRESS = nextProg;
+        if (Array.isArray(PROGRESS.checked_lessons)) {
+          TODAY.checked_lessons = [...new Set([...(TODAY.checked_lessons || []), ...PROGRESS.checked_lessons])].sort((a, b) => a - b);
+          recomputeStaticToday();
+        }
+        await saveProgress();
+        syncAllSaveButtons();
+        renderStatsBar();
+        renderCourseMap();
+        renderSavedView();
+        if (statusEl) {
+          statusEl.className = 'pq-feedback ok';
+          statusEl.style.display = 'block';
+          statusEl.textContent = `✓ Profile imported (${PROGRESS.saved_phrases.length} saved sentences restored).`;
+        }
+      } catch {
+        if (statusEl) {
+          statusEl.className = 'pq-feedback err';
+          statusEl.style.display = 'block';
+          statusEl.textContent = 'Could not read that JSON file. Choose a file exported from "Export Profile (.json)".';
+        }
+      }
+    }
+
+    function renderSavedView() {
+      const body = document.getElementById('savedDeckBody');
+      if (!body) return;
+      const allItems = Array.isArray(PROGRESS.saved_phrases) ? PROGRESS.saved_phrases : [];
+      const struggleCount = allItems.filter(p => p.status !== 'mastered').length;
+      const masteredCount = allItems.filter(p => p.status === 'mastered').length;
+      const q = SAVED_SEARCH.trim().toLowerCase();
+
+      const visible = allItems.filter(p => {
+        if (SAVED_FILTER === 'struggle' && p.status === 'mastered') return false;
+        if (SAVED_FILTER === 'mastered' && p.status !== 'mastered') return false;
+        if (!q) return true;
+        return [p.de, p.en, p.say, p.source, p.note].some(v => String(v || '').toLowerCase().includes(q));
+      });
+
+      body.innerHTML = '';
+
+      const head = document.createElement('div');
+      head.className = 'section-card';
+      head.style.marginBottom = '18px';
+      head.innerHTML = `
+        <div class="section-head" style="margin-bottom:10px;">
+          <div>
+            <h2>⭐ Saved Sentences &amp; Focus Deck</h2>
+            <p class="sub">Bookmark any German sentence or phrase you struggle with inside lessons, tables, tests, or stories, then drill them here with audio, speaking mirror, notes, and Anki export.</p>
+          </div>
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+            <span class="tag tabular" style="background:#fef3c7;border-color:#fde68a;color:#92400e;">🔥 Needs Focus: ${struggleCount}</span>
+            <span class="tag tabular done">✓ Mastered: ${masteredCount}</span>
+          </div>
+        </div>
+      `;
+
+      const controls = document.createElement('div');
+      controls.style.cssText = 'display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:12px;';
+
+      const filterBar = document.createElement('div');
+      filterBar.style.cssText = 'display:flex;flex-wrap:wrap;gap:6px;';
+      [
+        { key: 'all', label: `All (${allItems.length})` },
+        { key: 'struggle', label: `Needs Focus (${struggleCount})` },
+        { key: 'mastered', label: `Mastered (${masteredCount})` }
+      ].forEach(tab => {
+        const tb = document.createElement('button');
+        tb.type = 'button';
+        tb.className = `btn ${SAVED_FILTER === tab.key ? 'primary' : ''}`;
+        tb.style.cssText = 'padding:6px 12px;min-height:36px;font-size:0.82rem;';
+        tb.textContent = tab.label;
+        tb.onclick = () => { SAVED_FILTER = tab.key; renderSavedView(); };
+        filterBar.appendChild(tb);
+      });
+      controls.appendChild(filterBar);
+
+      const rightTools = document.createElement('div');
+      rightTools.style.cssText = 'display:flex;flex-wrap:wrap;gap:8px;align-items:center;';
+
+      const searchInp = document.createElement('input');
+      searchInp.type = 'search';
+      searchInp.className = 'pq-input';
+      searchInp.style.cssText = 'margin:0;width:220px;max-width:100%;min-height:36px;padding:6px 11px;font-size:0.84rem;';
+      searchInp.placeholder = 'Search saved phrases...';
+      searchInp.id = 'savedSearchInp';
+      searchInp.value = SAVED_SEARCH;
+      searchInp.oninput = () => {
+        const pos = searchInp.selectionStart ?? searchInp.value.length;
+        SAVED_SEARCH = searchInp.value;
+        renderSavedView();
+        const nextInp = document.getElementById('savedSearchInp');
+        if (nextInp) { nextInp.focus(); nextInp.setSelectionRange(pos, pos); }
+      };
+      rightTools.appendChild(searchInp);
+
+      const spMini = document.createElement('div');
+      spMini.className = 'speed-mini';
+      [0.7, 0.85, 1.0].forEach(sp => {
+        const sb = document.createElement('button');
+        sb.type = 'button';
+        sb.textContent = sp.toFixed(2).replace(/\.00$/, '.0') + 'x';
+        if (Math.abs(SPEED - sp) < 0.02) sb.classList.add('active');
+        sb.onclick = () => { SPEED = sp; renderSavedView(); };
+        spMini.appendChild(sb);
+      });
+      rightTools.appendChild(spMini);
+
+      const ankiBtn = document.createElement('button');
+      ankiBtn.type = 'button';
+      ankiBtn.className = 'btn';
+      ankiBtn.disabled = !allItems.length;
+      ankiBtn.textContent = '⬇️ Export Saved Anki (.tsv)';
+      ankiBtn.onclick = exportSavedAnkiTsv;
+      rightTools.appendChild(ankiBtn);
+
+      controls.appendChild(rightTools);
+      head.appendChild(controls);
+      body.appendChild(head);
+
+      if (!visible.length) {
+        const empty = document.createElement('div');
+        empty.className = 'section-card';
+        empty.style.cssText = 'text-align:center;padding:34px 20px;';
+        empty.innerHTML = allItems.length
+          ? `<h3 style="margin-bottom:8px;">No phrases match that filter</h3><p class="sub" style="margin-bottom:14px;">Try switching back to "All" or clearing your search box.</p>`
+          : `<h3 style="margin-bottom:8px;">No saved sentences yet</h3><p class="sub" style="max-width:520px;margin:0 auto 16px;">Open any lesson and click <b>☆ Save</b> on visual cards, phrase tables, examples, practice test sentences, or story lines to build your personal Focus Deck.</p>`;
+        if (!allItems.length) {
+          const goBtn = document.createElement('button');
+          goBtn.type = 'button';
+          goBtn.className = 'btn primary';
+          goBtn.textContent = 'Open Module 1 · L01 →';
+          goBtn.onclick = () => openLesson(1, 1);
+          empty.appendChild(goBtn);
+        }
+        body.appendChild(empty);
+      } else {
+        const grid = document.createElement('div');
+        grid.className = 'saved-grid';
+        visible.forEach(item => {
+          const isMastered = item.status === 'mastered';
+          const card = document.createElement('article');
+          card.className = `saved-card ${isMastered ? 'mastered' : 'struggle'}`;
+
+          const top = document.createElement('div');
+          top.style.cssText = 'display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;';
+          const srcWrap = document.createElement('div');
+          srcWrap.style.cssText = 'display:flex;align-items:center;gap:6px;flex-wrap:wrap;';
+          const srcBadge = document.createElement('span');
+          srcBadge.className = 'pq-badge';
+          srcBadge.textContent = item.source || 'Saved';
+          srcWrap.appendChild(srcBadge);
+          if (item.modNum && item.lessonNum) {
+            const jump = document.createElement('button');
+            jump.type = 'button';
+            jump.className = 'btn quiet';
+            jump.style.cssText = 'padding:3px 8px;min-height:26px;font-size:0.74rem;';
+            jump.textContent = 'Go to Lesson →';
+            jump.onclick = () => openLesson(item.modNum, item.lessonNum);
+            srcWrap.appendChild(jump);
+          } else if (item.modNum) {
+            const jump = document.createElement('button');
+            jump.type = 'button';
+            jump.className = 'btn quiet';
+            jump.style.cssText = 'padding:3px 8px;min-height:26px;font-size:0.74rem;';
+            jump.textContent = 'Go to Story →';
+            jump.onclick = () => openStory(item.modNum);
+            srcWrap.appendChild(jump);
+          }
+          top.appendChild(srcWrap);
+
+          const topRight = document.createElement('div');
+          topRight.style.cssText = 'display:flex;align-items:center;gap:6px;';
+          const stBtn = document.createElement('button');
+          stBtn.type = 'button';
+          stBtn.className = `btn ${isMastered ? 'green' : ''}`;
+          stBtn.style.cssText = 'padding:4px 9px;min-height:28px;font-size:0.75rem;';
+          stBtn.textContent = isMastered ? '✓ Mastered' : '🔥 Needs Focus';
+          stBtn.title = isMastered ? 'Click to move back to Needs Focus' : 'Click to mark Mastered';
+          stBtn.onclick = () => updateSavedPhraseStatus(item.id, isMastered ? 'struggle' : 'mastered');
+          topRight.appendChild(stBtn);
+
+          const delBtn = document.createElement('button');
+          delBtn.type = 'button';
+          delBtn.className = 'btn quiet';
+          delBtn.style.cssText = 'padding:4px 8px;min-height:28px;font-size:0.75rem;';
+          delBtn.setAttribute('aria-label', `Remove ${item.de} from Saved`);
+          delBtn.textContent = '✕';
+          delBtn.onclick = () => deleteSavedPhrase(item.id);
+          topRight.appendChild(delBtn);
+
+          top.appendChild(topRight);
+          card.appendChild(top);
+
+          const mainText = document.createElement('div');
+          mainText.innerHTML = `
+            <div style="font-size:1.06rem;font-weight:800;color:#0f172a;line-height:1.35;">${escHtml(item.de)}</div>
+            <div class="ex-say" style="margin-top:4px;">🗣️ Say: ${escHtml(item.say || germanSayIt(item.de))}</div>
+            ${item.en ? `<div style="font-size:0.86rem;color:var(--text-secondary);margin-top:4px;line-height:1.45;">${escHtml(item.en)}</div>` : ''}
+          `;
+          card.appendChild(mainText);
+
+          const actRow = document.createElement('div');
+          actRow.style.cssText = 'display:flex;flex-wrap:wrap;gap:8px;align-items:center;';
+          const hearBtn = document.createElement('button');
+          hearBtn.type = 'button';
+          hearBtn.className = 'btn primary';
+          hearBtn.style.cssText = 'padding:6px 12px;min-height:34px;font-size:0.8rem;';
+          hearBtn.textContent = '🔊 Hear';
+          hearBtn.onclick = () => playFile(lookupVocabAudio(item.de), SPEED, item.de);
+          actRow.appendChild(hearBtn);
+
+          const spkOut = document.createElement('span');
+          spkOut.style.cssText = 'font-size:0.76rem;color:var(--muted);';
+          if (SpeechRec) {
+            const spkBtn = document.createElement('button');
+            spkBtn.type = 'button';
+            spkBtn.className = 'btn';
+            spkBtn.style.cssText = 'padding:6px 11px;min-height:34px;font-size:0.8rem;';
+            spkBtn.textContent = '🎤 Speak & Check';
+            spkBtn.onclick = () => {
+              if (activeRecognition) { try { activeRecognition.stop(); } catch {} }
+              const rec = new SpeechRec();
+              rec.lang = 'de-DE';
+              rec.interimResults = false;
+              activeRecognition = rec;
+              spkBtn.textContent = '🎙️ Listening...';
+              rec.onresult = (ev) => {
+                const heard = ev.results?.[0]?.[0]?.transcript || '';
+                const sc = scoreGermanMatch(item.de, heard);
+                spkOut.innerHTML = `Heard "${escHtml(heard)}" (${sc.pct}%)`;
+              };
+              rec.onerror = () => { spkOut.textContent = 'Mic unavailable'; };
+              rec.onend = () => { spkBtn.textContent = '🎤 Speak & Check'; };
+              rec.start();
+            };
+            actRow.appendChild(spkBtn);
+          }
+          actRow.appendChild(spkOut);
+          card.appendChild(actRow);
+
+          const noteInp = document.createElement('input');
+          noteInp.type = 'text';
+          noteInp.className = 'saved-note-input';
+          noteInp.placeholder = 'Add personal note / mistake reminder...';
+          noteInp.value = item.note || '';
+          noteInp.setAttribute('aria-label', `Personal note for ${item.de}`);
+          noteInp.oninput = () => updateSavedPhraseNote(item.id, noteInp.value, false);
+          noteInp.onchange = () => updateSavedPhraseNote(item.id, noteInp.value, true);
+          card.appendChild(noteInp);
+
+          grid.appendChild(card);
+        });
+        body.appendChild(grid);
+      }
+
+      // Profile Backup & Cross-Device Account Sync Card
+      const syncCard = document.createElement('div');
+      syncCard.className = 'sync-card';
+      syncCard.innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px;margin-bottom:10px;">
+          <div>
+            <h3 style="font-size:1.05rem;font-weight:800;margin-bottom:4px;">☁️ Profile Backup &amp; Cross-Device Sync</h3>
+            <p class="sub" style="font-size:0.86rem;">
+              <strong>Current Storage:</strong> ${IS_LOCAL
+                ? 'Local German Studio server (saved automatically in <code>studio/data/progress.json</code>).'
+                : 'This browser (<code>localStorage</code>) on your device.'}
+            </p>
+          </div>
+          <span class="tag">${IS_LOCAL ? 'Local JSON + Backup Ready' : 'Browser Storage + Backup Ready'}</span>
+        </div>
+        <p style="font-size:0.84rem;color:var(--text-secondary);line-height:1.55;margin-bottom:14px;">
+          Use <strong>Export Profile (.json)</strong> to back up all solved tests and saved phrases into one file, and <strong>Import Profile (.json)</strong> on any other PC or phone. Want <strong>automatic Google Login</strong> on the live site so everything syncs across devices without importing files? Free Firebase Auth + Firestore ($0 Spark tier) can be added anytime!
+        </p>
+      `;
+
+      const syncActions = document.createElement('div');
+      syncActions.style.cssText = 'display:flex;flex-wrap:wrap;gap:10px;align-items:center;';
+      const expBtn = document.createElement('button');
+      expBtn.type = 'button';
+      expBtn.className = 'btn primary';
+      expBtn.textContent = '⬇️ Export Profile (.json)';
+      expBtn.onclick = exportFullProfileJson;
+      syncActions.appendChild(expBtn);
+
+      const fileInp = document.createElement('input');
+      fileInp.type = 'file';
+      fileInp.accept = '.json,application/json';
+      fileInp.style.display = 'none';
+
+      const impBtn = document.createElement('button');
+      impBtn.type = 'button';
+      impBtn.className = 'btn';
+      impBtn.textContent = '⬆️ Import Profile (.json)';
+      impBtn.onclick = () => fileInp.click();
+      syncActions.appendChild(impBtn);
+      syncActions.appendChild(fileInp);
+
+      const syncFb = document.createElement('div');
+      syncFb.className = 'pq-feedback';
+      syncFb.style.marginTop = '12px';
+      fileInp.onchange = () => {
+        if (fileInp.files?.[0]) importFullProfileJson(fileInp.files[0], syncFb);
+        fileInp.value = '';
+      };
+
+      syncCard.appendChild(syncActions);
+      syncCard.appendChild(syncFb);
+      body.appendChild(syncCard);
+    }
+
     function renderStatsBar() {
       const masteredCount = Object.values(PROGRESS.reps || {}).filter(v => v >= 5).length;
       const inProgress = Object.values(PROGRESS.reps || {}).filter(v => v > 0 && v < 5).length;
       const dictCount = PROGRESS.dictation_correct || 0;
       const st = TODAY?.state || {};
       const dateStr = TODAY?.server_date || st.last_verified_date || '2026-12-09';
+      const navSavedEl = document.getElementById('navSavedCount');
+      if (navSavedEl) navSavedEl.textContent = (PROGRESS.saved_phrases || []).length;
       document.getElementById('headerSub').textContent =
         `${dateStr} · ${st.current_mode || 'A1_FOUNDATION'} · Playlist ${st.playlist_a1_progress || '0 / 65'} · Anki ${st.anki_a1_words || '0 / 650'}`;
       document.getElementById('liveStatsBar').innerHTML = `
@@ -3245,6 +3839,7 @@
 
     function goToView(viewId, updateHash = true) {
       if (viewId !== 'story') stopStoryPlayback();
+      if (viewId === 'saved') renderSavedView();
       document.querySelectorAll('.page-view').forEach(v => v.classList.remove('active'));
       const target = document.getElementById('view-' + viewId);
       if (target) target.classList.add('active');
@@ -3986,35 +4581,56 @@
         if (isSolved) showFb('ok', `✓ Email Passed! Reference Model:<br><span style="white-space:pre-wrap;font-weight:500;">${escHtml(ex.sampleModel)}</span>`);
       }
 
-      // Optional live Speaking Mirror button when mic & target phrase exist
-      if (SpeechRec && primarySpeakTarget) {
+      // Optional live Speaking Mirror + Save Sentence bar
+      if ((SpeechRec && primarySpeakTarget) || (primarySpeakTarget && (ex.type === 'fill_blank' || ex.type === 'dictation' || ex.type === 'word_order' || ex.audioText))) {
         const spkRow = document.createElement('div');
         spkRow.style.cssText = 'display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;';
-        const spkBtn = document.createElement('button');
-        spkBtn.type = 'button';
-        spkBtn.className = 'btn';
-        spkBtn.style.cssText = 'padding:5px 10px;font-size:0.78rem;';
-        spkBtn.textContent = '🎤 Optional: Speak Aloud';
-        const spkOut = document.createElement('span');
-        spkOut.style.cssText = 'font-size:0.78rem;color:var(--muted);';
-        spkBtn.onclick = () => {
-          if (activeRecognition) { try { activeRecognition.stop(); } catch {} }
-          const rec = new SpeechRec();
-          rec.lang = 'de-DE';
-          rec.interimResults = false;
-          activeRecognition = rec;
-          spkBtn.textContent = '🎙️ Listening...';
-          rec.onresult = (ev) => {
-            const heard = ev.results?.[0]?.[0]?.transcript || '';
-            const sc = scoreGermanMatch(primarySpeakTarget, heard);
-            spkOut.innerHTML = `Heard: "${escHtml(heard)}" (${sc.pct}%)`;
+        if (SpeechRec && primarySpeakTarget) {
+          const spkBtn = document.createElement('button');
+          spkBtn.type = 'button';
+          spkBtn.className = 'btn';
+          spkBtn.style.cssText = 'padding:5px 10px;font-size:0.78rem;';
+          spkBtn.textContent = '🎤 Optional: Speak Aloud';
+          const spkOut = document.createElement('span');
+          spkOut.style.cssText = 'font-size:0.78rem;color:var(--muted);';
+          spkBtn.onclick = () => {
+            if (activeRecognition) { try { activeRecognition.stop(); } catch {} }
+            const rec = new SpeechRec();
+            rec.lang = 'de-DE';
+            rec.interimResults = false;
+            activeRecognition = rec;
+            spkBtn.textContent = '🎙️ Listening...';
+            rec.onresult = (ev) => {
+              const heard = ev.results?.[0]?.[0]?.transcript || '';
+              const sc = scoreGermanMatch(primarySpeakTarget, heard);
+              spkOut.innerHTML = `Heard: "${escHtml(heard)}" (${sc.pct}%)`;
+            };
+            rec.onerror = () => { spkOut.textContent = 'Mic unavailable — no worries, audio/typing still completes the lesson!'; };
+            rec.onend = () => { spkBtn.textContent = '🎤 Optional: Speak Aloud'; };
+            rec.start();
           };
-          rec.onerror = () => { spkOut.textContent = 'Mic unavailable — no worries, audio/typing still completes the lesson!'; };
-          rec.onend = () => { spkBtn.textContent = '🎤 Optional: Speak Aloud'; };
-          rec.start();
-        };
-        spkRow.appendChild(spkBtn);
-        spkRow.appendChild(spkOut);
+          spkRow.appendChild(spkBtn);
+          if (primarySpeakTarget) {
+            spkRow.appendChild(createSaveButton({
+              de: primarySpeakTarget,
+              say: germanSayIt(primarySpeakTarget),
+              en: ex.explanation || ex.prompt || '',
+              source: `L${String(lessonNum).padStart(2, '0')} Practice`,
+              modNum: findModForLesson(lessonNum),
+              lessonNum
+            }, 'btn', 'Save Sentence'));
+          }
+          spkRow.appendChild(spkOut);
+        } else if (primarySpeakTarget) {
+          spkRow.appendChild(createSaveButton({
+            de: primarySpeakTarget,
+            say: germanSayIt(primarySpeakTarget),
+            en: ex.explanation || ex.prompt || '',
+            source: `L${String(lessonNum).padStart(2, '0')} Practice`,
+            modNum: findModForLesson(lessonNum),
+            lessonNum
+          }, 'btn', 'Save Sentence'));
+        }
         qCard.appendChild(spkRow);
       }
 
@@ -4473,13 +5089,24 @@
             const aGrid = document.createElement('div');
             aGrid.className = 'diag-audio-grid';
             items.slice(0, 18).forEach(phrase => {
-              const b = document.createElement('button');
-              b.type = 'button';
-              b.className = 'diag-audio-btn';
+              const card = document.createElement('div');
+              card.className = 'diag-audio-card';
+              const playB = document.createElement('button');
+              playB.type = 'button';
+              playB.className = 'diag-audio-play';
               const sayText = germanSayIt(phrase);
-              b.innerHTML = `<div><span class="diag-audio-de">${escHtml(phrase)}</span><span class="diag-audio-say">Say: ${escHtml(sayText)}</span></div><span aria-hidden="true">🔊</span>`;
-              b.onclick = () => speakPhraseChip(phrase, b);
-              aGrid.appendChild(b);
+              playB.innerHTML = `<div><span class="diag-audio-de">${escHtml(phrase)}</span><span class="diag-audio-say">Say: ${escHtml(sayText)}</span></div><span aria-hidden="true">🔊</span>`;
+              playB.onclick = () => speakPhraseChip(phrase, card);
+              card.appendChild(playB);
+              card.appendChild(createSaveButton({
+                de: phrase,
+                say: sayText,
+                en: `${lesson.title} (${guide.diagramTitle || 'Visual Map'})`,
+                source: `L${String(lessonNum).padStart(2, '0')} Visual`,
+                modNum,
+                lessonNum
+              }, 'icon'));
+              aGrid.appendChild(card);
             });
             det.appendChild(aGrid);
             dBox.appendChild(det);
@@ -4522,6 +5149,11 @@
             const tbody = document.createElement('tbody');
             sec.table.rows.forEach(row => {
               const tr = document.createElement('tr');
+              const rowEnText = row
+                .filter((_, oi) => !speakCols[oi])
+                .map(c => String(c || '').replace(/<[^>]+>/g, '').replace(/[🔵🔴🟢🟡]/g, '').replace(/\s+/g, ' ').trim())
+                .filter(Boolean)
+                .join(' · ');
               row.forEach((cell, ci) => {
                 const td = document.createElement('td');
                 const txtDiv = document.createElement('div');
@@ -4539,11 +5171,20 @@
                       btn.innerHTML = `🔊 <span>${escHtml(part)}</span>`;
                       btn.onclick = () => speakPhraseChip(part, btn);
                       chipBar.appendChild(btn);
+                      const sayPart = germanSayIt(part);
                       if (part.length > 1) {
                         const sp = document.createElement('span');
                         sp.className = 'say-pill';
-                        sp.textContent = `Say: ${germanSayIt(part)}`;
+                        sp.textContent = `Say: ${sayPart}`;
                         chipBar.appendChild(sp);
+                        chipBar.appendChild(createSaveButton({
+                          de: part,
+                          say: sayPart,
+                          en: rowEnText,
+                          source: `L${String(lessonNum).padStart(2, '0')} Table`,
+                          modNum,
+                          lessonNum
+                        }, 'mini'));
                       }
                     });
                     td.appendChild(chipBar);
@@ -4572,6 +5213,7 @@
               const row = document.createElement('div');
               row.className = 'ex-row';
               const cleanSpeech = (ex.de || '').replace(/[🔵🔴🟢🟡]/g, '').trim();
+              const cleanEn = String(ex.en || '').replace(/<[^>]+>/g, '').replace(/[🔵🔴🟢🟡]/g, '').replace(/\s+/g, ' ').trim();
               const sayLine = germanSayIt(cleanSpeech);
               const left = document.createElement('div');
               left.innerHTML = `
@@ -4579,13 +5221,24 @@
                 <div class="ex-say">🗣️ Say: ${escHtml(sayLine)}</div>
                 <div class="ex-en">${formatRichText(ex.en)}</div>
               `;
+              const act = document.createElement('div');
+              act.style.cssText = 'display:flex;gap:8px;align-items:center;flex-wrap:wrap;flex-shrink:0;';
               const hearBtn = document.createElement('button');
               hearBtn.type = 'button';
               hearBtn.className = 'btn';
               hearBtn.textContent = '🔊 Hear';
               hearBtn.onclick = () => playFile(ex.audio || lookupVocabAudio(cleanSpeech), SPEED, cleanSpeech);
+              act.appendChild(hearBtn);
+              act.appendChild(createSaveButton({
+                de: cleanSpeech,
+                say: sayLine,
+                en: cleanEn,
+                source: `L${String(lessonNum).padStart(2, '0')} Example`,
+                modNum,
+                lessonNum
+              }, 'btn'));
               row.appendChild(left);
-              row.appendChild(hearBtn);
+              row.appendChild(act);
               exList.appendChild(row);
             });
             sCard.appendChild(exList);
@@ -4855,7 +5508,7 @@
         head.className = 'story-sent-head';
         head.innerHTML = `<span class="story-num">Line ${idx + 1}</span>`;
         const hBtns = document.createElement('div');
-        hBtns.style.cssText = 'display:flex;gap:6px;';
+        hBtns.style.cssText = 'display:flex;gap:6px;flex-wrap:wrap;align-items:center;';
         const playLineBtn = document.createElement('button');
         playLineBtn.type = 'button';
         playLineBtn.className = 'btn';
@@ -4863,6 +5516,17 @@
         playLineBtn.textContent = '🔊 Hear';
         playLineBtn.onclick = () => playFile('', SPEED, sent.de);
         hBtns.appendChild(playLineBtn);
+
+        const storySaveBtn = createSaveButton({
+          de: sent.de,
+          say: germanSayIt(sent.de),
+          en: sent.en || '',
+          source: `M${modNum} Story (L${idx + 1})`,
+          modNum,
+          lessonNum: null
+        }, 'btn');
+        storySaveBtn.style.cssText = 'padding:4px 10px;min-height:28px;font-size:0.78rem;';
+        hBtns.appendChild(storySaveBtn);
 
         if (STORY_MODE === 'lingq') {
           const toggleEnBtn = document.createElement('button');
@@ -5039,6 +5703,7 @@
         }
       }
       if (h === '#practice') return goToView('practice', false);
+      if (h === '#saved') return goToView('saved', false);
       goToView('home', false);
     }
     window.addEventListener('hashchange', applyHashRoute);
@@ -5089,6 +5754,7 @@
       if (!PROGRESS.lesson_practices) PROGRESS.lesson_practices = {};
       if (!PROGRESS.story_words) PROGRESS.story_words = {};
       if (!PROGRESS.stories_done) PROGRESS.stories_done = {};
+      if (!Array.isArray(PROGRESS.saved_phrases)) PROGRESS.saved_phrases = [];
       if (!IS_LOCAL && Array.isArray(PROGRESS.checked_lessons)) {
         TODAY.checked_lessons = PROGRESS.checked_lessons;
         recomputeStaticToday();
