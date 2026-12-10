@@ -13,7 +13,7 @@
           "id": "L01-Q1",
           "type": "fill_blank",
           "tag": "Worksheet L01",
-          "prompt": "Complete the standard greeting:",
+          "prompt": "Complete the standard morning greeting (\"Good morning!\"):",
           "sentence": "___ Morgen!",
           "hint": "",
           "answers": [
@@ -427,7 +427,7 @@
           "id": "L06-Q1",
           "type": "fill_blank",
           "tag": "Worksheet L06",
-          "prompt": "Fill in the verb for where you come from:",
+          "prompt": "Fill in the verb for \"I come from Austria\":",
           "sentence": "Ich ___ aus Österreich.",
           "hint": "",
           "answers": [
@@ -455,7 +455,7 @@
           "id": "L06-Q3",
           "type": "fill_blank",
           "tag": "Worksheet L06",
-          "prompt": "Complete the residence verb:",
+          "prompt": "Complete the residence verb (\"I live in Vienna\"):",
           "sentence": "Ich ___ in Wien.",
           "hint": "",
           "answers": [
@@ -485,7 +485,7 @@
           "id": "L06-Q5",
           "type": "fill_blank",
           "tag": "Worksheet L06",
-          "prompt": "Complete the languages sentence:",
+          "prompt": "Complete the sentence (\"I speak German and English\"):",
           "sentence": "Ich ___ Deutsch und Englisch.",
           "hint": "",
           "answers": [
@@ -507,7 +507,7 @@
           "id": "L07-Q1",
           "type": "fill_blank",
           "tag": "Worksheet L07",
-          "prompt": "Ask someone informally for their name:",
+          "prompt": "Ask a friend informally for their name (\"What is your name?\"):",
           "sentence": "Wie ___ du?",
           "hint": "",
           "answers": [
@@ -535,7 +535,7 @@
           "id": "L07-Q3",
           "type": "fill_blank",
           "tag": "Worksheet L07",
-          "prompt": "Ask for the family name:",
+          "prompt": "Ask informally \"What is your family name?\":",
           "sentence": "Wie ___ dein Familienname?",
           "hint": "",
           "answers": [
@@ -588,7 +588,7 @@
           "id": "L08-Q1",
           "type": "fill_blank",
           "tag": "Worksheet L08",
-          "prompt": "Complete the friendly greeting:",
+          "prompt": "Complete the friendly greeting (\"Hello, hi there / nice to see you!\"):",
           "sentence": "Hallo, ___ dich!",
           "hint": "",
           "answers": [
@@ -700,7 +700,7 @@
           "id": "L09-Q3",
           "type": "word_order",
           "tag": "Worksheet L09 (Formal W-Frage)",
-          "prompt": "Build the polite question:",
+          "prompt": "Build the polite question (\"What is your name?\"):",
           "words": [
             "heißen",
             "Wie",
@@ -715,7 +715,7 @@
           "id": "L09-Q4",
           "type": "word_order",
           "tag": "Worksheet L09 (Statement)",
-          "prompt": "Build the statement (Watch Verb = Pos 2!):",
+          "prompt": "Build the statement (\"I speak Italian.\" — Watch Verb = Pos 2!):",
           "words": [
             "Italienisch",
             "spreche",
@@ -731,7 +731,7 @@
           "id": "L09-Q5",
           "type": "word_order",
           "tag": "Worksheet L09 (Ja/Nein)",
-          "prompt": "Build the Yes/No question:",
+          "prompt": "Build the Yes/No question (\"Are you married?\"):",
           "words": [
             "du",
             "verheiratet?",
@@ -755,7 +755,7 @@
           "id": "L10-Q1",
           "type": "fill_blank",
           "tag": "Worksheet L10",
-          "prompt": "Complete the verb ending:",
+          "prompt": "Complete the verb ending (\"I do not speak English.\"):",
           "sentence": "Ich sprech___ kein Englisch.",
           "hint": "1 letter",
           "answers": [
@@ -768,7 +768,7 @@
           "id": "L10-Q2",
           "type": "fill_blank",
           "tag": "Worksheet L10",
-          "prompt": "Complete the verb ending:",
+          "prompt": "Complete the verb ending (\"Where do you come from?\"):",
           "sentence": "Woher komm___ du?",
           "hint": "2 letters",
           "answers": [
@@ -781,7 +781,7 @@
           "id": "L10-Q3",
           "type": "fill_blank",
           "tag": "Worksheet L10",
-          "prompt": "Complete the verb ending:",
+          "prompt": "Complete the polite verb ending (\"Do you live in Berlin?\"):",
           "sentence": "Wohn___ Sie in Berlin?",
           "hint": "2 letters",
           "answers": [
@@ -794,7 +794,7 @@
           "id": "L10-Q4",
           "type": "fill_blank",
           "tag": "Worksheet L10",
-          "prompt": "Complete the verb ending:",
+          "prompt": "Complete the verb ending (\"I live in Frankfurt.\"):",
           "sentence": "Ich wohn___ in Frankfurt.",
           "hint": "1 letter",
           "answers": [
@@ -832,7 +832,7 @@
           "id": "L11-Q1",
           "type": "fill_blank",
           "tag": "Worksheet L11",
-          "prompt": "Replace the underlined person with a pronoun:",
+          "prompt": "Replace Martina with a pronoun (\"This is Martina. She is a student.\"):",
           "sentence": "Das ist Martina. ___ ist Studentin.",
           "hint": "",
           "answers": [
@@ -845,7 +845,7 @@
           "id": "L11-Q2",
           "type": "fill_blank",
           "tag": "Worksheet L11",
-          "prompt": "Address Herr Schmidt politely:",
+          "prompt": "Address Herr Schmidt politely (\"Mr. Schmidt, where do you live?\"):",
           "sentence": "Herr Schmidt, wo wohnen ___?",
           "hint": "",
           "answers": [
@@ -908,7 +908,7 @@
           "id": "L12-Q1",
           "type": "fill_blank",
           "tag": "Worksheet L12",
-          "prompt": "Conjugate \"haben\":",
+          "prompt": "Conjugate \"haben\" = to have (\"I have a house.\"):",
           "sentence": "Ich ___ ein Haus.",
           "hint": "",
           "answers": [
@@ -921,7 +921,7 @@
           "id": "L12-Q2",
           "type": "fill_blank",
           "tag": "Worksheet L12",
-          "prompt": "Conjugate \"sein\":",
+          "prompt": "Conjugate \"sein\" = to be (\"Stefanie is a teacher.\"):",
           "sentence": "Stefanie ___ Lehrerin.",
           "hint": "",
           "answers": [
@@ -934,7 +934,7 @@
           "id": "L12-Q3",
           "type": "fill_blank",
           "tag": "Worksheet L12",
-          "prompt": "Conjugate \"sein\" (Formal!):",
+          "prompt": "Conjugate \"sein\" = to be, Formal (\"Are you Mr. Schuhmacher?\"):",
           "sentence": "___ Sie Herr Schuhmacher?",
           "hint": "",
           "answers": [
@@ -947,7 +947,7 @@
           "id": "L12-Q4",
           "type": "fill_blank",
           "tag": "Worksheet L12",
-          "prompt": "Conjugate \"haben\":",
+          "prompt": "Conjugate \"haben\" = to have (\"We have two children.\"):",
           "sentence": "Wir ___ zwei Kinder.",
           "hint": "",
           "answers": [
@@ -960,7 +960,7 @@
           "id": "L12-Q5",
           "type": "fill_blank",
           "tag": "Worksheet L12",
-          "prompt": "Conjugate \"sein\" (Plural Informal — huge trap!):",
+          "prompt": "Conjugate \"sein\" = to be, Plural Informal (\"Are you all married?\"):",
           "sentence": "___ ihr verheiratet?",
           "hint": "Start with Capital S",
           "answers": [
@@ -1066,7 +1066,7 @@
           "id": "L14-Q1",
           "type": "fill_blank",
           "tag": "Worksheet L14",
-          "prompt": "Conjugate \"spielen\" with du:",
+          "prompt": "Conjugate \"spielen\" (= to play) with du (\"You play football.\"):",
           "sentence": "Du ___ Fußball.",
           "hint": "",
           "answers": [
@@ -1079,7 +1079,7 @@
           "id": "L14-Q2",
           "type": "fill_blank",
           "tag": "Worksheet L14 (-t/-d trap!)",
-          "prompt": "Conjugate \"warten\" with du:",
+          "prompt": "Conjugate \"warten\" (= to wait) with du (\"You are waiting for the bus.\"):",
           "sentence": "Du ___ auf den Bus.",
           "hint": "",
           "answers": [
@@ -1092,7 +1092,7 @@
           "id": "L14-Q3",
           "type": "fill_blank",
           "tag": "Worksheet L14 (-t/-d trap!)",
-          "prompt": "Conjugate \"warten\" with er/sie/es:",
+          "prompt": "Conjugate \"warten\" (= to wait) with er/sie/es (\"He is waiting five minutes.\"):",
           "sentence": "Er ___ fünf Minuten.",
           "hint": "",
           "answers": [
@@ -1144,7 +1144,7 @@
           "id": "L15-Q1",
           "type": "fill_blank",
           "tag": "Worksheet L15",
-          "prompt": "Conjugate \"lesen\" (e->ie) with du:",
+          "prompt": "Conjugate \"lesen\" (= to read, e->ie) with du (\"You like reading books.\"):",
           "sentence": "Du ___ gern Bücher.",
           "hint": "",
           "answers": [
@@ -1157,7 +1157,7 @@
           "id": "L15-Q2",
           "type": "fill_blank",
           "tag": "Worksheet L15",
-          "prompt": "Conjugate \"fahren\" (a->ä) with er:",
+          "prompt": "Conjugate \"fahren\" (= to drive/go, a->ä) with er (\"He is driving to Berlin.\"):",
           "sentence": "Er ___ nach Berlin.",
           "hint": "Use ä!",
           "answers": [
@@ -1185,7 +1185,7 @@
           "id": "L15-Q4",
           "type": "fill_blank",
           "tag": "Worksheet L15",
-          "prompt": "Conjugate \"fahren\" with du:",
+          "prompt": "Conjugate \"fahren\" (= to drive/go) with du (\"Where are you going on the weekend?\"):",
           "sentence": "Wohin ___ du am Wochenende?",
           "hint": "",
           "answers": [
@@ -1331,7 +1331,7 @@
           "id": "L17-Q3",
           "type": "fill_blank",
           "tag": "Worksheet L17",
-          "prompt": "What is the opposite of \"langsam\"?",
+          "prompt": "What is the opposite of \"langsam\" (= slow)? (Hint: \"fast\"):",
           "sentence": "langsam <-> ___",
           "hint": "",
           "answers": [
@@ -1423,7 +1423,7 @@
           "id": "L18-Q4",
           "type": "word_order",
           "tag": "Build the 3rd-person sentence:",
-          "prompt": "Put the words in order:",
+          "prompt": "Put the words in order (\"She lives in Breslau.\"):",
           "words": [
             "Breslau.",
             "in",
@@ -2571,14 +2571,14 @@
           "id": "L31-Q4",
           "type": "fill_blank",
           "tag": "Worksheet L31",
-          "prompt": "Replace \"wir\":",
-          "sentence": "Wir sind zu Hause. Besucht du ___?",
+          "prompt": "Replace \"wir\" (= We are at home. Are you visiting us?):",
+          "sentence": "Wir sind zu Hause. Besuchst du ___?",
           "hint": "",
           "answers": [
             "uns"
           ],
           "ignoreCase": false,
-          "explanation": "wir -> uns!"
+          "explanation": "wir -> uns! (Watch verb ending: du besuchst = you visit)"
         },
         {
           "id": "L31-Q5",
@@ -2750,15 +2750,14 @@
           "id": "L33-Q5",
           "type": "fill_blank",
           "tag": "Date Dictation",
-          "prompt": "Complete: Ich habe am 1. Mai Geburtstag -> \"am ___ Mai\"",
-          "sentence": [
-            "ersten"
-          ],
+          "prompt": "Complete \"on May 1st\" -> Ich habe am 1. Mai Geburtstag (= I have my birthday on May 1st):",
+          "sentence": "am ___ Mai",
           "hint": "",
           "answers": [
-            "am -> Dativ \"-en\": ersten!"
+            "ersten"
           ],
-          "ignoreCase": false
+          "ignoreCase": false,
+          "explanation": "After \"am\" (Dative), ordinals ALWAYS take \"-en\": am ersten (= 1st) Mai!"
         }
       ]
     },
@@ -4394,7 +4393,7 @@
           "id": "L53-Q1",
           "type": "fill_blank",
           "tag": "Worksheet L53",
-          "prompt": "🔴 die Hose (Nom):",
+          "prompt": "Pick \"which\" for 🔴 die Hose (Nom: \"Which pants do you like?\"):",
           "sentence": "___ Hose gefällt dir? – Die blaue.",
           "hint": "",
           "answers": [
@@ -4407,7 +4406,7 @@
           "id": "L53-Q2",
           "type": "fill_blank",
           "tag": "Worksheet L53",
-          "prompt": "After \"in\" (static location -> Dativ + 🔴 die Stadt):",
+          "prompt": "After \"in\" static location (Dativ + 🔴 die Stadt: \"Which city do you live in?\"):",
           "sentence": "In ___ Stadt wohnst du? – In Berlin.",
           "hint": "",
           "answers": [
@@ -4420,7 +4419,7 @@
           "id": "L53-Q3",
           "type": "fill_blank",
           "tag": "Worksheet L53",
-          "prompt": "Akkusativ Masc (\"suchst du\" + 🔵 der Mann):",
+          "prompt": "Accusative Masc (\"suchen\" + 🔵 der Mann: \"Which man are you looking for?\"):",
           "sentence": "___ Mann suchst du? – Den großen.",
           "hint": "",
           "answers": [
@@ -4433,7 +4432,7 @@
           "id": "L53-Q4",
           "type": "fill_blank",
           "tag": "Worksheet L53",
-          "prompt": "Plural (🟡 die Bücher):",
+          "prompt": "Plural (\"welch-\" + 🟡 die Bücher: \"Which books do you want to sell?\"):",
           "sentence": "___ Bücher willst du verkaufen?",
           "hint": "",
           "answers": [
@@ -4446,7 +4445,7 @@
           "id": "L53-Q5",
           "type": "fill_blank",
           "tag": "Worksheet L53",
-          "prompt": "Neuter Akkusativ (🟢 das Kind):",
+          "prompt": "Neuter Accusative (🟢 das Kind: \"Which child do you find cute?\"):",
           "sentence": "___ Kind findest du süß?",
           "hint": "",
           "answers": [
@@ -4468,7 +4467,7 @@
           "id": "L54-Q1",
           "type": "fill_blank",
           "tag": "Worksheet L54",
-          "prompt": "🟢 das Haus (Nom):",
+          "prompt": "Fill \"this\" for 🟢 das Haus (Nom: \"This house is very big.\"):",
           "sentence": "___ Haus ist sehr groß.",
           "hint": "",
           "answers": [
@@ -4481,7 +4480,7 @@
           "id": "L54-Q2",
           "type": "fill_blank",
           "tag": "Worksheet L54",
-          "prompt": "Static location \"in\" + 🔴 die Stadt (Dativ):",
+          "prompt": "Static location \"in\" + 🔴 die Stadt (Dativ: \"My family lives in this city.\"):",
           "sentence": "In ___ Stadt wohnt meine Familie.",
           "hint": "",
           "answers": [
@@ -4494,7 +4493,7 @@
           "id": "L54-Q3",
           "type": "fill_blank",
           "tag": "Worksheet L54",
-          "prompt": "Akkusativ 🔵 der Mantel (finden):",
+          "prompt": "Accusative 🔵 der Mantel (\"finden\": \"How do you like this coat?\"):",
           "sentence": "Wie findest du ___ Mantel?",
           "hint": "",
           "answers": [
@@ -4507,7 +4506,7 @@
           "id": "L54-Q4",
           "type": "fill_blank",
           "tag": "Worksheet L54 (Dativ Verb helfen!)",
-          "prompt": "helfen ALWAYS triggers Dativ (🔵 der Mann):",
+          "prompt": "helfen ALWAYS triggers Dativ (🔵 der Mann: \"I have to help this man.\"):",
           "sentence": "___ Mann muss ich helfen.",
           "hint": "",
           "answers": [
@@ -5535,7 +5534,7 @@
           "id": "L66-Q4",
           "type": "word_order",
           "tag": "Sprechen Teil 2 + Perfekt",
-          "prompt": "Build the complete past-tense sentence:",
+          "prompt": "Build the complete past-tense sentence (\"We went to Cologne on Saturday.\"):",
           "words": [
             "am Samstag",
             "nach Köln",
