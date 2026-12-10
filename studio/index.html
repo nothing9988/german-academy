@@ -3543,7 +3543,7 @@
       head.className = 'practice-head';
       const stepsDiv = document.createElement('div');
       stepsDiv.className = 'practice-steps';
-      stepsDiv.innerHTML = `<span class="pq-badge" style="background:var(--emerald-soft);color:var(--emerald-dark);">${escHtml(pData.exam_tag)}</span>`;
+      stepsDiv.innerHTML = `<span class="pq-badge" style="background:var(--emerald-soft);color:var(--emerald-dark);">${escHtml(pData.exam_tag)}</span><span class="pq-badge tabular" style="background:#f1f5f9;color:#0f172a;">${solvedCount} / ${total} Mastered</span>`;
       pData.exercises.forEach((item, idx) => {
         const sb = document.createElement('button');
         sb.type = 'button';
@@ -4030,19 +4030,35 @@
       prevBtn.textContent = '← Previous';
       prevBtn.onclick = () => { ACTIVE_EX_IDX[lessonNum] = exIdx - 1; renderLessonPracticePanel(lessonNum, panelEl, cardEl); };
 
+      const rightNav = document.createElement('div');
+      rightNav.style.cssText = 'display:flex;flex-wrap:wrap;gap:8px;align-items:center;';
+      const firstUnsolved = pData.exercises.findIndex(item => !solvedMap[item.id]);
+      if (isSolved && !allSolved && firstUnsolved >= 0 && firstUnsolved !== exIdx + 1) {
+        const jumpBtn = document.createElement('button');
+        jumpBtn.type = 'button';
+        jumpBtn.className = 'btn';
+        jumpBtn.textContent = `Next Unsolved (Q${firstUnsolved + 1}) →`;
+        jumpBtn.onclick = () => { ACTIVE_EX_IDX[lessonNum] = firstUnsolved; renderLessonPracticePanel(lessonNum, panelEl, cardEl); };
+        rightNav.appendChild(jumpBtn);
+      }
+
       const nextBtn = document.createElement('button');
       nextBtn.type = 'button';
       nextBtn.className = 'btn primary';
       if (exIdx < total - 1) {
-        nextBtn.textContent = 'Next Question →';
+        nextBtn.textContent = `Next Question (${exIdx + 2}/${total}) →`;
         nextBtn.onclick = () => { ACTIVE_EX_IDX[lessonNum] = exIdx + 1; renderLessonPracticePanel(lessonNum, panelEl, cardEl); };
+      } else if (!allSolved && firstUnsolved >= 0) {
+        nextBtn.textContent = `Jump to Next Unsolved (Q${firstUnsolved + 1}) →`;
+        nextBtn.onclick = () => { ACTIVE_EX_IDX[lessonNum] = firstUnsolved; renderLessonPracticePanel(lessonNum, panelEl, cardEl); };
       } else {
-        nextBtn.textContent = allSolved ? '✓ Practice Complete!' : 'Done (Solve All Steps)';
+        nextBtn.textContent = allSolved ? '✓ All Passed!' : 'Done (Solve All Steps)';
         nextBtn.className = allSolved ? 'btn green' : 'btn';
         nextBtn.onclick = () => { if (allSolved) { OPEN_PRACTICE_LESSONS.delete(lessonNum); renderLessonPracticePanel(lessonNum, panelEl, cardEl); } };
       }
+      rightNav.appendChild(nextBtn);
       navRow.appendChild(prevBtn);
-      navRow.appendChild(nextBtn);
+      navRow.appendChild(rightNav);
       qCard.appendChild(navRow);
 
       panelEl.appendChild(qCard);
