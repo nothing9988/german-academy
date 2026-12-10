@@ -1342,11 +1342,45 @@
     .pq-sentence {
       background: #f1f5f9;
       border-left: 3px solid var(--royal);
-      padding: 10px 12px;
+      padding: 12px 14px;
       border-radius: 8px;
-      font-size: 0.95rem;
+      font-size: 0.98rem;
       font-weight: 600;
+      line-height: 1.65;
       margin-bottom: 10px;
+    }
+    .blank-slots {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 4px;
+      margin: 0 5px;
+      vertical-align: baseline;
+    }
+    .blank-slots.tight { margin: 0 1px; gap: 3px; }
+    .blank-char {
+      display: inline-block;
+      width: 12px;
+      height: 0.95em;
+      border-bottom: 2.5px solid var(--royal);
+    }
+    .blank-gap { display: inline-block; width: 10px; }
+    .blank-count-pill {
+      display: inline-block;
+      margin-left: 8px;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      background: #e0f2fe;
+      color: #0369a1;
+      vertical-align: middle;
+      font-variant-numeric: tabular-nums;
+    }
+    .pq-type-note {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--royal);
+      margin-bottom: 6px;
     }
     .lesen-passage {
       background: #fffbeb;
@@ -3621,21 +3655,83 @@
         qCard.appendChild(hBtn);
       }
 
+      // Helper to build exact character-length blank slots & require full sentence typing
+      function buildFillBlankData(item) {
+        const rawSent = String(item.sentence || '');
+        const rawAnsList = Array.isArray(item.answers) ? item.answers : [];
+        const primaryAns = String(rawAnsList[0] || '').trim();
+        if (!rawSent || !rawSent.includes('___') || !primaryAns) {
+          return {
+            accepted: rawAnsList,
+            blankOnly: rawAnsList,
+            fullPrimary: primaryAns,
+            primaryAns,
+            isSentenceMode: false,
+            html: escHtml(rawSent)
+          };
+        }
+        let cleanTemplate = rawSent.replace(/\s*\([a-zäöüß]+\)\s*$/i, '').trim();
+        if (/^\d+\s*=\s*___$/.test(cleanTemplate)) cleanTemplate = '___';
+        else if (/^[^<]+<->\s*___$/.test(cleanTemplate)) cleanTemplate = '___';
+        else if (/^.+?->\s*/.test(cleanTemplate)) cleanTemplate = cleanTemplate.replace(/^.+?->\s*/, '');
+
+        const clauses = cleanTemplate.split(/(?<=[.!?])\s+|\s+[–—]\s+/).filter(Boolean);
+        const targetClause = clauses.find(c => c.includes('___')) || cleanTemplate;
+
+        const accepted = [];
+        const addU = (v) => { const t = v.replace(/\s+/g, ' ').trim(); if (t && !accepted.includes(t)) accepted.push(t); };
+        rawAnsList.forEach(a => {
+          addU(targetClause.replace('___', a));
+          addU(cleanTemplate.replace('___', a));
+        });
+        const fullPrimary = accepted[0] || primaryAns;
+        const wordCounts = primaryAns.split(/\s+/).filter(Boolean);
+        const countLabel = wordCounts.length > 1
+          ? `${wordCounts.map(w => w.length).join(' + ')} letters (${wordCounts.length} words)`
+          : `${primaryAns.length} ${primaryAns.length === 1 ? 'letter' : 'letters'}`;
+
+        const tight = /[A-Za-zÄÖÜäöüß]___$|___[A-Za-zÄÖÜäöüß]/.test(rawSent.replace(/[.!?,;:]/g, ''));
+        const slotHtml = primaryAns.split('').map(ch => ch === ' '
+          ? '<span class="blank-gap" aria-hidden="true"></span>'
+          : '<span class="blank-char" aria-hidden="true"></span>').join('');
+        const blankEl = `<span class="blank-slots${tight ? ' tight' : ''}" aria-label="blank, ${escHtml(countLabel)}">${slotHtml}</span>`;
+        const sentHtml = escHtml(rawSent).replace('___', blankEl) + ` <span class="blank-count-pill">${escHtml(countLabel)}</span>`;
+        const isSentenceMode = fullPrimary.toLowerCase() !== primaryAns.toLowerCase();
+
+        return { accepted, blankOnly: rawAnsList, fullPrimary, primaryAns, isSentenceMode, html: sentHtml };
+      }
+
       // Render by exercise type
-      let primarySpeakTarget = ex.audioText || (Array.isArray(ex.answers) ? ex.answers[0] : '');
+      const fbData = ex.type === 'fill_blank' ? buildFillBlankData(ex) : null;
+      let primarySpeakTarget = ex.audioText || (fbData ? fbData.fullPrimary : (Array.isArray(ex.answers) ? ex.answers[0] : ''));
 
       if (ex.type === 'dictation' || ex.type === 'fill_blank') {
         if (ex.sentence) {
           const sentDiv = document.createElement('div');
           sentDiv.className = 'pq-sentence';
-          sentDiv.textContent = ex.sentence;
+          sentDiv.innerHTML = fbData ? fbData.html : escHtml(ex.sentence);
           qCard.appendChild(sentDiv);
         }
+        const typeNote = document.createElement('div');
+        typeNote.className = 'pq-type-note';
+        if (ex.type === 'dictation') {
+          typeNote.textContent = 'Type the complete German word or phrase you hear:';
+        } else if (fbData?.isSentenceMode) {
+          typeNote.textContent = 'Type the COMPLETE German sentence below (with the missing word filled in):';
+        } else {
+          typeNote.textContent = 'Type the exact German word matching the letter slots above:';
+        }
+        qCard.appendChild(typeNote);
+
         const inp = document.createElement('input');
         inp.type = 'text';
         inp.className = 'pq-input';
-        inp.placeholder = ex.type === 'dictation' ? 'Type the exact German you hear...' : 'Type the missing German word...';
-        if (isSolved) inp.value = ex.answers[0];
+        inp.placeholder = ex.type === 'dictation'
+          ? 'Type the exact German you hear…'
+          : (fbData?.isSentenceMode ? 'Type the complete German sentence…' : 'Type the exact German word…');
+        const expectedList = fbData ? fbData.accepted : ex.answers;
+        const primaryExpected = fbData ? fbData.fullPrimary : ex.answers[0];
+        if (isSolved) inp.value = primaryExpected;
 
         qCard.appendChild(buildUmlautMini(() => inp));
         qCard.appendChild(inp);
@@ -3647,10 +3743,12 @@
         chkBtn.className = 'btn primary';
         chkBtn.textContent = '✓ Check Answer';
         const doCheck = async () => {
-          const res = gradeTextAnswer(inp.value, ex.answers, !!ex.ignoreCase, ex.ignorePunctuation !== false);
+          const res = gradeTextAnswer(inp.value, expectedList, !!ex.ignoreCase, ex.ignorePunctuation !== false);
           if (res.ok) {
-            showFb('ok', `✓ Correct! ${escHtml(ex.explanation || '')}`);
+            showFb('ok', `✓ Correct! "${escHtml(primaryExpected)}" — ${escHtml(ex.explanation || '')}`);
             await markExerciseSolved(lessonNum, ex.id, panelEl, cardEl);
+          } else if (fbData?.isSentenceMode && gradeTextAnswer(inp.value, fbData.blankOnly, !!ex.ignoreCase, ex.ignorePunctuation !== false).ok) {
+            showFb('warn', `Right missing word ("${escHtml(inp.value.trim())}")! Please type the COMPLETE German sentence with all words to finish this step.`);
           } else {
             WRONG_ATTEMPTS[attemptKey] = (WRONG_ATTEMPTS[attemptKey] || 0) + 1;
             showFb(res.kind === 'wrong' || res.kind === 'empty' ? 'err' : 'warn', escHtml(res.msg));
@@ -3659,7 +3757,11 @@
               rev.type = 'button';
               rev.className = 'btn reveal-ans-btn';
               rev.textContent = '👁 Reveal Answer';
-              rev.onclick = () => { inp.value = ex.answers[0]; showFb('warn', `Expected answer: <b>${escHtml(ex.answers[0])}</b>. Now type it or click Check!`); };
+              rev.onclick = () => {
+                inp.value = primaryExpected;
+                const extra = fbData?.isSentenceMode ? ` (missing word: <b>${escHtml(fbData.primaryAns)}</b>)` : '';
+                showFb('warn', `Expected complete sentence: <b>${escHtml(primaryExpected)}</b>${extra}. Now click ✓ Check Answer!`);
+              };
               btnRow.appendChild(rev);
             }
           }
