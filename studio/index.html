@@ -1793,8 +1793,9 @@
       gap: 8px;
       font-family: inherit;
     }
-    .diag-audio-de { font-size: 0.83rem; font-weight: 700; color: #0f172a; display: block; }
-    .diag-audio-say { font-size: 0.74rem; font-weight: 600; color: #047857; display: block; margin-top: 2px; }
+    .diag-audio-de { font-size: 0.85rem; font-weight: 700; color: #0f172a; display: block; }
+    .diag-audio-en { font-size: 0.79rem; font-weight: 600; color: #334155; display: block; margin-top: 2px; line-height: 1.3; }
+    .diag-audio-say { font-size: 0.73rem; font-weight: 600; color: #047857; display: block; margin-top: 2px; }
     .save-star-btn, .save-star-icon {
       display: inline-flex;
       align-items: center;
@@ -4974,6 +4975,131 @@
       }
     }
 
+    const DIAG_GLOSS_DICT = {
+      'heiße': 'am called (my name is)', 'bin': 'am', 'komme': 'come (from)', 'aus indien': 'from India', '25 jahre alt': '25 years old',
+      'der mann ist nett': 'The man is nice.', 'die tasche ist braun': 'The bag is brown.', 'das baby ist klein': 'The baby is small.', 'die kinder spielen': 'The children are playing.',
+      'zwanzig uhr fünfzig': '20:50 (8:50 PM official)', 'sechzehn uhr dreißig': '16:30 (4:30 PM official)',
+      'mein vater': 'my father (Masc.)', 'mein buch': 'my book (Neut.)', 'ihr vater': 'her / their father', 'ihr buch': 'her / their book',
+      'der': 'the (Masc. Nom.)', 'die': 'the (Fem. / Plural)', 'das': 'the (Neut.)', 'ein': 'a / an (Masc./Neut.)', 'eine': 'a / an (Fem.)', 'kein': 'no / not a (Masc./Neut.)', 'keine': 'no / not a (Fem./Pl.)',
+      'den': 'the (Masc. Acc. / Pl. Dat.)', 'einen': 'a / an (Masc. Acc.)', 'keinen': 'no / not a (Masc. Acc.)',
+      'dem': 'the (Masc./Neut. Dat.)', 'einem': 'a / an (Masc./Neut. Dat.)', 'einer': 'a / an (Fem. Dat.)',
+      'du': 'you (informal)', 'mich': 'me (Acc.)', 'uns': 'us', 'euch': 'you all', 'ihren mann': 'her husband (Acc.)',
+      'gebt geld': 'Give money! (ihr)', 'fahrt auto': 'Drive the car! (ihr)', 'seid ruhig': 'Be quiet! (ihr)',
+      'geben sie mir bitte ein wasser': 'Please give me a water! (formal)', 'fahren sie langsam': 'Drive slowly! (formal)', 'bleiben sie im bett': 'Stay in bed! (formal)',
+      'nach hause': 'home / homeward', 'seit einer woche': 'for a week', 'vom arzt': 'from the doctor', 'für den vater': 'for the father',
+      'ohne einen termin': 'without an appointment', 'um den tisch': 'around the table', 'durch die straße': 'through the street', 'gegen den baum': 'against the tree',
+      'habe': 'have (Perfekt helper)', 'im urlaub': 'on vacation', 'im urlaub nach paris': 'to Paris on vacation', 'gefahren': 'went / drove (Perfekt)', 'eingekauft': 'shopped (Perfekt)',
+      'wollen wir am freitag ins kino gehen': 'Shall we go to the cinema on Friday?', 'hast du lust': 'Do you feel like it?',
+      'zeit? – ja, gern! das passt': 'Time? — Yes, gladly! That works!', 'tut mir leid, am freitag kann ich leider nicht': "I'm sorry, I can't on Friday.",
+      'wie wäre es am samstag um 19 uhr': 'How about Saturday at 7 PM?', 'ich komme gern, aber arbeiten': "I'd love to come, BUT (I have to) work.",
+      'ich bleibe zu hause, denn krank': "I'm staying home, BECAUSE (I'm) sick.", 'ich habe fieber, deshalb im bett': 'I have a fever, THEREFORE (in bed).',
+      'am samstag habe ich geburtstag': 'Saturday is my birthday...', 'hoffentlich hast du zeit': 'Hopefully you have time!', 'bis samstag': 'See you Saturday!',
+      'wie findest du mein kleid': 'How do you like my dress?', 'ich finde den mantel schön': 'I think the coat is nice!',
+      'den finde ich überhaupt nicht': "I don't find that nice at all", 'gar nicht schön': 'not nice at all!',
+      'gefällt dir mein kleid? – ja, es gefällt mir': 'Do you like my dress? — Yes, I like it!',
+      'gefallen dir die schuhe? – die gefallen mir sehr': 'Do you like the shoes? — I really like them!',
+      'ich lese gern': 'I like reading.', 'lieber gehe ich schwimmen': 'I prefer going swimming.', 'am liebsten esse ich pizza': 'Most of all I love eating pizza!',
+      'sehr geehrte frau weber': 'Dear Ms. Weber (formal)', 'sehr geehrter herr klein': 'Dear Mr. Klein (formal)',
+      'ich möchte gern ein doppelzimmer mit frühstück': 'I would like a double room with breakfast.',
+      'ich bleibe drei nächte. was kostet das zimmer': "I'm staying 3 nights. How much is the room?",
+      'können sie mir bitte informationen schicken': 'Could you please send me information?',
+      'ich heute': 'I today...', 'willst du heute abend': 'Do you want (to)... tonight?'
+    };
+
+    function buildLessonMeaningMap(guide) {
+      const map = new Map();
+      (guide?.sections || []).forEach(sec => {
+        (sec.examples || []).forEach(ex => {
+          if (!ex.de || !ex.en) return;
+          const k = String(ex.de).replace(/[🔵🔴🟢🟡]/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
+          const en = String(ex.en).replace(/<[^>]+>/g, '').replace(/[🔵🔴🟢🟡]/g, '').replace(/\s+/g, ' ').trim();
+          if (k && en) {
+            map.set(k, en);
+            map.set(k.replace(/[.,!?;:]+$/g, ''), en);
+          }
+        });
+        if (sec.table?.headers && sec.table?.rows) {
+          const speakCols = sec.table.headers.map(h => {
+            const hl = String(h || '').toLowerCase();
+            return /(german|chunk|example word|example sentence|must-know|spoken german|real german|separable verb|^verb$|^letter)/i.test(hl) &&
+              !/(english meaning|reliability|when|register|note|literal|pattern|what you negate)/i.test(hl);
+          });
+          const meanIdx = sec.table.headers.findIndex(h => /(english|meaning)/i.test(h));
+          sec.table.rows.forEach(row => {
+            const rawMean = meanIdx >= 0
+              ? String(row[meanIdx] || '').replace(/<[^>]+>/g, '').replace(/[🔵🔴🟢🟡]/g, '').replace(/\s+/g, ' ').trim()
+              : row.filter((_, oi) => !speakCols[oi]).map(c => String(c || '').replace(/<[^>]+>/g, '').replace(/[🔵🔴🟢🟡]/g, '').replace(/\s+/g, ' ').trim()).filter(Boolean).join(' · ');
+            if (!rawMean) return;
+            const meanParts = rawMean.split(/\s+\/\s+/);
+            row.forEach((cell, ci) => {
+              if (!speakCols[ci]) return;
+              const parts = extractSpeakableParts(cell);
+              parts.forEach((part, pi) => {
+                const aligned = (meanParts.length === parts.length) ? meanParts[pi] : rawMean;
+                const k = part.toLowerCase();
+                if (!map.has(k)) map.set(k, aligned);
+                const ks = k.replace(/[.,!?;:]+$/g, '');
+                if (!map.has(ks)) map.set(ks, aligned);
+              });
+            });
+          });
+        }
+      });
+      return map;
+    }
+
+    function resolveDiagramMeaning(phrase, rawLine, svgNodes, nodeIdx, partIdx, partsLen, lessonMap) {
+      const k = String(phrase || '').replace(/[🔵🔴🟢🟡]/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
+      const ks = k.replace(/[.,!?;:…]+$/g, '').trim();
+      const noArt = ks.replace(/^(der|die|das|ein|eine|einen|einem|einer)\s+/i, '');
+
+      let hit = lessonMap?.get(k) || lessonMap?.get(ks) || DIAG_GLOSS_DICT[k] || DIAG_GLOSS_DICT[ks];
+      if (hit) return hit;
+
+      if (VOCAB?.length) {
+        const vHit = VOCAB.find(v => {
+          const w = (v.word || '').toLowerCase();
+          const aw = v.article ? `${v.article.toLowerCase()} ${w}` : '';
+          const pl = (v.plural || '').toLowerCase();
+          return w === ks || aw === ks || (pl && pl === ks) || (noArt !== ks && w === noArt);
+        });
+        if (vHit?.translation) {
+          if (noArt !== ks && (vHit.word || '').toLowerCase() === noArt) {
+            return (/^(ein|eine|einen|einem|einer)\b/i.test(ks) ? 'a/an ' : 'the ') + vHit.translation;
+          }
+          return (vHit.plural || '').toLowerCase() === ks ? `${vHit.translation} (pl.)` : vHit.translation;
+        }
+      }
+
+      // Check SVG subtitle directly underneath or inline (= / parentheses)
+      const tn = svgNodes?.[nodeIdx];
+      if (tn) {
+        const tx = parseFloat(tn.getAttribute('x') || '0');
+        const ty = parseFloat(tn.getAttribute('y') || '0');
+        const nextNode = svgNodes.find((o, oi) => {
+          if (oi === nodeIdx) return false;
+          const ox = parseFloat(o.getAttribute('x') || '0');
+          const oy = parseFloat(o.getAttribute('y') || '0');
+          const ofw = o.getAttribute('font-weight') || '';
+          return Math.abs(ox - tx) <= 12 && oy > ty && (oy - ty) <= 22 && ofw !== '800';
+        });
+        if (nextNode) {
+          const rawSub = (nextNode.textContent || '').split('·')[0].trim();
+          const subSplits = rawSub.split(/\s+\/\s+/);
+          const candidate = (subSplits.length === partsLen) ? subSplits[partIdx] : rawSub;
+          if (candidate && candidate.toLowerCase() !== ks) return candidate;
+        }
+      }
+
+      if (rawLine?.includes('=')) {
+        const eq = rawLine.split('=').slice(1).join('=').trim();
+        if (eq) return eq;
+      }
+      const par = (rawLine?.match(/\(([^)]+)\)/) || [])[1] || '';
+      if (par && !/^\d/.test(par) && !/^(der|die|das)\s+/i.test(par)) return par;
+      return '';
+    }
+
     function extractSpeakableParts(rawText) {
       const s = String(rawText || '').replace(/[🔵🔴🟢🟡]/g, '').trim();
       if (!s) return [];
@@ -4997,13 +5123,17 @@
           .replace(/^\.\.\./, '')
           .replace(/\s*\+\s*$/g, '')
           .replace(/\s+\./g, '.')
+          .replace(/^["„]|["“]$/g, '')
           .replace(/\s+/g, ' ')
           .trim();
         if (!p || p.length < 1) return;
-        if (/^(Name|Notice|Always|Never|Rule|Watch|Only|Both|Drop|From|Every|Exact|Missing|Optional|Formal|Casual|Standard|Capital|Also|Example|Doctor:|Patient:|Clerk:|You:|Waiter:|Unknown|Named|Bullet|Everyday|More|Static|Motion|State|Golden|Same|Big|Two|One|Three|All|This|How|When|Which|What|Who|Where|Why|L\d+\s+Examples|DER|DIE|DAS)$/i.test(p)) return;
-        if (/\b(sounds like|at word|throat|visiting hours|transfer trains|sharp SS|word start|after long|with tight|numbers &|your |should|would|please|change\/transfer)\b/i.test(p)) return;
-        if (/^[~%\d\s.,+\-:=><]+$/.test(p)) return;
-        if (/^(good|hello|bye|see you|have a|excuse|sorry|what|where|when|how|who|why|yes|no|today|yesterday|irregular|regular|seating|paying|ordering|breakfast|work|evening|morning|night|essen\?|trinken)$/i.test(p)) return;
+        if (p.includes('(') !== p.includes(')')) return;
+        if (/^(Name|Notice|Always|Never|Rule|Watch|Only|Both|Drop|From|Every|Exact|Missing|Optional|Formal|Casual|Standard|Capital|Also|Example|Doctor:|Patient:|Clerk:|You:|Waiter:|Unknown|Named|Bullet|Everyday|More|Static|Motion|State|Golden|Same|Big|Two|One|Three|All|This|How|When|Which|What|Who|Where|Why|L\d+\s+Examples|DER|DIE|DAS|DIGITS|ONE WORD!?|ONES FIRST|TENS LAST|RESULT!?|NO ARTICLE|Categories|Golden Endings|Regardless of gender!?)$/i.test(p)) return;
+        if (/^[-+]|^(Sentence|SEPARABLE|Masc|Fem|Neut|Plural|ZERO)\b/i.test(p)) return;
+        if (/^\d+\s+Uhr$/i.test(p)) return;
+        if (/\b(sounds like|at word|throat|visiting hours|transfer trains|sharp SS|word start|after long|with tight|numbers &|your |should|would|please|change\/transfer|locks the verb|cushion rule|when text says|how to decode|every word in the scenario|read any|section wins)\b/i.test(p)) return;
+        if (/^[~%\d\s.,+\-:=><→←↔]+$/.test(p)) return;
+        if (/^(good|hello|bye|see you|have a|excuse|sorry|what|where|when|how|who|why|yes|no|today|yesterday|irregular|regular|seating|paying|ordering|breakfast|work|evening|morning|night|essen\?|trinken|to Grandma|pizza|Kishan|Maria|er\/sie)$/i.test(p)) return;
         const key = p.toLowerCase();
         if (!seen.has(key)) { seen.add(key); out.push(p); }
       });
@@ -5101,7 +5231,9 @@
           dBox.innerHTML = `<div class="diagram-title">📐 ${escHtml(guide.diagramTitle || 'Visual Pattern & Rules')}</div>${guide.diagramSvg}`;
           const items = [];
           const seenDiag = new Set();
-          dBox.querySelectorAll('svg text').forEach(tn => {
+          const lessonMeaningMap = buildLessonMeaningMap(guide);
+          const svgNodes = Array.from(dBox.querySelectorAll('svg text'));
+          svgNodes.forEach((tn, ni) => {
             const fw = tn.getAttribute('font-weight') || '';
             const fill = (tn.getAttribute('fill') || '').toLowerCase();
             if (fill === '#ffffff' || fill === '#f8fafc' || fill === '#6b7280') return;
@@ -5110,10 +5242,15 @@
             if (fsVal >= 13.5 && fill === '#111827' && tn.textContent.includes('(') && !tn.textContent.includes('=') && tn.textContent.length > 48) return;
             const rawLine = (tn.textContent || '').trim();
             if (!rawLine || rawLine.endsWith(':') || /MORNING|CASUAL|FORMAL|CONSONANT|VOWEL|UMLAUT|POS \d|STEP \d|TOPIC|RULE:|Golden Rule|TRAP|NOTE:|CRITICAL|Blue = Masc|sounds like|at word start|L\d+ Examples/i.test(rawLine)) return;
-            extractSpeakableParts(rawLine).forEach(part => {
+            const parts = extractSpeakableParts(rawLine);
+            parts.forEach((part, pi) => {
               if (/^\d+$/.test(part) || (lessonNum === 5 && part.length <= 2)) return;
               const k = part.toLowerCase();
-              if (!seenDiag.has(k)) { seenDiag.add(k); items.push(part); }
+              if (!seenDiag.has(k)) {
+                seenDiag.add(k);
+                const en = resolveDiagramMeaning(part, rawLine, svgNodes, ni, pi, parts.length, lessonMeaningMap);
+                items.push({ de: part, en });
+              }
             });
           });
           if (items.length) {
@@ -5121,24 +5258,26 @@
             det.className = 'diag-audio-box';
             if (lessonNum <= 15 || items.length <= 14) det.open = true;
             const sum = document.createElement('summary');
-            sum.textContent = `🔊 Listen & English Pronunciation Guide (${items.length} phrases — Click any card to hear)`;
+            sum.textContent = `🔊 Listen, Meaning & Pronunciation Guide (${items.length} phrases — Click any card to hear)`;
             det.appendChild(sum);
             const aGrid = document.createElement('div');
             aGrid.className = 'diag-audio-grid';
-            items.slice(0, 18).forEach(phrase => {
+            items.slice(0, 18).forEach(entry => {
+              const phrase = entry.de;
+              const meaning = entry.en;
               const card = document.createElement('div');
               card.className = 'diag-audio-card';
               const playB = document.createElement('button');
               playB.type = 'button';
               playB.className = 'diag-audio-play';
               const sayText = germanSayIt(phrase);
-              playB.innerHTML = `<div><span class="diag-audio-de">${escHtml(phrase)}</span><span class="diag-audio-say">Say: ${escHtml(sayText)}</span></div><span aria-hidden="true">🔊</span>`;
+              playB.innerHTML = `<div><span class="diag-audio-de">${escHtml(phrase)}</span>${meaning ? `<span class="diag-audio-en">${escHtml(meaning)}</span>` : ''}<span class="diag-audio-say">Say: ${escHtml(sayText)}</span></div><span aria-hidden="true">🔊</span>`;
               playB.onclick = () => speakPhraseChip(phrase, card);
               card.appendChild(playB);
               card.appendChild(createSaveButton({
                 de: phrase,
                 say: sayText,
-                en: `${lesson.title} (${guide.diagramTitle || 'Visual Map'})`,
+                en: meaning || `${lesson.title} (${guide.diagramTitle || 'Visual Map'})`,
                 source: `L${String(lessonNum).padStart(2, '0')} Visual`,
                 modNum,
                 lessonNum
