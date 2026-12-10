@@ -2519,6 +2519,8 @@
     let GUIDES = null;
     let STORIES = null;
     let VOCAB = [];
+    let AUDIO_MANIFEST = null;
+    let AUDIO_MANIFEST_STRIPPED = null;
     let TODAY = null;
     let PROGRESS = { reps: {}, videos_watched: {}, dictation_correct: 0, daily_checklist: {}, lesson_practices: {}, story_words: {}, stories_done: {} };
     const OPEN_PRACTICE_LESSONS = new Set();
@@ -2674,6 +2676,16 @@
       return { pct: Math.round((hits / tWords.length) * 100), html };
     }
 
+    function lookupStudioAudioFile(text) {
+      if (!AUDIO_MANIFEST || !text) return '';
+      const k = String(text).replace(/[🔵🔴🟢🟡]/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
+      if (!k) return '';
+      if (AUDIO_MANIFEST[k]) return AUDIO_MANIFEST[k];
+      const stripped = k.replace(/^[.,!?;:"'„“()\[\]]+|[.,!?;:"'„“()\[\]]+$/g, '').trim();
+      if (AUDIO_MANIFEST[stripped]) return AUDIO_MANIFEST[stripped];
+      return AUDIO_MANIFEST_STRIPPED?.[stripped] || '';
+    }
+
     function speakGermanTTS(text, speed = SPEED) {
       return new Promise((resolve) => {
         if (!text || !('speechSynthesis' in window)) return resolve();
@@ -2683,8 +2695,9 @@
           utter.lang = 'de-DE';
           utter.rate = speed;
           const voices = window.speechSynthesis.getVoices();
-          const deVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith('de'));
-          if (deVoice) utter.voice = deVoice;
+          const deVoices = voices.filter(v => v.lang && v.lang.toLowerCase().startsWith('de'));
+          const preferred = deVoices.find(v => /google|natural|online|katja|conrad|tanja|amala|hedda|stefan/i.test(v.name)) || deVoices[0];
+          if (preferred) utter.voice = preferred;
           utter.onend = () => resolve();
           utter.onerror = () => resolve();
           window.speechSynthesis.speak(utter);
@@ -2694,11 +2707,35 @@
 
     function playFile(filename, speed = SPEED, fallbackText = '') {
       return new Promise((resolve) => {
+        try { if ('speechSynthesis' in window) window.speechSynthesis.cancel(); } catch {}
+        if (currentAudio) { currentAudio.pause(); currentAudio = null; }
+
+        const studioFile = lookupStudioAudioFile(fallbackText);
+        if (studioFile) {
+          const audio = new Audio('./audio/' + studioFile);
+          audio.playbackRate = speed;
+          currentAudio = audio;
+          audio.onended = () => resolve();
+          audio.onerror = () => {
+            if (IS_LOCAL && TODAY?.media_available !== false && filename) {
+              const localAud = new Audio('./media/' + encodeURIComponent(filename));
+              localAud.playbackRate = speed;
+              currentAudio = localAud;
+              localAud.onended = () => resolve();
+              localAud.onerror = () => speakGermanTTS(fallbackText, speed).then(resolve);
+              localAud.play().catch(() => speakGermanTTS(fallbackText, speed).then(resolve));
+            } else {
+              speakGermanTTS(fallbackText, speed).then(resolve);
+            }
+          };
+          audio.play().catch(() => speakGermanTTS(fallbackText, speed).then(resolve));
+          return;
+        }
+
         const canUseLocalMedia = IS_LOCAL && TODAY?.media_available !== false && !!filename;
         if (!canUseLocalMedia) {
           return speakGermanTTS(fallbackText, speed).then(resolve);
         }
-        if (currentAudio) { currentAudio.pause(); currentAudio = null; }
         const audio = new Audio('./media/' + encodeURIComponent(filename));
         audio.playbackRate = speed;
         currentAudio = audio;
@@ -4790,28 +4827,28 @@
     const PHON_DICT = {
       'guten': 'GOO-ten', 'gute': 'GOO-tuh', 'morgen': 'MOR-gen', 'morgens': 'MOR-gens',
       'tag': 'tahk', 'abend': 'AH-bent', 'abends': 'AH-bents', 'nacht': 'nakht',
-      'hallo': 'HAH-loh', 'hi': 'hy', 'moin': 'moyn', 'servus': 'ZER-voos',
-      'tschüss': 'tshyss', 'ciao': 'chow', 'bis': 'bis', 'bald': 'balt', 'später': 'SHPAY-ter',
-      'grüß': 'gryss', 'gott': 'got', 'grüezi': 'GRY-et-see',
-      'auf': 'owf', 'wiedersehen': 'VEE-der-zay-en', 'wiederhören': 'VEE-der-hur-en',
-      'schönen': 'SHUR-nen', 'noch': 'nokh', 'entschuldigung': 'ent-SHOOL-dee-goong',
+      'hallo': 'HAH-loh', 'hi': 'hy', 'moin': 'moyn', 'servus': 'ZEHR-voos',
+      'tschüss': 'chooss [ü]', 'ciao': 'chow', 'bis': 'bis', 'bald': 'balt', 'später': 'SHPAY-ter',
+      'grüß': 'grooss [ü]', 'gott': 'got', 'grüezi': 'GROO-et-see [ü]',
+      'auf': 'owf', 'wiedersehen': 'VEE-der-zay-en', 'wiederhören': 'VEE-der-hoe-ren [ö]',
+      'schönen': 'SHOE-nen [ö]', 'noch': 'nokh', 'entschuldigung': 'ent-SHOOL-dee-goong',
       'entschuldigen': 'ent-SHOOL-dee-gen', 'bitte': 'BIT-uh', 'danke': 'DAHN-kuh',
-      'vielen': 'FEE-len', 'dank': 'dank', 'schön': 'shurn', 'keine': 'KY-nuh', 'ahnung': 'AH-noong',
+      'vielen': 'FEE-len', 'dank': 'dank', 'schön': 'shoen [ö]', 'keine': 'KY-nuh', 'ahnung': 'AH-noong',
       'einen': 'EYE-nen', 'moment': 'moh-MENT', 'tut': 'toot', 'mir': 'meer', 'leid': 'lyt',
       'wie': 'vee', 'einmal': 'EYN-mahl', 'etwas': 'ET-vas', 'langsamer': 'LAHNG-zah-mer', 'langsam': 'LAHNG-zahm',
       'null': 'nool', 'eins': 'eyns', 'ein': 'eyn', 'zwei': 'tsvai', 'zwo': 'tsvoh', 'drei': 'dry', 'vier': 'feer',
-      'fünf': 'fynf', 'sechs': 'zeks', 'sieben': 'ZEE-ben', 'acht': 'akht', 'neun': 'noyn', 'zehn': 'tsayn',
-      'elf': 'elf', 'zwölf': 'tsvurlf', 'dreizehn': 'DRY-tsayn', 'vierzehn': 'FEER-tsayn',
-      'fünfzehn': 'FYNF-tsayn', 'sechzehn': 'ZEKH-tsayn', 'siebzehn': 'ZEEP-tsayn',
+      'fünf': 'foonf [ü]', 'sechs': 'zeks', 'sieben': 'ZEE-ben', 'acht': 'akht', 'neun': 'noyn', 'zehn': 'tsayn',
+      'elf': 'elf', 'zwölf': 'tsvoelf [ö]', 'dreizehn': 'DRY-tsayn', 'vierzehn': 'FEER-tsayn',
+      'fünfzehn': 'FOONF-tsayn [ü]', 'sechzehn': 'ZEKH-tsayn', 'siebzehn': 'ZEEP-tsayn',
       'achtzehn': 'AKHT-tsayn', 'neunzehn': 'NOYN-tsayn', 'zwanzig': 'TSVAN-tsikh',
-      'dreißig': 'DRY-sikh', 'vierzig': 'FEER-tsikh', 'fünfzig': 'FYNF-tsikh',
+      'dreißig': 'DRY-sikh', 'vierzig': 'FEER-tsikh', 'fünfzig': 'FOONF-tsikh [ü]',
       'sechzig': 'ZEKH-tsikh', 'siebzig': 'ZEEP-tsikh', 'achtzig': 'AKHT-tsikh',
       'neunzig': 'NOYN-tsikh', 'hundert': 'HOON-dert', 'tausend': 'TOW-zent',
       'ich': 'ikh', 'du': 'doo', 'er': 'ayr', 'sie': 'zee', 'es': 'es', 'wir': 'veer', 'ihr': 'eer',
       'bin': 'bin', 'bist': 'bist', 'ist': 'ist', 'sind': 'zint', 'seid': 'zyt', 'war': 'vahr', 'waren': 'VAH-ren',
       'habe': 'HAH-buh', 'hast': 'hast', 'hat': 'hat', 'haben': 'HAH-ben', 'habt': 'hapt', 'hatte': 'HAH-tuh',
-      'hätte': 'HEH-tuh', 'möchte': 'MURKH-tuh', 'möchten': 'MURKH-ten', 'gern': 'gairn', 'gerne': 'GAIR-nuh',
-      'kann': 'kan', 'können': 'KUR-nen', 'muss': 'moos', 'müssen': 'MY-sen', 'will': 'vil', 'darf': 'darf', 'soll': 'zol',
+      'hätte': 'HEH-tuh', 'möchte': 'MOEKH-tuh [ö]', 'möchten': 'MOEKH-ten [ö]', 'gern': 'gairn', 'gerne': 'GAIR-nuh',
+      'kann': 'kan', 'können': 'KOE-nen [ö]', 'muss': 'moos', 'müssen': 'MOO-sen [ü]', 'will': 'vil', 'darf': 'darf', 'soll': 'zol',
       'heiße': 'HY-suh', 'heißen': 'HY-sen', 'heißt': 'hyst', 'komme': 'KOM-uh', 'kommst': 'komst',
       'wohne': 'VOH-nuh', 'wohnst': 'vohnst', 'wohnen': 'VOH-nen', 'spreche': 'SHPRE-kheh', 'sprichst': 'shprikhst',
       'sprechen': 'SHPRE-khen', 'geht': 'gayt', 'dir': 'deer', 'ihnen': 'EE-nen', 'alles': 'AH-les', 'bestens': 'BES-tens',
@@ -4819,11 +4856,11 @@
       'der': 'dayr', 'die': 'dee', 'das': 'das', 'den': 'dayn', 'dem': 'daym', 'des': 'des',
       'ja': 'yah', 'nein': 'nyn', 'und': 'oont', 'oder': 'OH-der', 'aber': 'AH-ber', 'denn': 'den', 'sondern': 'ZON-dern',
       'mit': 'mit', 'aus': 'ows', 'bei': 'by', 'von': 'fon', 'zu': 'tsoo', 'zum': 'tsoom', 'zur': 'tsoor',
-      'für': 'fyr', 'durch': 'doorkh', 'ohne': 'OH-nuh', 'gegen': 'GAY-gen', 'seit': 'zyt', 'nach': 'nahkh', 'am': 'am', 'im': 'im', 'um': 'oom',
-      'joghurt': 'YO-gurt', 'vogel': 'FOH-gel', 'wien': 'veen', 'wasser': 'VAH-ser', 'zebra': 'TSAY-brah',
+      'für': 'foor [ü]', 'durch': 'doorkh', 'ohne': 'OH-nuh', 'gegen': 'GAY-gen', 'seit': 'zyt', 'nach': 'nahkh', 'am': 'am', 'im': 'im', 'um': 'oom',
+      'joghurt': 'YOH-goort', 'vogel': 'FOH-gel', 'wien': 'veen', 'wasser': 'VAH-ser', 'zebra': 'TSAY-brah',
       'zahl': 'tsahl', 'sport': 'shport', 'stadt': 'shtat', 'buch': 'bookh', 'männer': 'MEH-ner',
       'straße': 'SHTRAH-suh', 'fußball': 'FOOS-bal', 'café': 'ka-FAY', 'computer': 'kom-PYOO-ter',
-      'restaurant': 'res-toh-RAHN', 'friseur': 'free-ZUR', 'taxi': 'TAK-see', 'euro': 'OY-roh',
+      'restaurant': 'res-toh-RAHN', 'friseur': 'free-ZOE-r [ö]', 'taxi': 'TAK-see', 'euro': 'OY-roh',
       'uhr': 'oor', 'halb': 'halp', 'viertel': 'FEER-tel', 'mitternacht': 'MIT-ter-nakht',
       'vater': 'FAH-ter', 'mutter': 'MOO-ter', 'bruder': 'BROO-der', 'schwester': 'SHVES-ter',
       'sohn': 'zohn', 'tochter': 'TOKH-ter', 'kind': 'kint', 'kinder': 'KIN-der', 'eltern': 'EL-tern',
@@ -4834,20 +4871,20 @@
       'mich': 'mikh', 'dich': 'dikh', 'ihn': 'een', 'uns': 'oons', 'euch': 'oykh', 'ihm': 'eem', 'man': 'mahn',
       'gleis': 'glys', 'abfahrt': 'AHP-fart', 'ankunft': 'AHN-koonft', 'verspätung': 'fer-SHPAY-toong',
       'apotheke': 'ah-poh-TAY-kuh', 'rezept': 'reh-TSEPT', 'fieber': 'FEE-ber', 'husten': 'HOOS-ten', 'schnupfen': 'SHNOOP-fen',
-      'zeitung': 'TSY-toong', 'wohnung': 'VOH-noong', 'mädchen': 'MAYT-khen', 'brötchen': 'BRURT-khen',
-      'grüße': 'GRY-suh', 'freundlichen': 'FROYNT-likh-en', 'geehrte': 'geh-AYR-tuh', 'geehrter': 'geh-AYR-ter',
+      'zeitung': 'TSY-toong', 'wohnung': 'VOH-noong', 'mädchen': 'MAYT-khen', 'brötchen': 'BROET-khen [ö]',
+      'grüße': 'GROO-suh [ü]', 'freundlichen': 'FROYNT-likh-en', 'geehrte': 'geh-AYR-tuh', 'geehrter': 'geh-AYR-ter',
       'sehr': 'zayr', 'herren': 'HEH-ren', 'damen': 'DAH-men', 'frau': 'frow', 'herr': 'hehr',
-      'doppelzimmer': 'DOP-pel-tsim-er', 'frühstück': 'FRY-shtyk', 'überweisen': 'yy-ber-VY-zen',
+      'doppelzimmer': 'DOP-pel-tsim-er', 'frühstück': 'FROO-shtook [ü]', 'überweisen': 'oo-ber-VY-zen [ü]',
       'girokonto': 'ZHEE-roh-kon-toh', 'portemonnaie': 'port-mo-NAY', 'orange': 'oh-RAHN-zhuh',
       'beruflich': 'beh-ROOF-likh', 'verheiratet': 'fer-HY-rah-tet', 'sprachen': 'SHPRAH-khen', 'welche': 'VEL-kheh',
-      'müde': 'MY-duh', 'krank': 'krahnk', 'fährt': 'fairt', 'liest': 'leest', 'isst': 'ist', 'nimmt': 'nimt',
-      'groß': 'grohs', 'schwer': 'shvayr', 'leicht': 'lykht', 'teuer': 'TOY-er', 'günstig': 'GYN-stikh',
+      'müde': 'MOO-duh [ü]', 'krank': 'krahnk', 'fährt': 'fairt', 'liest': 'leest', 'isst': 'ist', 'nimmt': 'nimt',
+      'groß': 'grohs', 'schwer': 'shvayr', 'leicht': 'lykht', 'teuer': 'TOY-er', 'günstig': 'GOON-stikh [ü]',
       'quittung': 'KVIT-oong', 'bahnhof': 'BAHN-hohf', 'arzt': 'artst', 'ärztin': 'AIRTS-tin',
       'ersten': 'AIR-sten', 'dritten': 'DRIT-ten', 'siebten': 'ZEEP-ten', 'achten': 'AKH-ten', 'schmeckt': 'shmekt',
-      'kalt': 'kalt', 'heiß': 'hyss', 'frühling': 'FRY-ling', 'sommer': 'ZOM-er', 'herbst': 'herpst', 'winter': 'VIN-ter',
+      'kalt': 'kalt', 'heiß': 'hyss', 'frühling': 'FROO-ling [ü]', 'sommer': 'ZOM-er', 'herbst': 'herpst', 'winter': 'VIN-ter',
       'kleid': 'klyt', 'hose': 'HOH-zuh', 'mantel': 'MAHN-tel', 'schuhe': 'SHOO-uh', 'hemd': 'hemt',
       'paket': 'pah-KAYT', 'brief': 'breef', 'briefmarke': 'BREEF-mar-kuh', 'briefkasten': 'BREEF-kahs-ten',
-      'münchen': 'MYN-khen', 'köln': 'kurln', 'österreich': 'UR-ster-rykh', 'schweiz': 'shvyts',
+      'münchen': 'MOON-khen [ü]', 'köln': 'koeln [ö]', 'österreich': 'OE-ster-rykh [ö]', 'schweiz': 'shvyts',
       'deutsch': 'doych', 'deutschland': 'DOYCH-lant', 'englisch': 'ENG-lish', 'indien': 'IN-dee-en',
       'buchstabieren': 'bookh-shtah-BEE-ren', 'a': 'ah', 'b': 'beh', 'c': 'tseh', 'd': 'deh', 'e': 'eh', 'f': 'ef',
       'g': 'geh', 'h': 'hah', 'i': 'ee', 'j': 'yot', 'k': 'kah', 'l': 'el', 'm': 'em', 'n': 'en', 'o': 'oh', 'p': 'peh',
@@ -4892,8 +4929,8 @@
         .replace(/eu|äu/g, 'oy')
         .replace(/au/g, 'ow')
         .replace(/ä/g, 'eh')
-        .replace(/ö/g, 'ur')
-        .replace(/ü/g, 'y')
+        .replace(/ö/g, 'oe')
+        .replace(/ü/g, 'ue')
         .replace(/u/g, 'oo')
         .replace(/([a-z])d$/g, '$1t');
       return hasTrailingUh ? `${w}-uh` : w;
@@ -5043,7 +5080,7 @@
         // Quick speed bar for lesson audio examples
         const bar = document.createElement('div');
         bar.style.cssText = 'display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px;';
-        bar.innerHTML = `<span style="font-size:0.84rem;color:var(--muted);font-weight:700;">🔊 Click "Hear" on any example below — change speech speed anytime:</span>`;
+        bar.innerHTML = `<div><div style="font-size:0.84rem;color:var(--muted);font-weight:700;">🔊 Click "Hear" on any example below (Native German Neural Audio) — change speech speed anytime:</div><div style="font-size:0.75rem;color:var(--muted);margin-top:2px;">Say-It Key: <b>[ü]</b> = say "ee" with tight "oo" lips · <b>[ö]</b> = say "eh" with "oo" lips · <b>kh</b> = soft/throat ch</div></div>`;
         const spMini = document.createElement('div');
         spMini.className = 'speed-mini';
         [0.7, 0.85, 1.0].forEach(sp => {
@@ -5719,13 +5756,14 @@
         chromeBtn.onclick = () => alert('Running live on the web! Your spoken reps, dictations, and checkboxes auto-save in this browser.');
       }
 
-      const [cRes, cmRes, vRes, pRes, gRes, sRes] = await Promise.all([
+      const [cRes, cmRes, vRes, pRes, gRes, sRes, aRes] = await Promise.all([
         fetch('./data/curriculum.json'),
         fetch('./data/course_map.json'),
         fetch('./data/vocab.json'),
         fetch('./data/lesson_practices.json'),
         fetch('./data/lesson_guides.json'),
-        fetch('./data/module_stories.json')
+        fetch('./data/module_stories.json'),
+        fetch('./data/audio_manifest.json').catch(() => null)
       ]);
       CURRICULUM = await cRes.json();
       COURSE_MAP = await cmRes.json();
@@ -5733,6 +5771,12 @@
       PRACTICES = await pRes.json();
       GUIDES = await gRes.json();
       STORIES = await sRes.json();
+      AUDIO_MANIFEST = (aRes && aRes.ok) ? await aRes.json() : {};
+      AUDIO_MANIFEST_STRIPPED = {};
+      Object.entries(AUDIO_MANIFEST).forEach(([k, v]) => {
+        const sk = k.replace(/^[.,!?;:"'„“()\[\]]+|[.,!?;:"'„“()\[\]]+$/g, '').trim();
+        if (sk && !AUDIO_MANIFEST_STRIPPED[sk]) AUDIO_MANIFEST_STRIPPED[sk] = v;
+      });
 
       if (IS_LOCAL) {
         try { TODAY = await (await fetch('./api/today')).json(); } catch {}
