@@ -240,9 +240,40 @@
               "en": "No idea! Sorry.",
               "tag": "Street German",
               "audio": ""
+            },
+            {
+              "de": "Tut mir leid, das weiß ich leider nicht.",
+              "en": "I'm sorry, unfortunately I don't know that. (Polite Goethe Sprechen — NEVER use slang 'Keine Ahnung!' in the exam!)",
+              "tag": "Exam Standard",
+              "audio": ""
+            },
+            {
+              "de": "Wie bitte? Etwas langsamer, bitte!",
+              "en": "Pardon? A little slower, please! (NEVER say \"Was?\" = aggressive/rude!)",
+              "tag": "Polite Rescue",
+              "audio": ""
             }
           ],
-          "trap": "Never answer a misunderstood question with just \"Was?\" (= What?) to strangers — \"Was?\" sounds rude! Always say \"Wie bitte?\" (= Pardon?)."
+          "trap": "Never answer a misunderstood question with just \"Was?\" (= What?) to strangers — \"Was?\" sounds rude! Always say \"Wie bitte?\" (= Pardon?). · Avoid slang \"Keine Ahnung!\" AND NEVER say \"Was?\" (= rude/aggressive!) in the Goethe exam or with strangers — say \"Tut mir leid, das weiß ich leider nicht.\" or \"Wie bitte?\"!",
+          "table": {
+            "headers": [
+              "German Phrase / Rule",
+              "English Meaning",
+              "Exam & Usage Note"
+            ],
+            "rows": [
+              [
+                "Tut mir leid, das weiß ich leider nicht.",
+                "I'm sorry, unfortunately I don't know that.",
+                "Polite Goethe Exam phrase (use instead of slang \"Keine Ahnung!\")"
+              ],
+              [
+                "Wie bitte? (NEVER \"Was?\")",
+                "Pardon? (NEVER say blunt \"What?\")",
+                "\"Was?\" sounds aggressive/rude to strangers — ALWAYS ask \"Wie bitte?\""
+              ]
+            ]
+          }
         }
       ],
       "examVsStreet": {
@@ -285,7 +316,7 @@
         },
         {
           "title": "2. Teens 13–19 & The Two Drop Rules (16 & 17)",
-          "explanation": "From 13 to 19, stick the digit right in front of \"zehn\" (ten) — EXCEPT 16 and 17 shave off heavy consonants so they roll off the tongue fast: sechs + zehn loses the \"-s\" -> \"sechzehn\"; sieben + zehn loses the \"-en\" -> \"siebzehn\". Same exact drop happens at 60 (sechzig) and 70 (siebzig)!",
+          "explanation": "From 13 to 19, stick the digit right in front of \"zehn\" (ten) — EXCEPT 16 and 17 shave off heavy consonants so they roll off the tongue fast: sechs + zehn loses the \"-s\" -> \"sechzehn\"; sieben + zehn loses the \"-en\" -> \"siebzehn\". Same exact drop happens at 60 (sechzig) and 70 (siebzig)! Telephone rule: Say \"zwo\" instead of \"zwei\" on noisy phone calls so 2 (\"zwei\") is never misheard as 3 (\"drei\")!",
           "memoryTrick": "6 and 7 go on a diet before \"-zehn\" and \"-zig\": \"sechs\" drops S, \"sieben\" drops EN!",
           "examples": [
             {
@@ -386,6 +417,18 @@
               "de": "Der Bus braucht fünfundzwanzig Minuten.",
               "en": "The bus takes 25 minutes.",
               "tag": "Transit",
+              "audio": ""
+            },
+            {
+              "de": "sechsundvierzig",
+              "en": "46 = six-and-forty (NEVER mix up with 64 = vierundsechzig!)",
+              "tag": "Flip Check",
+              "audio": ""
+            },
+            {
+              "de": "Das Zimmer kostet nicht 25 Euro, sondern 52 Euro!",
+              "en": "The room does not cost €25, rather €52! (\"sondern\" overrides the first number in Goethe Hören!)",
+              "tag": "Hören Trap",
               "audio": ""
             }
           ],
@@ -504,9 +547,35 @@
               "en": "My name is Paul and I live on Mozartstraße.",
               "tag": "ß Rule",
               "audio": ""
+            },
+            {
+              "de": "D wie Dora, N wie Nordpol, S wie Samuel.",
+              "en": "D as in Dora, N as in Nordpol, S as in Samuel. (Phone spelling alphabet / Buchstabiertafel)",
+              "tag": "Phone Clarity",
+              "audio": ""
+            },
+            {
+              "de": "Die Quittung, Sport, Stadt, Buch, ich.",
+              "en": "Qu = \"kv\" (KVIT-oong); Sp/St at word start = \"Shp/Sht\" (\"Shport\", \"Shtat\"); ch after a/o/u = throat kh (\"Buch\"), after e/i = soft hiss (\"ich\").",
+              "tag": "Sound Rules",
+              "audio": ""
             }
           ],
-          "trap": "Missing capital letters on nouns is the #1 reason students lose points in Goethe Schreiben Teil 1 & Teil 2!"
+          "trap": "Missing capital letters on nouns is the #1 reason students lose points in Goethe Schreiben Teil 1 & Teil 2!",
+          "table": {
+            "headers": [
+              "German Phrase / Rule",
+              "English Meaning",
+              "Exam & Usage Note"
+            ],
+            "rows": [
+              [
+                "J – A – E vs E – I – A",
+                "J = \"Yot\", A = \"Ah\", E = \"Eh\", I = \"Ee\"",
+                "Remember A-E-I aloud = Ah-Eh-Ee; Y = Ypsilon!"
+              ]
+            ]
+          }
         }
       ],
       "examVsStreet": {
@@ -583,6 +652,12 @@
               "de": "Ich spreche ein bisschen Deutsch und fließend Englisch.",
               "en": "I speak a little German and fluent English.",
               "tag": "Bonus Polish",
+              "audio": ""
+            },
+            {
+              "de": "Ich bin Student. Ich komme aus Österreich.",
+              "en": "I am a student. I come from Austria. (Drop \"ein\" before professions & \"das\" before Österreich!)",
+              "tag": "No Article",
               "audio": ""
             }
           ],
@@ -662,9 +737,21 @@
               "en": "Good morning, Ms. Klein! How are you? – Good thanks, and you?",
               "tag": "Formal Standard",
               "audio": ""
+            },
+            {
+              "de": "Guten Tag, Herr Weber! Wie geht es Ihnen?",
+              "en": "Good day, Mr. Weber! How are you? (Polite formal Sie check-in)",
+              "tag": "Formal",
+              "audio": ""
+            },
+            {
+              "de": "Wie geht's? – Alles klar! / Alles bestens! / Alles fit?",
+              "en": "How's it going? – All good! / Everything's great! (Everyday street)",
+              "tag": "Street German",
+              "audio": ""
             }
           ],
-          "trap": "English trap: NEVER translate \"I am good\" as \"Ich bin gut!\" (that means \"I am skilled/moral\"!). For \"How are you?\", ALWAYS say \"Mir geht es gut!\" (= Things are going well for me) or short \"Gut, danke!\" (= Good, thanks!)."
+          "trap": "English trap: NEVER translate \"I am good\" as \"Ich bin gut!\" (that means \"I am skilled/moral\"!). For \"How are you?\", ALWAYS say \"Mir geht es gut!\" (= Things are going well for me) or short \"Gut, danke!\" (= Good, thanks!). · Never reply \"Ich bin gut!\" (= I am skilled/moral) — ALWAYS say \"Mir geht es gut!\" or \"Gut, danke!\""
         }
       ],
       "examVsStreet": {
@@ -721,6 +808,18 @@
               "en": "Do you have time?",
               "tag": "Polite Request Prep",
               "audio": ""
+            },
+            {
+              "de": "Wie heißen Sie?",
+              "en": "What is your name? (Polite: Pos 1 Wie -> Pos 2 heißen -> Sie)",
+              "tag": "W-Question",
+              "audio": ""
+            },
+            {
+              "de": "Welche Sprachen sprichst du?",
+              "en": "Which languages do you speak? (Whole idea block \"Welche Sprachen\" fills Slot #1, keeping Verb \"sprichst\" in Slot #2!)",
+              "tag": "Idea Block Pos 1",
+              "audio": ""
             }
           ],
           "trap": "Never say \"Tust du sprechen Deutsch?\" (\"Do you...\")! Use only the main verb directly in Slot #1: \"Sprechen Sie Deutsch?\""
@@ -760,9 +859,27 @@
               "en": "Where are you from (du) and where do you live (Sie)?",
               "tag": "Mixed Register",
               "audio": ""
+            },
+            {
+              "de": "Ich wohne in Frankfurt.",
+              "en": "I live in Frankfurt. (ich -> drop -en, add -e)",
+              "tag": "ich-Form",
+              "audio": ""
+            },
+            {
+              "de": "Ich komme aus Indien.",
+              "en": "I come from India. (ich + -e)",
+              "tag": "ich-Form",
+              "audio": ""
+            },
+            {
+              "de": "Wohnen Sie in Wien?",
+              "en": "Do you live in Vienna? (Formal Sie matches full infinitive \"-en\")",
+              "tag": "Sie-Question",
+              "audio": ""
             }
           ],
-          "trap": "Remember the two-step check: if the verb stem already ends in -s, -ss, -ß, or -z (heißen, tanzen, sitzen), \"du\" drops the \"s\" from \"-st\" -> \"du heißt\" (same as er heißt!)."
+          "trap": "Remember the two-step check: if the verb stem already ends in -s, -ss, -ß, or -z (heißen, tanzen, sitzen), \"du\" drops the \"s\" from \"-st\" -> \"du heißt\" (same as er heißt!). · Casual speech drops final \"-e\" (\"Ich hab\" / \"Ich wohn\"), but ALWAYS write the full \"-e\" (\"Ich habe\" / \"Ich wohne\") on Goethe exams!"
         }
       ],
       "examVsStreet": {
@@ -804,6 +921,18 @@
               "de": "Herr Schmidt, wo wohnen Sie jetzt?",
               "en": "Mr. Schmidt, where do you live now?",
               "tag": "Capital Sie",
+              "audio": ""
+            },
+            {
+              "de": "Tobias, welche Sprachen sprichst du?",
+              "en": "Tobias, which languages do you speak? (First name / friend -> du)",
+              "tag": "du vs Sie",
+              "audio": ""
+            },
+            {
+              "de": "🟢 Das Buch ist neu. Es ist billig.",
+              "en": "The book is new. It is cheap. (das-noun replaced by pronoun \"es\")",
+              "tag": "Pronoun Match",
               "audio": ""
             }
           ],
@@ -889,6 +1018,12 @@
               "en": "He sleeps until 9 and then takes the bus. (Both irregular!)",
               "tag": "Irregular",
               "audio": ""
+            },
+            {
+              "de": "Was studierst du?",
+              "en": "What are you studying at university? (-ieren verbs like studieren are 100% regular — no vowel change!)",
+              "tag": "-ieren Verb",
+              "audio": ""
             }
           ],
           "trap": "Look closely at \"nehmen\" (to take): it doesn’t just turn e->i, it also swallows the silent \"h\" and doubles the \"m\" -> \"du nimmst, er nimmt\" (NOT \"nehmst\"!)."
@@ -928,6 +1063,24 @@
               "en": "Where does he work? – He works at Siemens.",
               "tag": "Work",
               "audio": ""
+            },
+            {
+              "de": "Du spielst Fußball.",
+              "en": "You play football. (Regular stem spiel + -st)",
+              "tag": "Regular",
+              "audio": ""
+            },
+            {
+              "de": "Du arbeitest viel. Er antwortet schnell.",
+              "en": "You work a lot. He answers fast. (Stems ending in -t/-d take \"-e-\" cushion!)",
+              "tag": "-e- Cushion",
+              "audio": ""
+            },
+            {
+              "de": "Wie findest du Berlin? Er öffnet die Tür.",
+              "en": "How do you find Berlin? He opens the door. (find- & öffn- insert \"-e-\" cushion!)",
+              "tag": "-e- Cushion",
+              "audio": ""
             }
           ],
           "trap": "Never write \"du arbeitst\" or \"es kostt\"! Look at the last letter of the stem (arbeit-, kost-, find-): ends in T or D? Put \"-est / -et\"!"
@@ -966,6 +1119,12 @@
               "de": "Was liest du gern? – Ich lese Krimis.",
               "en": "What do you like to read? – I read crime novels.",
               "tag": "e->ie",
+              "audio": ""
+            },
+            {
+              "de": "Er hilft seiner Mutter.",
+              "en": "He helps his mother. (helfen: e -> i for du hilfst, er/sie/es hilft!)",
+              "tag": "Stem e->i",
               "audio": ""
             }
           ],
@@ -1011,6 +1170,18 @@
               "de": "Die Fahrkarte kostet neunundvierzig Euro neunzig.",
               "en": "The train ticket costs 49.90 €.",
               "tag": "Hören Price",
+              "audio": ""
+            },
+            {
+              "de": "neunzehnhundertachtundachtzig",
+              "en": "1988 (Years 1100–1999 ALWAYS split into hundreds: neunzehn-hundert-...)",
+              "tag": "Year Rule",
+              "audio": ""
+            },
+            {
+              "de": "hunderttausend",
+              "en": "100,000 (100 + 1000 joined as one word)",
+              "tag": "Big Number",
               "audio": ""
             }
           ],
@@ -1296,9 +1467,15 @@
               "en": "Look strictly at the LAST piece: Papier (das), Marke (-e -> die)!",
               "tag": "Compound Rule",
               "audio": ""
+            },
+            {
+              "de": "🟢 Das Mädchen öffnet 🔴 die Haustür.",
+              "en": "The girl opens the front door. (-chen -> ALWAYS das Mädchen; compound Haustür copies last noun die Tür!)",
+              "tag": "Suffix + Compound",
+              "audio": ""
             }
           ],
-          "trap": "Never say \"das Kinder\" or \"das Bücher\"! As soon as there is 2 or more, Nominative & Accusative definite article MUST be \"die\"!"
+          "trap": "Never say \"das Kinder\" or \"das Bücher\"! As soon as there is 2 or more, Nominative & Accusative definite article MUST be \"die\"! · All days, months, seasons, and weather words take 🔵 der (der Montag, der Mai, der Sommer, der Regen) — ONLY exception: 🟢 das Jahr (year)!"
         }
       ],
       "examVsStreet": {
@@ -1534,6 +1711,36 @@
               "en": "The clinic is open from 8 to 12 o’clock.",
               "tag": "Goethe Lesen",
               "audio": ""
+            },
+            {
+              "de": "Der Zug fährt um sechzehn Uhr zweiundzwanzig ab.",
+              "en": "The train departs at 16:22 (sechzehn = 16, zweiundzwanzig = 22).",
+              "tag": "24h Clock",
+              "audio": ""
+            },
+            {
+              "de": "Der Film beginnt um 19 Uhr.",
+              "en": "The film starts at 7 PM. (\"um\" = exact clock time)",
+              "tag": "um + Clock",
+              "audio": ""
+            },
+            {
+              "de": "Wir lernen am Samstag.",
+              "en": "We study on Saturday. (\"am\" = days/dates/Morgen/Abend)",
+              "tag": "am + Day",
+              "audio": ""
+            },
+            {
+              "de": "Ich fahre im November nach Köln.",
+              "en": "I am going to Cologne in November. (\"im\" = months/seasons)",
+              "tag": "im + Month",
+              "audio": ""
+            },
+            {
+              "de": "Ich schlafe in der Nacht.",
+              "en": "I sleep at night. (ONLY daypart exception: NEVER \"am Nacht\" — ALWAYS \"in der Nacht\"!)",
+              "tag": "Trap Exception",
+              "audio": ""
             }
           ],
           "trap": "Never say \"am Nacht\" or \"in Montag\"! Days ALWAYS take \"am\", clock times ALWAYS take \"um\", night ALWAYS takes \"in der Nacht\"!"
@@ -1607,6 +1814,18 @@
               "en": "It is already 7:45 (quarter to 8) — the movie starts soon!",
               "tag": "Casual Clock",
               "audio": ""
+            },
+            {
+              "de": "Treffen wir uns um halb fünf?",
+              "en": "Shall we meet at 4:30 / 16:30? (\"halb fünf\" = halfway TO 5 = 4:30!)",
+              "tag": "Halb Rule",
+              "audio": ""
+            },
+            {
+              "de": "Es ist fünf nach halb zwölf.",
+              "en": "It is 11:35 (five minutes PAST 11:30 = 11:35).",
+              "tag": "Mixed Clock",
+              "audio": ""
             }
           ],
           "trap": "English \"half five\" (slang British = 5:30) is the EXACT OPPOSITE of German \"halb fünf\" (4:30)! Double-check every single halb prompt in Goethe Hören!"
@@ -1645,6 +1864,12 @@
               "de": "Das ist Julia. Das ist ihr Buch (🟢) und das ist ihre Mutter (🔴).",
               "en": "Owner = Julia (ihr). Buch = neuter (no -e), Mutter = feminine (-e)!",
               "tag": "L24 Worksheet",
+              "audio": ""
+            },
+            {
+              "de": "Das ist meine Tochter. Das sind unsere Kinder.",
+              "en": "That is my daughter (🔴 die -> meine). These are our children (🟡 Pl. -> unsere).",
+              "tag": "Fem & Plural -e",
               "audio": ""
             }
           ],
@@ -1894,6 +2119,18 @@
               "en": "Can you please help me? (Sprechen Teil 3 superstar!)",
               "tag": "Sprechen Teil 3",
               "audio": ""
+            },
+            {
+              "de": "Ich möchte Arzt werden.",
+              "en": "I would like to become a doctor. (Profession after \"werden\" drops article too!)",
+              "tag": "No Article",
+              "audio": ""
+            },
+            {
+              "de": "Wir möchten heute Pizza essen.",
+              "en": "We would like to eat pizza today. (NEVER put \"zu\" before the end infinitive after a modal verb!)",
+              "tag": "No \"zu\" Trap",
+              "audio": ""
             }
           ],
           "trap": "Watch THREE common traps: (1) Saying \"er willt / er kannt / er musst\" -> WRONG, zero -t on modals! (2) Saying \"nicht müssen\" = \"must NOT\" -> WRONG! In German, `müssen + nicht` = \"don’t have to\" (optional!). To forbid (\"must NOT\"), ALWAYS use **`nicht dürfen`** (`Sie dürfen hier nicht fotografieren` = No photos allowed!)."
@@ -1959,7 +2196,7 @@
       "sections": [
         {
           "title": "1. Food/Drink Ordering Patterns + \"Zusammen oder getrennt?\"",
-          "explanation": "Use Accusative right after \"nehmen / möchten / hätten gern\": `eine Cola` (🔴 die Cola), `einen Kaffee` (🔵 der Kaffee), `ein Bier` (🟢 das Bier), `eine Pizza` (🔴 die Pizza). Notice \"Speisekarte\" (`🔴 die Speisekarte`) combines `Speise` (food) + `Karte` (card -> female `-e`!).",
+          "explanation": "Use Accusative right after \"nehmen / möchten / hätten gern\": `eine Cola` (🔴 die Cola), `einen Kaffee` (🔵 der Kaffee), `ein Bier` (🟢 das Bier), `eine Pizza` (🔴 die Pizza). Notice \"Speisekarte\" (`🔴 die Speisekarte`) combines `Speise` (food) + `Karte` (card -> female `-e`!). Reading sign trap: \"Heute Ruhetag\" means the shop/café is CLOSED today (day of rest) — you cannot eat there today (\"Falsch\").",
           "memoryTrick": "Round-up tipping trick in Germany: NEVER leave coins quietly on the table like in the US if you want to say thank you — wait until the waiter names the total (`18,20 €`), hand over a `20 €` note, and IMMEDIATELY say **`\"Machen Sie 20, bitte!\"`** or **`\"Stimmt so!\"`** right when handing the bill!",
           "examples": [
             {
@@ -2139,6 +2376,12 @@
               "de": "Wie oft lernen Sie Deutsch? – Einmal am Tag, eine Stunde lang.",
               "en": "How often? Once a day!",
               "tag": "Frequency",
+              "audio": ""
+            },
+            {
+              "de": "Ab wann hast du Urlaub?",
+              "en": "Starting when are you on vacation? (\"Ab wann\" = future start vs \"Seit wann\" = past continuing now)",
+              "tag": "ab vs seit",
               "audio": ""
             }
           ],
@@ -2433,6 +2676,12 @@
               "en": "mit dem (Dativ) · in die Stadt (Wohin=Akk) · im (= in dem, Wo=Dat)!",
               "tag": "Two-Way Contrast",
               "audio": ""
+            },
+            {
+              "de": "Das Geschenk ist für meinen Vater.",
+              "en": "The gift is for my father. (\"für\" ALWAYS triggers Accusative -> der Vater becomes meinen Vater!)",
+              "tag": "für + Akk",
+              "audio": ""
             }
           ],
           "trap": "Never say \"Ich gehe nach Bahnhof\" or \"Ich gehe zu Berlin\"! Cities/Countries/links/rechts = **`nach`** (`nach Berlin, nach links`); Places in town (`Bank, Bahnhof, Supermarkt, Arzt`) = **`zum / zur`** (`zum Arzt`, NOT `nach Arzt`)!"
@@ -2510,6 +2759,12 @@
               "de": "Ich habe in meinem Brief viele Fehler entdeckt.",
               "en": "entdecken -> entdeckt (NEVER geentdeckt!).",
               "tag": "No-ge Trap",
+              "audio": ""
+            },
+            {
+              "de": "Gestern habe ich viel eingekauft.",
+              "en": "Yesterday I shopped a lot. (Separable \"ein-\" squeezes \"-ge-\" inside -> eingekauft!)",
+              "tag": "Separable Perfekt",
               "audio": ""
             }
           ],
@@ -2595,6 +2850,12 @@
               "en": "Object \"keinen Urlaub\" stays INSIDE before \"gemacht\"!",
               "tag": "L44 Negation",
               "audio": ""
+            },
+            {
+              "de": "Er ist mit Petra nach Spanien geflogen.",
+              "en": "He flew to Spain with Petra. (Flying = A->B movement -> auxiliary \"ist\")",
+              "tag": "sein + Movement",
+              "audio": ""
             }
           ],
           "trap": "Never leave English word order `\"Ich habe gegessen zu Mittag\"` (`Partizip II` sitting in the middle)! Put ALL details BEFORE the final participle (`Ich habe zu Mittag gegessen`)!"
@@ -2679,6 +2940,12 @@
               "en": "werden (state change -> ist geworden) · helfen -> geholfen!",
               "tag": "L46 Strong Verbs",
               "audio": ""
+            },
+            {
+              "de": "Er hat bis 18 Uhr gearbeitet.",
+              "en": "He worked until 6 PM. (Stems ending in -t/-d keep cushion \"-et\" -> gearbeitet!)",
+              "tag": "-et Ending",
+              "audio": ""
             }
           ],
           "trap": "Top 4 misspelled A1 Partizip II words: `gestudiert` (wrong -> **`studiert`**), `geverstanden` (wrong -> **`verstanden`**), `geessen` (wrong -> **`gegessen`**), `gekommt` (wrong -> **`gekommen`**)!"
@@ -2743,7 +3010,7 @@
       "sections": [
         {
           "title": "1. Reading Aisles, Store Signs & Weights (Gramm, Kilo, Liter, Flasche, Packung)",
-          "explanation": "At German deli counters (Käsetheke / Fleischtheke), quantities NEVER use \"of / von\" in the middle — just number/weight + noun: \"Zweihundert Gramm Käse, bitte!\" (= 200 grams of cheese, please — NEVER \"200 Gramm von Käse\"!).",
+          "explanation": "At German deli counters (Käsetheke / Fleischtheke), quantities NEVER use \"of / von\" in the middle — just number/weight + noun: \"Zweihundert Gramm Käse, bitte!\" (= 200 grams of cheese, please — NEVER \"200 Gramm von Käse\"!). Department sign guide: Drogerie & Waschmittel (e.g., Lippenstift, Waschpulver) are often in the \"1. Stock\" (1st floor).",
           "memoryTrick": "**Zero \"von\" for Weights:** English says \"a bottle OF water / 200 grams OF cheese\" — German drops \"of\" cleanly: **`eine Flasche Wasser`**, **`200 Gramm Käse`**, **`eine Tasse Kaffee`**!",
           "examples": [
             {
@@ -2796,6 +3063,12 @@
               "en": "Season uses `im` + V2 inversion!",
               "tag": "Seasons",
               "audio": ""
+            },
+            {
+              "de": "Heute 28 Grad und kein Regen, nur sonnig — nein, es regnet nicht.",
+              "en": "Today 28 degrees and no rain, only sunny — no, it is not raining.",
+              "tag": "Weather Reading",
+              "audio": ""
             }
           ],
           "trap": "Never say \"Es ist regnen\" or \"Ich bin kalt\"! Weather/temperature on you uses Dative: **`Mir ist kalt!`** (to me it is cold), NOT \"Ich bin kalt\" (which means \"I am an emotionally cold person\")!"
@@ -2834,6 +3107,12 @@
               "de": "Tut mir leid, heute kann ich nicht, denn ich muss lange arbeiten.",
               "en": "ADUSO `denn` keeps `[ich Pos 1] [muss Pos 2]` cleanly — instant style upgrade!",
               "tag": "ADUSO + den/kann",
+              "audio": ""
+            },
+            {
+              "de": "Willst du mitkommen?",
+              "en": "Do you want to come along? (Separable infinitive stays glued together after modal verb \"Willst\" at Pos End!)",
+              "tag": "Modal + Separable",
               "audio": ""
             }
           ],
@@ -2918,6 +3197,18 @@
               "de": "Ich trinke gern Tee, aber lieber trinke ich Kaffee.",
               "en": "Essential `gern -> lieber` upgrade for Goethe Sprechen!",
               "tag": "Preference Ladder",
+              "audio": ""
+            },
+            {
+              "de": "Gefällt dir das Hemd?",
+              "en": "Do you like the shirt? (\"gefallen\" ALWAYS triggers Dative mir/dir/Ihnen!)",
+              "tag": "gefallen + Dat",
+              "audio": ""
+            },
+            {
+              "de": "Die Schuhe gefallen mir, aber lieber trage ich Turnschuhe!",
+              "en": "I like the shoes (plural -> gefallen mir), but I prefer wearing sneakers (\"lieber\", NEVER \"mehr gern\")!",
+              "tag": "Plural + lieber",
               "audio": ""
             }
           ],
@@ -3022,7 +3313,7 @@
       "sections": [
         {
           "title": "1. Department Store Signs (\"EG / 1. OG / Umkleidekabine / Kasse\")",
-          "explanation": "German malls label floors starting at **`EG` = Erdgeschoss** (Ground Floor — NOT 1st floor!), then **`1. OG` = 1. Obergeschoss** (one flight UP, what Americans call 2nd floor!), **`2. OG`**, etc., and **`UG` = Untergeschoss** (Basement)! Look for **`die Umkleide / Umkleidekabine`** (fitting room) and **`reduziert / Sonderangebot`** (on sale).",
+          "explanation": "German malls label floors starting at **`EG` = Erdgeschoss** (Ground Floor — NOT 1st floor!), then **`1. OG` = 1. Obergeschoss** (one flight UP, what Americans call 2nd floor!), **`2. OG`**, etc., and **`UG` = Untergeschoss** (Basement)! Look for **`die Umkleide / Umkleidekabine`** (fitting room) and **`reduziert / Sonderangebot`** (on sale). Clothing store sign tip: \"2. OG\" (2. Obergeschoss = 2nd upper floor) is typically where Damenmode & Kleider (dresses) are located.",
           "memoryTrick": "**European Floor Trap:** `EG = 0` (Ground), `1. OG = +1 up`! And for verbs at the fitting room: **`anprobieren`** = try ON (`Ich probiere die Hose an`); **`passen`** = fit right (Dativ: `Die Jacke passt mir gut!`); **`stehen`** = suit/look good on you (Dativ: `Blau steht dir gut!`)!",
           "examples": [
             {
@@ -3113,6 +3404,12 @@
               "en": "Clean sequence + `-s` habit with V2 inversion!",
               "tag": "L57 Worksheet",
               "audio": ""
+            },
+            {
+              "de": "Jetzt will ich nicht arbeiten.",
+              "en": "Now I do not want to work. (Time-first inversion keeps \"will\" in Pos 2, \"nicht\" before infinitive!)",
+              "tag": "Inversion + nicht",
+              "audio": ""
             }
           ],
           "trap": "Never capitalize `morgens / abends / samstags` in the middle of a sentence — unlike `der Morgen / der Abend / der Samstag`, adding `-s` converts the noun into a lowercase adverb!"
@@ -3191,9 +3488,15 @@
               "en": "Formal Sie imperatives!",
               "tag": "Prescription",
               "audio": ""
+            },
+            {
+              "de": "Gute Besserung!",
+              "en": "Get well soon! (Essential sympathetic wish whenever someone is sick)",
+              "tag": "Daily Phrase",
+              "audio": ""
             }
           ],
-          "trap": "Don’t confuse `das Rezept` at a doctor’s office (medical prescription for the `Apotheke`!) with `das Rezept` in the kitchen (cooking recipe) — same word in German! Also bring your **`Krankenkassenkarte`** (health insurance card)!"
+          "trap": "Don’t confuse `das Rezept` at a doctor’s office (medical prescription for the `Apotheke`!) with `das Rezept` in the kitchen (cooking recipe) — same word in German! Also bring your **`Krankenkassenkarte`** (health insurance card)! · Doctor hours trap: \"vormittags\" = morning ONLY (before noon) — never afternoon!"
         }
       ],
       "examVsStreet": {
@@ -3255,7 +3558,7 @@
       "sections": [
         {
           "title": "1. Reading Scenario Clues Line-by-Line",
-          "explanation": "Decode Worksheet L61 + official Goethe Formular fields accurately: `Nachname` (family/last name), `Vorname` (given name), `Straße / Hausnummer`, `PLZ / Wohnort` (5-digit postal code + city), `Geburtsdatum` (DD.MM.YYYY), `Staatsangehörigkeit` (citizenship/nationality adjective e.g. *Italienisch / Indisch* or country accepted), `Reiseziel` (destination city), `Anzahl der Personen` (total group count!), `Zahlungsart` (`bar` cash vs `Kreditkarte` / `Überweisung` bank transfer).",
+          "explanation": "Decode Worksheet L61 + official Goethe Formular fields accurately: `Nachname` (family/last name), `Vorname` (given name), `Straße / Hausnummer`, `PLZ / Wohnort` (5-digit postal code + city), `Geburtsdatum` (DD.MM.YYYY), `Staatsangehörigkeit` (citizenship/nationality adjective e.g. *Italienisch / Indisch* or country accepted), `Reiseziel` (destination city), `Anzahl der Personen` (total group count!), `Zahlungsart` (`bar` cash vs `Kreditkarte` / `Überweisung` bank transfer). Form trap check: \"with 2 friends\" means TOTAL = 3 persons! Always copy exact umlauts (like \"Müller\").",
           "memoryTrick": "**Check \"Vor-\" vs \"Nach-\":** **`Vorname`** comes **BEFORE (`vor`)** (`Martha`), **`Nachname`** comes **AFTER (`nach`)** (`Müller`)! And watch group math: **\"Martha + 2 friends = 3\"** (`Ich und meine Frau = 2`)!",
           "examples": [
             {
@@ -3370,7 +3673,7 @@
       "sections": [
         {
           "title": "1. Worksheet L64 Ad Walkthrough & Goethe Lesen Trap Prevention",
-          "explanation": "Inspect the exact L64 classified ad: **`Hamburg/Altona, 3ZKB, AB, OG, 2 Blk., 85m², Miete: Euro 800,- mit NK, frei ab Okt 2018`**. Notice EVERY fact hidden inside 12 short words: Location = Hamburg-Altona; Size = 3 rooms + kitchen + bathroom (`85 m²`); Floors/Features = Upper floor (`OG`), Old building (`AB`), **2 Balconies** (`2 Blk.`); Cost = **`800 € INCLUDING utilities (mit NK = Warmmiete!)`**; Move-in = October.",
+          "explanation": "Inspect the exact L64 classified ad: **`Hamburg/Altona, 3ZKB, AB, OG, 2 Blk., 85m², Miete: Euro 800,- mit NK, frei ab Okt 2018`**. Notice EVERY fact hidden inside 12 short words: Location = Hamburg-Altona; Size = 3 rooms + kitchen + bathroom (`85 m²`); Floors/Features = Upper floor (`OG`), Old building (`AB`), **2 Balconies** (`2 Blk.`); Cost = **`800 € INCLUDING utilities (mit NK = Warmmiete!)`**; Move-in = October. Rental ad math: \"800,- MIT NK\" = utilities included (Warmmiete); Kaltmiete = base rent WITHOUT Nebenkosten (utilities).",
           "memoryTrick": "**Three Big Housing Traps in Goethe Lesen:** (1) **\"800 € kalt / zzgl. NK\"** means utilities cost **EXTRA** (NOT included!), whereas **\"800 € warm / mit NK / inkl. NK\"** means utilities ARE **included**! (2) Watch **\"Haustiere nicht erlaubt\"** = NO pets! (3) **\"Nichtraucher\"** = No smokers!",
           "examples": [
             {
@@ -3408,7 +3711,7 @@
       "sections": [
         {
           "title": "1. Worksheet L65 Timetable Analysis + Useful Ticket Counter Phrases",
-          "explanation": "Check all 5 questions from Worksheet L65: `Abfahrt` (`10:39 Uhr`), `Ankunft` (`12:21 Uhr`), `Muss man umsteigen?` (`Nein` — direct connection!), `Auf welchem Gleis?` (`Auf Gleis 5`), `Sparangebot` (`49,90 Euro`). When buying in person at a `Reisezentrum` or ticket machine, specify: **`einfache Fahrt`** (one-way) vs **`Hin und zurück`** (round-trip)!",
+          "explanation": "Check all 5 questions from Worksheet L65: `Abfahrt` (`10:39 Uhr`), `Ankunft` (`12:21 Uhr`), `Muss man umsteigen?` (`Nein` — direct connection!), `Auf welchem Gleis?` (`Auf Gleis 5`), `Sparangebot` (`49,90 Euro`). When buying in person at a `Reisezentrum` or ticket machine, specify: **`einfache Fahrt`** (one-way) vs **`Hin und zurück`** (round-trip)! DB train sign check: \"Umstiege: 0\" = direct connection (no train transfer / umsteigen needed).",
           "memoryTrick": "**Remember the Station Pairs:** **`ab-fahren`** = depart (`Abfahrt`) vs **`an-kommen`** = arrive (`Ankunft`); **`ein-steigen`** (get ON), **`aus-steigen`** (get OFF), **`um-steigen`** (SWITCH trains — *um* = change/switch!)! And notice **`auf Gleis 5`** uses `auf` (OR `von Gleis 5`)!",
           "examples": [
             {
@@ -3461,9 +3764,27 @@
               "en": "Warm, confident interaction gets instant examiner smiles.",
               "tag": "Sprechen Teil 3",
               "audio": ""
+            },
+            {
+              "de": "Wir treffen uns um halb fünf auf Gleis sieben.",
+              "en": "We meet at 4:30 (16:30) on platform 7.",
+              "tag": "Hören Check",
+              "audio": ""
+            },
+            {
+              "de": "Ich habe meiner Mutter gestern einen Brief geschickt.",
+              "en": "I sent my mother a letter yesterday. (Dativ recipient \"meiner Mutter\" + Akkusativ object \"einen Brief\" + Perfekt!)",
+              "tag": "Final Grammar",
+              "audio": ""
+            },
+            {
+              "de": "Wir sind am Samstag nach Köln gefahren.",
+              "en": "We went to Cologne on Saturday. (TeKaMoLo: Time before Place + \"sind ... gefahren\")",
+              "tag": "Final Word Order",
+              "audio": ""
             }
           ],
-          "trap": "Never leave ANY box empty on the Hören or Lesen answer sheet (`Antwortbogen`) — there is NO penalty for wrong guesses! Always guess smartly in the final 60 seconds if unsure!"
+          "trap": "Never leave ANY box empty on the Hören or Lesen answer sheet (`Antwortbogen`) — there is NO penalty for wrong guesses! Always guess smartly in the final 60 seconds if unsure! · Reading trap: \"Pro Tag 4 Euro\" = 4 euros per day (NOT free / kostenlos!)."
         }
       ],
       "examVsStreet": {

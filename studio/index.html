@@ -1870,6 +1870,42 @@
       padding: 20px 22px;
       margin-top: 24px;
     }
+    .lesson-res-strip {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .lesson-res-lbl {
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-right: 4px;
+    }
+    .res-link-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      min-height: 34px;
+      border-radius: 9px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      border: 1px solid var(--border-strong);
+      background: #f8fafc;
+      color: #0f172a;
+      cursor: pointer;
+      text-decoration: none;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .res-link-btn:hover { border-color: var(--emerald); background: #f0fdf4; color: var(--emerald-dark); }
+    .res-link-btn.yt { background: #fff1f2; border-color: #fecdd3; color: #be123c; }
+    .res-link-btn.yt:hover { background: #ffe4e6; border-color: #fb7185; }
     .exam-street-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -4115,9 +4151,8 @@
       const checked = new Set(TODAY?.checked_lessons || []);
       if (stats.allSolved && !checked.has(lessonNum)) {
         await toggleSyllabusLesson(lessonNum, true);
-      } else {
-        renderLessonPracticePanel(lessonNum, panelEl, cardEl);
       }
+      renderLessonPracticePanel(lessonNum, panelEl, cardEl);
     }
 
     function buildUmlautMini(targetInputFn) {
@@ -4136,6 +4171,23 @@
     function renderLessonPracticePanel(lessonNum, panelEl, cardEl) {
       const { pData, total, solvedCount, solvedMap, allSolved } = getLessonPracticeStats(lessonNum);
       if (!panelEl) return;
+
+      // Sync outer Lesson Hero badges when viewing single-lesson mode
+      if (!cardEl && CURRENT_LESSON_NUM === lessonNum) {
+        const doneNow = new Set(TODAY?.checked_lessons || []).has(lessonNum);
+        const hTag = document.getElementById('lessonHeroPracTag');
+        const tBtn = document.getElementById('lessonTabPracBtn');
+        const pTag = document.getElementById('lessonPracHeaderTag');
+        if (hTag) {
+          hTag.className = `tag tabular ${doneNow ? 'done' : ''}`;
+          hTag.textContent = doneNow ? '✓ Passed' : `Practice ${solvedCount}/${total}`;
+        }
+        if (tBtn) tBtn.textContent = `2. Practice Test (${solvedCount}/${total})`;
+        if (pTag) {
+          pTag.className = `tag tabular ${doneNow ? 'done' : ''}`;
+          pTag.textContent = doneNow ? `✓ Lesson Passed (${solvedCount}/${total})` : `Pass ${solvedCount} / ${total} to auto-complete`;
+        }
+      }
 
       // Update mini bar in parent card header too
       if (cardEl) {
@@ -5161,7 +5213,21 @@
       const body = document.getElementById('lessonDetailBody');
       body.innerHTML = '';
 
-      // 1. Hero Card (Title + Big Idea + Illustrated Visual Banner)
+      // 1. Hero Card (Title + Big Idea + Resources + Illustrated Visual Banner)
+      const resButtons = [];
+      if (lesson.url) {
+        resButtons.push(`<button type="button" class="res-link-btn yt" onclick="openInChrome('${escHtml(lesson.url)}')">▶ Watch Lesson Video (L${String(lessonNum).padStart(2, '0')})</button>`);
+      }
+      if (lesson.worksheet_url) {
+        resButtons.push(`<button type="button" class="res-link-btn" onclick="openInChrome('${escHtml(lesson.worksheet_url)}')">📄 Lesson Worksheet (PDF)</button>`);
+      }
+      if (mod.shadowing_video?.url) {
+        resButtons.push(`<button type="button" class="res-link-btn" onclick="openInChrome('${escHtml(mod.shadowing_video.url)}')">🎧 ${escHtml(mod.shadowing_video.title || 'Module Shadowing Video')}</button>`);
+      }
+      if (mod.extra_video?.url) {
+        resButtons.push(`<button type="button" class="res-link-btn" onclick="openInChrome('${escHtml(mod.extra_video.url)}')">🎬 ${escHtml(mod.extra_video.title || 'Extra Native Audio')}</button>`);
+      }
+
       const hero = document.createElement('div');
       hero.className = 'lesson-hero-shell';
       hero.innerHTML = `
@@ -5169,7 +5235,7 @@
           <div>
             <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px;">
               <span class="cube-mod-num ${isDone ? 'done' : ''}">Module ${modNum} · L${String(lessonNum).padStart(2, '0')}</span>
-              <span class="tag tabular ${isDone ? 'done' : ''}">${isDone ? '✓ Passed' : `Practice ${solvedCount}/${total}`}</span>
+              <span id="lessonHeroPracTag" class="tag tabular ${isDone ? 'done' : ''}">${isDone ? '✓ Passed' : `Practice ${solvedCount}/${total}`}</span>
             </div>
             <h2 style="font-size:1.5rem;font-weight:800;margin-bottom:10px;line-height:1.25;">${escHtml(lesson.title)}</h2>
             <p style="font-size:0.95rem;line-height:1.6;color:#374151;margin-bottom:14px;">${formatRichText(guide?.bigIdea || lesson.key_rule)}</p>
@@ -5185,6 +5251,12 @@
             </div>
           ` : ''}
         </div>
+        ${resButtons.length ? `
+          <div class="lesson-res-strip">
+            <span class="lesson-res-lbl">Recommended Resources:</span>
+            ${resButtons.join('')}
+          </div>
+        ` : ''}
       `;
       body.appendChild(hero);
 
@@ -5197,7 +5269,7 @@
         pWrap.innerHTML = `<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
           <h3 style="margin:0;">Interactive Practice — L${String(lessonNum).padStart(2, '0')}</h3>
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-            <span class="tag tabular ${isDone ? 'done' : ''}">${isDone ? `✓ Lesson Passed (${solvedCount}/${total})` : `Pass ${solvedCount} / ${total} to auto-complete`}</span>
+            <span id="lessonPracHeaderTag" class="tag tabular ${isDone ? 'done' : ''}">${isDone ? `✓ Lesson Passed (${solvedCount}/${total})` : `Pass ${solvedCount} / ${total} to auto-complete`}</span>
             ${isDone ? `<button type="button" class="btn quiet" id="lessonResetBtn">↺ Retake</button>` : ''}
           </div>
         </div><div id="lessonPracticeSlot"></div>`;
