@@ -2713,14 +2713,17 @@
       return { pct: Math.round((hits / tWords.length) * 100), html };
     }
 
-    function lookupStudioAudioFile(text) {
-      if (!AUDIO_MANIFEST || !text) return '';
+    function lookupStudioAudioFile(text, wantSlow = false) {
+      if (!AUDIO_MANIFEST || !text) return null;
       const k = String(text).replace(/[🔵🔴🟢🟡]/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
-      if (!k) return '';
-      if (AUDIO_MANIFEST[k]) return AUDIO_MANIFEST[k];
+      if (!k) return null;
       const stripped = k.replace(/^[.,!?;:"'„“()\[\]]+|[.,!?;:"'„“()\[\]]+$/g, '').trim();
-      if (AUDIO_MANIFEST[stripped]) return AUDIO_MANIFEST[stripped];
-      return AUDIO_MANIFEST_STRIPPED?.[stripped] || '';
+      if (wantSlow) {
+        const sFile = AUDIO_MANIFEST[k + '|slow'] || AUDIO_MANIFEST[stripped + '|slow'] || AUDIO_MANIFEST_STRIPPED?.[stripped + '|slow'];
+        if (sFile) return { file: sFile, nativeSlow: true };
+      }
+      const nFile = AUDIO_MANIFEST[k] || AUDIO_MANIFEST[stripped] || AUDIO_MANIFEST_STRIPPED?.[stripped];
+      return nFile ? { file: nFile, nativeSlow: false } : null;
     }
 
     function speakGermanTTS(text, speed = SPEED) {
@@ -2747,10 +2750,11 @@
         try { if ('speechSynthesis' in window) window.speechSynthesis.cancel(); } catch {}
         if (currentAudio) { currentAudio.pause(); currentAudio = null; }
 
-        const studioFile = lookupStudioAudioFile(fallbackText);
-        if (studioFile) {
-          const audio = new Audio('./audio/' + studioFile);
-          audio.playbackRate = speed;
+        const wantSlow = speed <= 0.76;
+        const studioHit = lookupStudioAudioFile(fallbackText, wantSlow);
+        if (studioHit?.file) {
+          const audio = new Audio('./audio/' + studioHit.file);
+          audio.playbackRate = studioHit.nativeSlow ? 1.0 : (wantSlow ? 0.78 : speed);
           currentAudio = audio;
           audio.onended = () => resolve();
           audio.onerror = () => {
@@ -4388,7 +4392,7 @@
 
       // Render by exercise type
       const fbData = ex.type === 'fill_blank' ? buildFillBlankData(ex) : null;
-      let primarySpeakTarget = ex.audioText || (fbData ? fbData.fullPrimary : (Array.isArray(ex.answers) ? ex.answers[0] : ''));
+      let primarySpeakTarget = ex.speakText || ex.audioText || (fbData ? fbData.fullPrimary : (Array.isArray(ex.answers) ? ex.answers[0] : ''));
 
       if (ex.type === 'dictation' || ex.type === 'fill_blank') {
         if (ex.sentence) {
@@ -5989,7 +5993,9 @@
       AUDIO_MANIFEST = (aRes && aRes.ok) ? await aRes.json() : {};
       AUDIO_MANIFEST_STRIPPED = {};
       Object.entries(AUDIO_MANIFEST).forEach(([k, v]) => {
-        const sk = k.replace(/^[.,!?;:"'„“()\[\]]+|[.,!?;:"'„“()\[\]]+$/g, '').trim();
+        const isSlow = k.endsWith('|slow');
+        const base = isSlow ? k.slice(0, -5) : k;
+        const sk = base.replace(/^[.,!?;:"'„“()\[\]]+|[.,!?;:"'„“()\[\]]+$/g, '').trim() + (isSlow ? '|slow' : '');
         if (sk && !AUDIO_MANIFEST_STRIPPED[sk]) AUDIO_MANIFEST_STRIPPED[sk] = v;
       });
 

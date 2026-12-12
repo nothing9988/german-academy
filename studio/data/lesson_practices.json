@@ -1145,8 +1145,9 @@
           "tag": "Audio Spelling",
           "prompt": "Buchstabieren Dictation: Listen and type the spelled German word (Capitalize noun!):",
           "audio": "",
-          "audioText": "Vogel",
-          "hint": "Starts with V (\"fau\") = F sound!",
+          "audioText": "Vau, Oh, Geh, Eh, Ell.",
+          "speakText": "Vogel",
+          "hint": "Starts with V (\"fau\") = F sound! (V – O – G – E – L)",
           "answers": [
             "Vogel"
           ],
@@ -1347,8 +1348,9 @@
           "tag": "Buchstabieren Example",
           "prompt": "Listen and type the common German surname spelled in Section 1 (B-A-U-E-R):",
           "audio": "",
-          "audioText": "Bauer",
-          "hint": "",
+          "audioText": "Beh, Ah, U, Eh, Err.",
+          "speakText": "Bauer",
+          "hint": "B – A – U – E – R (Beh, Ah, U, Eh, Err)",
           "answers": [
             "Bauer"
           ],
