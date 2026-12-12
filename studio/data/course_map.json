@@ -22,6 +22,14 @@
           "title": "L01: Greetings (Begrüßungen)",
           "url": "https://www.youtube.com/watch?v=RuGmc662HDg",
           "worksheet_url": "https://learngermanoriginal.com/wp-content/uploads/2020/09/A1-Lesson-1-Greetings.pdf",
+          "shadowing_video": {
+            "title": "Easy German — German Greetings in Different Dialects (Super Easy German 116)",
+            "url": "https://www.youtube.com/watch?v=_mS0EV3laEk"
+          },
+          "extra_video": {
+            "title": "YourGermanTeacher — Learn Your First German Words in 10 Minutes",
+            "url": "https://www.youtube.com/watch?v=ISbFzliShSc"
+          },
           "subtopics": [
             "Time & daypart greetings: Guten Morgen, Guten Tag, Guten Abend, Gute Nacht",
             "Casual & regional greetings: Hallo, Tschüss, Bis bald, Grüß Gott! (South Germany/Austria)",
@@ -35,6 +43,10 @@
           "title": "L02: Common Everyday Phrases (Häufige Redemittel)",
           "url": "https://www.youtube.com/watch?v=S8ukFF6SdGk",
           "worksheet_url": "https://learngermanoriginal.com/wp-content/uploads/2020/09/A1-Lesson-2-Common-Phrases.pdf",
+          "shadowing_video": {
+            "title": "YourGermanTeacher — 50 German Phrases: One Day in Germany",
+            "url": "https://www.youtube.com/watch?v=dycagB-jaXI"
+          },
           "subtopics": [
             "Polite phrases: Vielen Dank!, Entschuldigen Sie, bitte!, Bitte / Gerne",
             "Asking for help: Wie bitte?, Noch einmal, bitte., Sprechen Sie Deutsch?",
@@ -48,6 +60,10 @@
           "title": "L03: Numbers 0–20 (Zahlen Teil 1)",
           "url": "https://www.youtube.com/watch?v=d54ioeKA-jc",
           "worksheet_url": "https://learngermanoriginal.com/wp-content/uploads/2020/09/A1-Lesson-3-Numbers-Part-1.pdf",
+          "shadowing_video": {
+            "title": "Easy German — Counting in German from 1 to 100 (German Numbers for Beginners)",
+            "url": "https://www.youtube.com/watch?v=QCGdeH4hYdo"
+          },
           "subtopics": [
             "Base 0–12 (null, eins, zwei, drei, vier, fünf... zwölf) & reading phone numbers",
             "Teens 13–19 (-zehn) + irregular drops: 16 = sechzehn (drop s), 17 = siebzehn (drop en)"
@@ -60,6 +76,14 @@
           "title": "L04: Numbers 21–100 (Zahlen Teil 2)",
           "url": "https://www.youtube.com/watch?v=IaerX0Y6wmE",
           "worksheet_url": "https://learngermanoriginal.com/wp-content/uploads/2020/09/A1-Lesson-4-Numbers-Part-2.pdf",
+          "shadowing_video": {
+            "title": "YourGermanTeacher — German Numbers 20–100 & Pronunciation",
+            "url": "https://www.youtube.com/watch?v=aqk2YZX8YVw"
+          },
+          "extra_video": {
+            "title": "Easy German — Counting in German from 1 to 100",
+            "url": "https://www.youtube.com/watch?v=QCGdeH4hYdo"
+          },
           "subtopics": [
             "Flipped tens rule: ones + und + tens written as ONE word (25 = fünfundzwanzig)",
             "Drop -s from eins: 21 = einundzwanzig; tell your age using numbers",
@@ -73,6 +97,14 @@
           "title": "L05: The German Alphabet & Umlauts (das Alphabet)",
           "url": "https://www.youtube.com/watch?v=HCytWm3RC9g",
           "worksheet_url": "https://learngermanoriginal.com/wp-content/uploads/2020/09/A1-Lesson-5-Alphabets.pdf",
+          "shadowing_video": {
+            "title": "YourGermanTeacher — German Pronunciation for Beginners A1",
+            "url": "https://www.youtube.com/watch?v=nI77g2VWysE"
+          },
+          "extra_video": {
+            "title": "Easy German — Alphabet & Pronunciation",
+            "url": "https://www.youtube.com/watch?v=hAkxKMlYUI4"
+          },
           "subtopics": [
             "Distinct German letter sounds: C, J (yot), Q (koo), S, V (fow), W (veh), Y (üpsilon), Z (tsett)",
             "Special characters: Ä, Ö, Ü, ß + starter nouns (🔴 die Couch, 🔵 der Mann, 🔵 der Joghurt, 🔴 die Sonne, 🔵 der Elefant)",
