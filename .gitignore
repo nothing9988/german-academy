@@ -1,6 +1,7 @@
 # Exclude large Anki binary package and third-party media caches
 anki/*.apkg
 studio/media/
+studio/audio_cache/
 *.tmp
 .DS_Store
 Thumbs.db

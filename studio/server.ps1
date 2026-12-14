@@ -3,9 +3,12 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
+[Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
 $studioRoot = Split-Path -Parent $MyInvocation.MyCommand.Path
 $workspaceRoot = Split-Path -Parent $studioRoot
 $mediaRoot = Join-Path $env:APPDATA "Anki2\User 1\collection.media"
+$ttsCacheDir = Join-Path $studioRoot "audio_cache"
+if (-not (Test-Path $ttsCacheDir)) { $null = New-Item -ItemType Directory -Force -Path $ttsCacheDir }
 $progressFile = Join-Path $studioRoot "data\progress.json"
 
 $listener = New-Object System.Net.HttpListener
@@ -340,6 +343,49 @@ try {
                     Send-Bytes $res $bytes $mime
                 } else {
                     Send-Bytes $res ([System.Text.Encoding]::UTF8.GetBytes("Media not found")) "text/plain; charset=utf-8" 404
+                }
+                continue
+            }
+
+            if ($rawPath -eq "/api/tts" -and $req.HttpMethod -eq "GET") {
+                $qText = ""
+                $isSlow = "0"
+                $rawQ = ($req.Url.Query -replace '^\?', '')
+                foreach ($pair in ($rawQ -split '&')) {
+                    if (-not $pair) { continue }
+                    $kv = $pair -split '=', 2
+                    $k = [System.Uri]::UnescapeDataString(($kv[0] -replace '\+', ' '))
+                    $v = if ($kv.Length -gt 1) { [System.Uri]::UnescapeDataString(($kv[1] -replace '\+', ' ')) } else { "" }
+                    if ($k -eq "q") { $qText = $v.Trim() }
+                    elseif ($k -eq "slow" -and $v -eq "1") { $isSlow = "1" }
+                }
+                if (-not $qText -or $qText.Length -gt 350) {
+                    Send-Json $res @{ ok = $false; error = "Provide 1-350 chars in ?q=" } 400
+                    continue
+                }
+                $keyRaw = ($qText.ToLowerInvariant() + "|" + $isSlow)
+                $sha1 = [System.Security.Cryptography.SHA1]::Create()
+                $hBytes = $sha1.ComputeHash([System.Text.Encoding]::UTF8.GetBytes($keyRaw))
+                $hex = ([System.BitConverter]::ToString($hBytes) -replace '-', '').ToLowerInvariant().Substring(0, 14)
+                $cachePath = Join-Path $ttsCacheDir "$hex.mp3"
+                if ((Test-Path $cachePath) -and (Get-Item $cachePath).Length -gt 400) {
+                    Send-Bytes $res ([System.IO.File]::ReadAllBytes($cachePath)) "audio/mpeg"
+                    continue
+                }
+                try {
+                    $speedArg = if ($isSlow -eq "1") { "&ttsspeed=0.35" } else { "" }
+                    $ttsUrl = "https://translate.googleapis.com/translate_tts?client=gtx&ie=UTF-8&tl=de" + $speedArg + "&q=" + [System.Uri]::EscapeDataString($qText)
+                    $wc = New-Object System.Net.WebClient
+                    $wc.Headers.Add("User-Agent", "Mozilla/5.0")
+                    $mp3Bytes = $wc.DownloadData($ttsUrl)
+                    if ($mp3Bytes.Length -gt 400) {
+                        [System.IO.File]::WriteAllBytes($cachePath, $mp3Bytes)
+                        Send-Bytes $res $mp3Bytes "audio/mpeg"
+                    } else {
+                        Send-Json $res @{ ok = $false; error = "Empty TTS audio" } 502
+                    }
+                } catch {
+                    Send-Json $res @{ ok = $false; error = $_.Exception.Message } 502
                 }
                 continue
             }

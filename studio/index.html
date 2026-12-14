@@ -1906,6 +1906,36 @@
     .res-link-btn:hover { border-color: var(--emerald); background: #f0fdf4; color: var(--emerald-dark); }
     .res-link-btn.yt { background: #fff1f2; border-color: #fecdd3; color: #be123c; }
     .res-link-btn.yt:hover { background: #ffe4e6; border-color: #fb7185; }
+    .custom-add-card {
+      background: linear-gradient(135deg, #ffffff 0%, #f0fdf4 100%);
+      border: 1.5px solid #a7f3d0;
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .custom-form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .custom-preview-bar {
+      margin-top: 10px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: #047857;
+      font-weight: 600;
+      min-height: 36px;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    @media (max-width: 720px) { .custom-form-grid { grid-template-columns: 1fr; } }
     .exam-street-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -2745,6 +2775,22 @@
       });
     }
 
+    function playDynamicGermanAudio(text, wantSlow, normalSpeed) {
+      return new Promise((resolve) => {
+        if (!text) return resolve();
+        const url = IS_LOCAL
+          ? `./api/tts?q=${encodeURIComponent(text)}&slow=${wantSlow ? 1 : 0}`
+          : `https://translate.googleapis.com/translate_tts?client=gtx&ie=UTF-8&tl=de${wantSlow ? '&ttsspeed=0.35' : ''}&q=${encodeURIComponent(text)}`;
+        const audio = new Audio(url);
+        if (!IS_LOCAL) audio.referrerPolicy = 'no-referrer';
+        audio.playbackRate = wantSlow ? 1.0 : normalSpeed;
+        currentAudio = audio;
+        audio.onended = () => resolve();
+        audio.onerror = () => speakGermanTTS(text, normalSpeed).then(resolve);
+        audio.play().catch(() => speakGermanTTS(text, normalSpeed).then(resolve));
+      });
+    }
+
     function playFile(filename, speed = SPEED, fallbackText = '') {
       return new Promise((resolve) => {
         try { if ('speechSynthesis' in window) window.speechSynthesis.cancel(); } catch {}
@@ -2760,29 +2806,30 @@
           audio.onerror = () => {
             if (IS_LOCAL && TODAY?.media_available !== false && filename) {
               const localAud = new Audio('./media/' + encodeURIComponent(filename));
-              localAud.playbackRate = speed;
+              localAud.playbackRate = wantSlow ? 0.78 : speed;
               currentAudio = localAud;
               localAud.onended = () => resolve();
-              localAud.onerror = () => speakGermanTTS(fallbackText, speed).then(resolve);
-              localAud.play().catch(() => speakGermanTTS(fallbackText, speed).then(resolve));
+              localAud.onerror = () => playDynamicGermanAudio(fallbackText, wantSlow, speed).then(resolve);
+              localAud.play().catch(() => playDynamicGermanAudio(fallbackText, wantSlow, speed).then(resolve));
             } else {
-              speakGermanTTS(fallbackText, speed).then(resolve);
+              playDynamicGermanAudio(fallbackText, wantSlow, speed).then(resolve);
             }
           };
-          audio.play().catch(() => speakGermanTTS(fallbackText, speed).then(resolve));
+          audio.play().catch(() => playDynamicGermanAudio(fallbackText, wantSlow, speed).then(resolve));
           return;
         }
 
         const canUseLocalMedia = IS_LOCAL && TODAY?.media_available !== false && !!filename;
-        if (!canUseLocalMedia) {
-          return speakGermanTTS(fallbackText, speed).then(resolve);
+        if (canUseLocalMedia) {
+          const audio = new Audio('./media/' + encodeURIComponent(filename));
+          audio.playbackRate = wantSlow ? 0.78 : speed;
+          currentAudio = audio;
+          audio.onended = () => resolve();
+          audio.onerror = () => playDynamicGermanAudio(fallbackText, wantSlow, speed).then(resolve);
+          audio.play().catch(() => playDynamicGermanAudio(fallbackText, wantSlow, speed).then(resolve));
+          return;
         }
-        const audio = new Audio('./media/' + encodeURIComponent(filename));
-        audio.playbackRate = speed;
-        currentAudio = audio;
-        audio.onended = () => resolve();
-        audio.onerror = () => speakGermanTTS(fallbackText, speed).then(resolve);
-        audio.play().catch(() => speakGermanTTS(fallbackText, speed).then(resolve));
+        playDynamicGermanAudio(fallbackText, wantSlow, speed).then(resolve);
       });
     }
 
@@ -3197,6 +3244,56 @@
       }
     }
 
+    let CUSTOM_DRAFT = { de: '', en: '', src: '', note: '' };
+    let CUSTOM_FEEDBACK = '';
+
+    async function addCustomSavedPhrase() {
+      const cleanDe = String(CUSTOM_DRAFT.de || '').replace(/[🔵🔴🟢🟡]/g, '').replace(/\s+/g, ' ').trim();
+      if (!cleanDe) {
+        CUSTOM_FEEDBACK = 'err:Please enter a German sentence or phrase first.';
+        renderSavedView();
+        return;
+      }
+      if (!Array.isArray(PROGRESS.saved_phrases)) PROGRESS.saved_phrases = [];
+      const key = normPhraseKey(cleanDe);
+      const existing = PROGRESS.saved_phrases.find(p => normPhraseKey(p.de) === key);
+      const cleanEn = String(CUSTOM_DRAFT.en || '').replace(/\s+/g, ' ').trim();
+      const cleanSrc = String(CUSTOM_DRAFT.src || '').replace(/\s+/g, ' ').trim() || 'Custom (YouTube / Notes)';
+      const cleanNote = String(CUSTOM_DRAFT.note || '').trim();
+
+      if (existing) {
+        if (cleanEn) existing.en = cleanEn;
+        if (cleanSrc) existing.source = cleanSrc;
+        if (cleanNote) existing.note = cleanNote;
+        CUSTOM_FEEDBACK = `ok:Updated existing saved card for "${escHtml(cleanDe)}".`;
+      } else {
+        PROGRESS.saved_phrases.unshift({
+          id: 'sp-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6),
+          de: cleanDe,
+          say: germanSayIt(cleanDe),
+          en: cleanEn,
+          source: cleanSrc,
+          modNum: null,
+          lessonNum: null,
+          isCustom: true,
+          status: 'struggle',
+          note: cleanNote,
+          savedAt: TODAY?.server_date || new Date().toISOString().slice(0, 10)
+        });
+        CUSTOM_FEEDBACK = `ok:Added "${escHtml(cleanDe)}" to your Focus Deck with live pronunciation audio!`;
+      }
+      CUSTOM_DRAFT = { de: '', en: '', src: '', note: '' };
+      if (IS_LOCAL) {
+        // Warm local TTS cache quietly for both normal & slow speeds
+        fetch(`./api/tts?q=${encodeURIComponent(cleanDe)}&slow=0`).catch(() => {});
+        fetch(`./api/tts?q=${encodeURIComponent(cleanDe)}&slow=1`).catch(() => {});
+      }
+      await saveProgress();
+      syncAllSaveButtons();
+      renderStatsBar();
+      renderSavedView();
+    }
+
     function renderSavedView() {
       const body = document.getElementById('savedDeckBody');
       if (!body) return;
@@ -3292,6 +3389,122 @@
       controls.appendChild(rightTools);
       head.appendChild(controls);
       body.appendChild(head);
+
+      // Custom YouTube / Real-Life Sentence Adder Card
+      const addBox = document.createElement('div');
+      addBox.className = 'custom-add-card';
+      addBox.innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+          <div>
+            <h3 style="font-size:1.05rem;font-weight:800;margin-bottom:3px;color:#065f46;">➕ Add Custom Sentence (YouTube / Real Life)</h3>
+            <p class="sub" style="font-size:0.84rem;">Found a useful phrase in Easy German or another video? Paste it below to get instant <strong>Say-It phonetics</strong>, <strong>native German voice playback</strong>, and save it to your Focus Deck.</p>
+          </div>
+          <span class="tag done">${IS_LOCAL ? 'Local TTS Cache Active' : 'Live Voice Active'}</span>
+        </div>
+      `;
+      addBox.appendChild(buildUmlautMini(() => document.getElementById('customDeInput')));
+
+      const deInp = document.createElement('input');
+      deInp.type = 'text';
+      deInp.id = 'customDeInput';
+      deInp.className = 'pq-input';
+      deInp.style.marginTop = '6px';
+      deInp.placeholder = 'German sentence or phrase (e.g. Seit wann wohnst du in Berlin?)';
+      deInp.value = CUSTOM_DRAFT.de;
+
+      const sayPrev = document.createElement('div');
+      sayPrev.id = 'customSayPreview';
+      sayPrev.className = 'custom-preview-bar';
+      const syncSayPreview = () => {
+        const val = CUSTOM_DRAFT.de.trim();
+        sayPrev.innerHTML = val
+          ? `🗣️ <span>Say: ${escHtml(germanSayIt(val))}</span>`
+          : `<span style="color:var(--muted);font-weight:500;">Type a German sentence above to preview written pronunciation &amp; test audio...</span>`;
+      };
+      syncSayPreview();
+
+      deInp.oninput = () => {
+        CUSTOM_DRAFT.de = deInp.value;
+        syncSayPreview();
+      };
+      deInp.onkeydown = (e) => { if (e.key === 'Enter') addCustomSavedPhrase(); };
+      addBox.appendChild(deInp);
+
+      const grid2 = document.createElement('div');
+      grid2.className = 'custom-form-grid';
+
+      const enInp = document.createElement('input');
+      enInp.type = 'text';
+      enInp.id = 'customEnInput';
+      enInp.className = 'pq-input';
+      enInp.style.margin = '0';
+      enInp.placeholder = 'English meaning (e.g. How long have you lived in Berlin?)';
+      enInp.value = CUSTOM_DRAFT.en;
+      enInp.oninput = () => { CUSTOM_DRAFT.en = enInp.value; };
+
+      const srcInp = document.createElement('input');
+      srcInp.type = 'text';
+      srcInp.id = 'customSrcInput';
+      srcInp.className = 'pq-input';
+      srcInp.style.margin = '0';
+      srcInp.placeholder = 'Source video/note (e.g. Easy German Ep. 1)';
+      srcInp.value = CUSTOM_DRAFT.src;
+      srcInp.oninput = () => { CUSTOM_DRAFT.src = srcInp.value; };
+
+      grid2.appendChild(enInp);
+      grid2.appendChild(srcInp);
+      addBox.appendChild(grid2);
+
+      const noteDraftInp = document.createElement('input');
+      noteDraftInp.type = 'text';
+      noteDraftInp.id = 'customNoteInput';
+      noteDraftInp.className = 'pq-input';
+      noteDraftInp.style.marginTop = '10px';
+      noteDraftInp.placeholder = 'Optional memory trick or grammar note (e.g. "seit wann" = since when / how long)';
+      noteDraftInp.value = CUSTOM_DRAFT.note;
+      noteDraftInp.oninput = () => { CUSTOM_DRAFT.note = noteDraftInp.value; };
+      addBox.appendChild(noteDraftInp);
+
+      addBox.appendChild(sayPrev);
+
+      const addActRow = document.createElement('div');
+      addActRow.style.cssText = 'display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px;';
+
+      const prevBtn = document.createElement('button');
+      prevBtn.type = 'button';
+      prevBtn.id = 'customPreviewAudioBtn';
+      prevBtn.className = 'btn';
+      prevBtn.textContent = `🔊 Hear Complete Sentence (${SPEED.toFixed(2).replace(/\.00$/, '.0')}x)`;
+      prevBtn.onclick = () => {
+        const txt = CUSTOM_DRAFT.de.trim();
+        if (!txt) {
+          CUSTOM_FEEDBACK = 'err:Type a German sentence first to hear its pronunciation.';
+          renderSavedView();
+          return;
+        }
+        playFile('', SPEED, txt);
+      };
+
+      const saveCustomBtn = document.createElement('button');
+      saveCustomBtn.type = 'button';
+      saveCustomBtn.id = 'customSaveBtn';
+      saveCustomBtn.className = 'btn primary';
+      saveCustomBtn.textContent = '⭐ Save to Focus Deck';
+      saveCustomBtn.onclick = addCustomSavedPhrase;
+
+      addActRow.appendChild(prevBtn);
+      addActRow.appendChild(saveCustomBtn);
+      addBox.appendChild(addActRow);
+
+      if (CUSTOM_FEEDBACK) {
+        const [kind, ...restMsg] = CUSTOM_FEEDBACK.split(':');
+        const cFb = document.createElement('div');
+        cFb.className = `pq-feedback ${kind === 'err' ? 'err' : 'ok'}`;
+        cFb.style.display = 'block';
+        cFb.innerHTML = restMsg.join(':');
+        addBox.appendChild(cFb);
+      }
+      body.appendChild(addBox);
 
       if (!visible.length) {
         const empty = document.createElement('div');
@@ -4942,6 +5155,11 @@
       'kleid': 'klyt', 'hose': 'HOH-zuh', 'mantel': 'MAHN-tel', 'schuhe': 'SHOO-uh', 'hemd': 'hemt',
       'paket': 'pah-KAYT', 'brief': 'breef', 'briefmarke': 'BREEF-mar-kuh', 'briefkasten': 'BREEF-kahs-ten',
       'münchen': 'MOON-khen [ü]', 'köln': 'koeln [ö]', 'österreich': 'OE-ster-rykh [ö]', 'schweiz': 'shvyts',
+      'berlin': 'bair-LEEN', 'seit': 'zyt', 'heute': 'HOY-tuh', 'jetzt': 'yetst', 'schmidt': 'shmit',
+      'wochenende': 'VOKH-en-en-duh', 'lerne': 'LAIR-nuh', 'lernen': 'LAIR-nen', 'lernt': 'lairnt',
+      'sprichst': 'shprikhst', 'schon': 'shohn', 'immer': 'IM-er', 'vielleicht': 'fee-LYKHT',
+      'manchmal': 'MAHNKH-mahl', 'weil': 'vyl', 'natürlich': 'nah-TOOR-likh [ü]', 'gerade': 'geh-RAH-duh',
+      'lange': 'LAHNG-uh', 'eigentlich': 'EYE-gent-likh',
       'deutsch': 'doych', 'deutschland': 'DOYCH-lant', 'englisch': 'ENG-lish', 'indien': 'IN-dee-en',
       'buchstabieren': 'bookh-shtah-BEE-ren', 'a': 'ah', 'b': 'beh', 'c': 'tseh', 'd': 'deh', 'e': 'eh', 'f': 'ef',
       'g': 'geh', 'h': 'hah', 'i': 'ee', 'j': 'yot', 'k': 'kah', 'l': 'el', 'm': 'em', 'n': 'en', 'o': 'oh', 'p': 'peh',
