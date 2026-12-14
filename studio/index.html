@@ -1948,6 +1948,25 @@
       flex-wrap: wrap;
       gap: 6px;
     }
+    .custom-en-wrap {
+      display: flex;
+      gap: 6px;
+      align-items: stretch;
+    }
+    .custom-en-wrap .pq-input { flex: 1; min-width: 0; }
+    .custom-trans-meta {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-top: 4px;
+      min-height: 18px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .custom-trans-meta.loading { color: #0369a1; }
+    .custom-trans-meta.ok { color: #047857; }
+    .custom-trans-meta.warn { color: #b45309; }
     @media (max-width: 720px) { .custom-form-grid { grid-template-columns: 1fr; } }
     .exam-street-grid {
       display: grid;
@@ -3376,57 +3395,190 @@
       }
     }
 
+    const TRANS_CACHE = new Map();
     let CUSTOM_DRAFT = { de: '', en: '', src: '', note: '' };
     let CUSTOM_FEEDBACK = '';
+    let CUSTOM_EN_AUTO = true;
+    let CUSTOM_SAVING = false;
+    let customTransTimer = null;
+    let customTransReqId = 0;
+
+    function extractGoogleTransText(data) {
+      if (!data) return '';
+      if (typeof data === 'string') return data.trim();
+      if (Array.isArray(data)) {
+        if (typeof data[0] === 'string') return data[0].trim();
+        if (Array.isArray(data[0])) {
+          if (Array.isArray(data[0][0])) {
+            return data[0].map(s => Array.isArray(s) ? (s[0] || '') : '').join('').trim();
+          }
+          return data.map(row => Array.isArray(row) ? (typeof row[0] === 'string' ? row[0] : '') : '').join(' ').trim();
+        }
+      }
+      if (Array.isArray(data.sentences)) {
+        return data.sentences.map(s => s?.trans || '').join('').trim();
+      }
+      return '';
+    }
+
+    async function translateGermanToEnglish(text) {
+      const clean = String(text || '').replace(/\s+/g, ' ').trim();
+      if (!clean || clean.length < 2) return '';
+      const cacheKey = clean.toLowerCase();
+      if (TRANS_CACHE.has(cacheKey)) return TRANS_CACHE.get(cacheKey);
+
+      const finish = (txt) => {
+        const out = String(txt || '').replace(/\s+/g, ' ').trim();
+        if (out) TRANS_CACHE.set(cacheKey, out);
+        return out;
+      };
+
+      if (IS_LOCAL) {
+        try {
+          const r = await fetch(`./api/translate?q=${encodeURIComponent(clean)}`);
+          if (r.ok) {
+            const j = await r.json();
+            if (j?.ok && j.text) return finish(j.text);
+          }
+        } catch {}
+      }
+
+      try {
+        const r = await fetch(`https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=de&tl=en&q=${encodeURIComponent(clean)}`);
+        if (r.ok) {
+          const j = await r.json();
+          const out = extractGoogleTransText(j);
+          if (out) return finish(out);
+        }
+      } catch {}
+
+      try {
+        const r2 = await fetch(`https://translate.googleapis.com/translate_a/single?client=gtx&sl=de&tl=en&dt=t&q=${encodeURIComponent(clean)}`);
+        if (r2.ok) {
+          const j2 = await r2.json();
+          const out2 = extractGoogleTransText(j2);
+          if (out2) return finish(out2);
+        }
+      } catch {}
+
+      return '';
+    }
+
+    function setCustomTransStatus(text, tone = '') {
+      const st = document.getElementById('customTransStatus');
+      if (!st) return;
+      st.className = `custom-trans-meta ${tone}`.trim();
+      st.textContent = text;
+    }
+
+    async function runCustomAutoTranslate({ force = false } = {}) {
+      const cleanDe = String(CUSTOM_DRAFT.de || '').replace(/[🔵🔴🟢🟡]/g, '').replace(/\s+/g, ' ').trim();
+      const enEl = document.getElementById('customEnInput');
+      if (!cleanDe || cleanDe.length < 2) {
+        if (CUSTOM_EN_AUTO) {
+          CUSTOM_DRAFT.en = '';
+          if (enEl) enEl.value = '';
+        }
+        setCustomTransStatus('Auto-translates DE → EN automatically as you type or paste.', '');
+        return '';
+      }
+      if (!force && !CUSTOM_EN_AUTO && CUSTOM_DRAFT.en.trim()) {
+        return CUSTOM_DRAFT.en.trim();
+      }
+      const reqId = ++customTransReqId;
+      setCustomTransStatus('⏳ Translating German → English...', 'loading');
+      const translated = await translateGermanToEnglish(cleanDe);
+      if (reqId !== customTransReqId) return '';
+      const latestDe = String(CUSTOM_DRAFT.de || '').replace(/[🔵🔴🟢🟡]/g, '').replace(/\s+/g, ' ').trim();
+      if (latestDe !== cleanDe) return '';
+      if (!force && !CUSTOM_EN_AUTO && CUSTOM_DRAFT.en.trim()) return CUSTOM_DRAFT.en.trim();
+
+      if (translated) {
+        CUSTOM_DRAFT.en = translated;
+        CUSTOM_EN_AUTO = true;
+        if (enEl) enEl.value = translated;
+        setCustomTransStatus('✓ Google DE → EN auto-translated (edit anytime)', 'ok');
+        return translated;
+      }
+      setCustomTransStatus('⚠️ Auto-translate unavailable — type English meaning above', 'warn');
+      return '';
+    }
+
+    function scheduleCustomAutoTranslate(delayMs = 420) {
+      clearTimeout(customTransTimer);
+      const cleanDe = String(CUSTOM_DRAFT.de || '').replace(/[🔵🔴🟢🟡]/g, '').replace(/\s+/g, ' ').trim();
+      if (!cleanDe || cleanDe.length < 2) {
+        if (CUSTOM_EN_AUTO) {
+          CUSTOM_DRAFT.en = '';
+          const enEl = document.getElementById('customEnInput');
+          if (enEl) enEl.value = '';
+        }
+        setCustomTransStatus('Auto-translates DE → EN automatically as you type or paste.', '');
+        return;
+      }
+      if (!CUSTOM_EN_AUTO && CUSTOM_DRAFT.en.trim()) return;
+      customTransTimer = setTimeout(() => { runCustomAutoTranslate({ force: false }); }, delayMs);
+    }
 
     async function addCustomSavedPhrase() {
+      if (CUSTOM_SAVING) return;
       const cleanDe = String(CUSTOM_DRAFT.de || '').replace(/[🔵🔴🟢🟡]/g, '').replace(/\s+/g, ' ').trim();
       if (!cleanDe) {
         CUSTOM_FEEDBACK = 'err:Please enter a German sentence or phrase first.';
         renderSavedView();
         return;
       }
-      ensureSavedArrays();
-      const key = normPhraseKey(cleanDe);
-      const trashedMatch = removePhraseFromTrashByKey(cleanDe);
-      const existing = PROGRESS.saved_phrases.find(p => normPhraseKey(p.de) === key);
-      const cleanEn = String(CUSTOM_DRAFT.en || '').replace(/\s+/g, ' ').trim() || trashedMatch?.en || '';
-      const cleanSrc = String(CUSTOM_DRAFT.src || '').replace(/\s+/g, ' ').trim() || trashedMatch?.source || 'Custom (YouTube / Notes)';
-      const cleanNote = String(CUSTOM_DRAFT.note || '').trim() || trashedMatch?.note || '';
+      CUSTOM_SAVING = true;
+      clearTimeout(customTransTimer);
+      try {
+        if (!String(CUSTOM_DRAFT.en || '').trim()) {
+          await runCustomAutoTranslate({ force: true });
+        }
+        ensureSavedArrays();
+        const key = normPhraseKey(cleanDe);
+        const trashedMatch = removePhraseFromTrashByKey(cleanDe);
+        const existing = PROGRESS.saved_phrases.find(p => normPhraseKey(p.de) === key);
+        const cleanEn = String(CUSTOM_DRAFT.en || '').replace(/\s+/g, ' ').trim() || trashedMatch?.en || '';
+        const cleanSrc = String(CUSTOM_DRAFT.src || '').replace(/\s+/g, ' ').trim() || trashedMatch?.source || 'Custom (YouTube / Notes)';
+        const cleanNote = String(CUSTOM_DRAFT.note || '').trim() || trashedMatch?.note || '';
 
-      if (existing) {
-        if (cleanEn) existing.en = cleanEn;
-        if (cleanSrc) existing.source = cleanSrc;
-        if (cleanNote) existing.note = cleanNote;
-        CUSTOM_FEEDBACK = `ok:Updated existing saved card for "${escHtml(cleanDe)}".`;
-      } else {
-        PROGRESS.saved_phrases.unshift({
-          id: trashedMatch?.id || ('sp-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6)),
-          de: cleanDe,
-          say: germanSayIt(cleanDe),
-          en: cleanEn,
-          source: cleanSrc,
-          modNum: trashedMatch?.modNum || null,
-          lessonNum: trashedMatch?.lessonNum || null,
-          isCustom: true,
-          status: trashedMatch?.status || 'struggle',
-          note: cleanNote,
-          savedAt: trashedMatch?.savedAt || (TODAY?.server_date || new Date().toISOString().slice(0, 10))
-        });
-        CUSTOM_FEEDBACK = trashedMatch
-          ? `ok:Restored "${escHtml(cleanDe)}" from Trash to your active Focus Deck!`
-          : `ok:Added "${escHtml(cleanDe)}" to your Focus Deck with live pronunciation audio!`;
+        if (existing) {
+          if (cleanEn) existing.en = cleanEn;
+          if (cleanSrc) existing.source = cleanSrc;
+          if (cleanNote) existing.note = cleanNote;
+          CUSTOM_FEEDBACK = `ok:Updated existing saved card for "${escHtml(cleanDe)}".`;
+        } else {
+          PROGRESS.saved_phrases.unshift({
+            id: trashedMatch?.id || ('sp-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6)),
+            de: cleanDe,
+            say: germanSayIt(cleanDe),
+            en: cleanEn,
+            source: cleanSrc,
+            modNum: trashedMatch?.modNum || null,
+            lessonNum: trashedMatch?.lessonNum || null,
+            isCustom: true,
+            status: trashedMatch?.status || 'struggle',
+            note: cleanNote,
+            savedAt: trashedMatch?.savedAt || (TODAY?.server_date || new Date().toISOString().slice(0, 10))
+          });
+          CUSTOM_FEEDBACK = trashedMatch
+            ? `ok:Restored "${escHtml(cleanDe)}" from Trash to your active Focus Deck!`
+            : `ok:Added "${escHtml(cleanDe)}" to your Focus Deck with live pronunciation audio!`;
+        }
+        CUSTOM_DRAFT = { de: '', en: '', src: '', note: '' };
+        CUSTOM_EN_AUTO = true;
+        if (IS_LOCAL) {
+          // Warm local TTS cache quietly for both normal & slow speeds
+          fetch(`./api/tts?q=${encodeURIComponent(cleanDe)}&slow=0`).catch(() => {});
+          fetch(`./api/tts?q=${encodeURIComponent(cleanDe)}&slow=1`).catch(() => {});
+        }
+        await saveProgress();
+        syncAllSaveButtons();
+        renderStatsBar();
+        renderSavedView();
+      } finally {
+        CUSTOM_SAVING = false;
       }
-      CUSTOM_DRAFT = { de: '', en: '', src: '', note: '' };
-      if (IS_LOCAL) {
-        // Warm local TTS cache quietly for both normal & slow speeds
-        fetch(`./api/tts?q=${encodeURIComponent(cleanDe)}&slow=0`).catch(() => {});
-        fetch(`./api/tts?q=${encodeURIComponent(cleanDe)}&slow=1`).catch(() => {});
-      }
-      await saveProgress();
-      syncAllSaveButtons();
-      renderStatsBar();
-      renderSavedView();
     }
 
     function renderSavedView() {
@@ -3550,9 +3702,9 @@
         <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
           <div>
             <h3 style="font-size:1.05rem;font-weight:800;margin-bottom:3px;color:#065f46;">➕ Add Custom Sentence (YouTube / Real Life)</h3>
-            <p class="sub" style="font-size:0.84rem;">Found a useful phrase in Easy German or another video? Paste it below to get instant <strong>Say-It phonetics</strong>, <strong>native German voice playback</strong>, and save it to your Focus Deck.</p>
+            <p class="sub" style="font-size:0.84rem;">Found a useful phrase in Easy German or another video? Paste it below for instant <strong>Google DE → EN auto-translation</strong>, <strong>Say-It phonetics</strong>, and <strong>native German voice playback</strong>.</p>
           </div>
-          <span class="tag done">${IS_LOCAL ? 'Local TTS Cache Active' : 'Live Voice Active'}</span>
+          <span class="tag done">${IS_LOCAL ? 'Auto-Translate + Local TTS Ready' : 'Auto-Translate + Live Voice Ready'}</span>
         </div>
       `;
       addBox.appendChild(buildUmlautMini(() => document.getElementById('customDeInput')));
@@ -3579,6 +3731,14 @@
       deInp.oninput = () => {
         CUSTOM_DRAFT.de = deInp.value;
         syncSayPreview();
+        scheduleCustomAutoTranslate(420);
+      };
+      deInp.onpaste = () => {
+        setTimeout(() => {
+          CUSTOM_DRAFT.de = deInp.value;
+          syncSayPreview();
+          scheduleCustomAutoTranslate(80);
+        }, 0);
       };
       deInp.onkeydown = (e) => { if (e.key === 'Enter') addCustomSavedPhrase(); };
       addBox.appendChild(deInp);
@@ -3586,15 +3746,49 @@
       const grid2 = document.createElement('div');
       grid2.className = 'custom-form-grid';
 
+      const enCol = document.createElement('div');
+      const enWrap = document.createElement('div');
+      enWrap.className = 'custom-en-wrap';
+
       const enInp = document.createElement('input');
       enInp.type = 'text';
       enInp.id = 'customEnInput';
       enInp.className = 'pq-input';
       enInp.style.margin = '0';
-      enInp.placeholder = 'English meaning (e.g. How long have you lived in Berlin?)';
+      enInp.placeholder = 'English meaning (auto-fills)';
       enInp.value = CUSTOM_DRAFT.en;
-      enInp.oninput = () => { CUSTOM_DRAFT.en = enInp.value; };
+      enInp.oninput = () => {
+        CUSTOM_DRAFT.en = enInp.value;
+        CUSTOM_EN_AUTO = !enInp.value.trim();
+        if (enInp.value.trim()) {
+          setCustomTransStatus('✎ Custom English (click 🌐 to auto-translate)', '');
+        } else {
+          setCustomTransStatus('Auto-translates DE → EN automatically as you type or paste.', '');
+        }
+      };
 
+      const transBtn = document.createElement('button');
+      transBtn.type = 'button';
+      transBtn.id = 'customTranslateBtn';
+      transBtn.className = 'btn';
+      transBtn.style.cssText = 'padding:6px 12px;min-height:40px;font-size:0.8rem;white-space:nowrap;';
+      transBtn.title = 'Translate German sentence to English now';
+      transBtn.textContent = '🌐 Translate';
+      transBtn.onclick = () => runCustomAutoTranslate({ force: true });
+
+      enWrap.appendChild(enInp);
+      enWrap.appendChild(transBtn);
+      enCol.appendChild(enWrap);
+
+      const transMeta = document.createElement('div');
+      transMeta.id = 'customTransStatus';
+      transMeta.className = 'custom-trans-meta';
+      transMeta.textContent = CUSTOM_DRAFT.en.trim()
+        ? (CUSTOM_EN_AUTO ? '✓ Google DE → EN auto-translated (edit anytime)' : '✎ Custom English (click 🌐 to auto-translate)')
+        : 'Auto-translates DE → EN automatically as you type or paste.';
+      enCol.appendChild(transMeta);
+
+      const srcCol = document.createElement('div');
       const srcInp = document.createElement('input');
       srcInp.type = 'text';
       srcInp.id = 'customSrcInput';
@@ -3603,9 +3797,10 @@
       srcInp.placeholder = 'Source video/note (e.g. Easy German Ep. 1)';
       srcInp.value = CUSTOM_DRAFT.src;
       srcInp.oninput = () => { CUSTOM_DRAFT.src = srcInp.value; };
+      srcCol.appendChild(srcInp);
 
-      grid2.appendChild(enInp);
-      grid2.appendChild(srcInp);
+      grid2.appendChild(enCol);
+      grid2.appendChild(srcCol);
       addBox.appendChild(grid2);
 
       const noteDraftInp = document.createElement('input');

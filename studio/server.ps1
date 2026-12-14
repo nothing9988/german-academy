@@ -9,6 +9,7 @@ $workspaceRoot = Split-Path -Parent $studioRoot
 $mediaRoot = Join-Path $env:APPDATA "Anki2\User 1\collection.media"
 $ttsCacheDir = Join-Path $studioRoot "audio_cache"
 if (-not (Test-Path $ttsCacheDir)) { $null = New-Item -ItemType Directory -Force -Path $ttsCacheDir }
+$translateCache = @{}
 $progressFile = Join-Path $studioRoot "data\progress.json"
 
 $listener = New-Object System.Net.HttpListener
@@ -386,6 +387,70 @@ try {
                     }
                 } catch {
                     Send-Json $res @{ ok = $false; error = $_.Exception.Message } 502
+                }
+                continue
+            }
+
+            if ($rawPath -eq "/api/translate" -and $req.HttpMethod -eq "GET") {
+                $qText = ""
+                $rawQ = ($req.Url.Query -replace '^\?', '')
+                foreach ($pair in ($rawQ -split '&')) {
+                    if (-not $pair) { continue }
+                    $kv = $pair -split '=', 2
+                    $k = [System.Uri]::UnescapeDataString(($kv[0] -replace '\+', ' '))
+                    $v = if ($kv.Length -gt 1) { [System.Uri]::UnescapeDataString(($kv[1] -replace '\+', ' ')) } else { "" }
+                    if ($k -eq "q") { $qText = ($v -replace '\s+', ' ').Trim() }
+                }
+                if (-not $qText -or $qText.Length -gt 500) {
+                    Send-Json $res @{ ok = $false; error = "Provide 1-500 chars in ?q=" } 400
+                    continue
+                }
+                $cKey = $qText.ToLowerInvariant()
+                if ($translateCache.ContainsKey($cKey)) {
+                    Send-Json $res @{ ok = $true; text = $translateCache[$cKey]; provider = "cache" }
+                    continue
+                }
+                $translated = ""
+                $provider = ""
+                try {
+                    $wc = New-Object System.Net.WebClient
+                    $wc.Headers.Add("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36")
+                    $c5Url = "https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=de&tl=en&q=" + [System.Uri]::EscapeDataString($qText)
+                    $rawJson = [System.Text.Encoding]::UTF8.GetString($wc.DownloadData($c5Url))
+                    $parsed = $rawJson | ConvertFrom-Json
+                    if ($parsed -is [System.Array] -and $parsed.Count -gt 0) {
+                        if ($parsed[0] -is [string]) {
+                            $translated = [string]$parsed[0]
+                        } elseif ($parsed[0] -is [System.Array] -and $parsed[0].Count -gt 0 -and ($parsed[0][0] -is [string])) {
+                            $translated = [string]$parsed[0][0]
+                        }
+                    } elseif ($parsed.sentences) {
+                        $translated = (($parsed.sentences | ForEach-Object { $_.trans }) -join "")
+                    }
+                    if ($translated) { $provider = "google-c5" }
+                } catch {}
+
+                if (-not $translated) {
+                    try {
+                        $wc2 = New-Object System.Net.WebClient
+                        $wc2.Headers.Add("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36")
+                        $gtxUrl = "https://translate.googleapis.com/translate_a/single?client=gtx&sl=de&tl=en&dt=t&q=" + [System.Uri]::EscapeDataString($qText)
+                        $rawJson2 = [System.Text.Encoding]::UTF8.GetString($wc2.DownloadData($gtxUrl))
+                        $parsed2 = $rawJson2 | ConvertFrom-Json
+                        if ($parsed2 -is [System.Array] -and $parsed2[0] -is [System.Array]) {
+                            $translated = (($parsed2[0] | ForEach-Object { $_[0] }) -join "")
+                        }
+                        if ($translated) { $provider = "google-gtx" }
+                    } catch {}
+                }
+
+                $translated = ($translated -replace '\s+', ' ').Trim()
+                if ($translated) {
+                    if ($translateCache.Count -gt 800) { $translateCache.Clear() }
+                    $translateCache[$cKey] = $translated
+                    Send-Json $res @{ ok = $true; text = $translated; provider = $provider }
+                } else {
+                    Send-Json $res @{ ok = $false; error = "Translation unavailable" } 502
                 }
                 continue
             }
