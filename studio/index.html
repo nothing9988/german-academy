@@ -1853,6 +1853,19 @@
     }
     .saved-card.struggle { border-left: 4px solid #f59e0b; }
     .saved-card.mastered { border-left: 4px solid var(--emerald); background: #fcfffd; }
+    .saved-card.trashed { border-left: 4px solid #64748b; background: #f8fafc; }
+    .trash-banner {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 14px;
+      padding: 14px 18px;
+      margin-bottom: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
     .saved-note-input {
       width: 100%;
       border: 1px solid var(--border);
@@ -3071,26 +3084,70 @@
       });
     }
 
+    function ensureSavedArrays() {
+      if (!Array.isArray(PROGRESS.saved_phrases)) PROGRESS.saved_phrases = [];
+      if (!Array.isArray(PROGRESS.saved_trash)) PROGRESS.saved_trash = [];
+    }
+
+    function movePhraseToTrash(item) {
+      if (!item || !item.de) return;
+      ensureSavedArrays();
+      const key = normPhraseKey(item.de);
+      if (!key) return;
+      const existingTrashIdx = PROGRESS.saved_trash.findIndex(p => normPhraseKey(p.de) === key);
+      let inheritedNote = String(item.note || '');
+      if (existingTrashIdx >= 0) {
+        const oldTrash = PROGRESS.saved_trash.splice(existingTrashIdx, 1)[0];
+        if (!inheritedNote && oldTrash?.note) inheritedNote = oldTrash.note;
+      }
+      PROGRESS.saved_trash.unshift({
+        id: item.id || ('sp-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6)),
+        de: String(item.de).trim(),
+        say: (item.say || germanSayIt(item.de) || '').trim(),
+        en: String(item.en || '').trim(),
+        source: String(item.source || '').trim(),
+        modNum: item.modNum || null,
+        lessonNum: item.lessonNum || null,
+        isCustom: !!item.isCustom,
+        status: item.status === 'mastered' ? 'mastered' : 'struggle',
+        note: inheritedNote,
+        savedAt: item.savedAt || (TODAY?.server_date || new Date().toISOString().slice(0, 10)),
+        deletedAt: TODAY?.server_date || new Date().toISOString().slice(0, 10)
+      });
+    }
+
+    function removePhraseFromTrashByKey(de) {
+      ensureSavedArrays();
+      const key = normPhraseKey(de);
+      if (!key) return null;
+      const idx = PROGRESS.saved_trash.findIndex(p => normPhraseKey(p.de) === key);
+      if (idx >= 0) return PROGRESS.saved_trash.splice(idx, 1)[0];
+      return null;
+    }
+
     async function toggleSavePhrase(item) {
       const cleanDe = String(item?.de || '').replace(/[🔵🔴🟢🟡]/g, '').replace(/\s+/g, ' ').trim();
       if (!cleanDe) return;
-      if (!Array.isArray(PROGRESS.saved_phrases)) PROGRESS.saved_phrases = [];
+      ensureSavedArrays();
       const key = normPhraseKey(cleanDe);
       const existingIdx = PROGRESS.saved_phrases.findIndex(p => normPhraseKey(p.de) === key);
       if (existingIdx >= 0) {
-        PROGRESS.saved_phrases.splice(existingIdx, 1);
+        const removed = PROGRESS.saved_phrases.splice(existingIdx, 1)[0];
+        movePhraseToTrash(removed);
       } else {
+        const restoredFromTrash = removePhraseFromTrashByKey(cleanDe);
         PROGRESS.saved_phrases.unshift({
-          id: 'sp-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6),
+          id: restoredFromTrash?.id || ('sp-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6)),
           de: cleanDe,
-          say: (item.say || germanSayIt(cleanDe) || '').trim(),
-          en: String(item.en || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim(),
-          source: String(item.source || '').trim(),
-          modNum: item.modNum || null,
-          lessonNum: item.lessonNum || null,
-          status: 'struggle',
-          note: '',
-          savedAt: TODAY?.server_date || new Date().toISOString().slice(0, 10)
+          say: (item.say || restoredFromTrash?.say || germanSayIt(cleanDe) || '').trim(),
+          en: String(item.en || restoredFromTrash?.en || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim(),
+          source: String(item.source || restoredFromTrash?.source || '').trim(),
+          modNum: item.modNum || restoredFromTrash?.modNum || null,
+          lessonNum: item.lessonNum || restoredFromTrash?.lessonNum || null,
+          isCustom: !!(item.isCustom || restoredFromTrash?.isCustom),
+          status: restoredFromTrash?.status || 'struggle',
+          note: restoredFromTrash?.note || '',
+          savedAt: restoredFromTrash?.savedAt || (TODAY?.server_date || new Date().toISOString().slice(0, 10))
         });
       }
       syncAllSaveButtons();
@@ -3132,8 +3189,8 @@
     }
 
     function updateSavedPhraseNote(id, text, immediate = false) {
-      const list = PROGRESS.saved_phrases || [];
-      const hit = list.find(p => p.id === id);
+      ensureSavedArrays();
+      const hit = PROGRESS.saved_phrases.find(p => p.id === id) || PROGRESS.saved_trash.find(p => p.id === id);
       if (!hit) return;
       hit.note = text;
       try { localStorage.setItem(LS_KEY, JSON.stringify(PROGRESS)); } catch {}
@@ -3146,10 +3203,50 @@
     }
 
     async function deleteSavedPhrase(id) {
-      PROGRESS.saved_phrases = (PROGRESS.saved_phrases || []).filter(p => p.id !== id);
+      ensureSavedArrays();
+      const idx = PROGRESS.saved_phrases.findIndex(p => p.id === id);
+      if (idx < 0) return;
+      const removed = PROGRESS.saved_phrases.splice(idx, 1)[0];
+      movePhraseToTrash(removed);
       await saveProgress();
       syncAllSaveButtons();
       renderStatsBar();
+      renderSavedView();
+    }
+
+    async function restoreTrashedPhrase(id) {
+      ensureSavedArrays();
+      const idx = PROGRESS.saved_trash.findIndex(p => p.id === id);
+      if (idx < 0) return;
+      const restored = PROGRESS.saved_trash.splice(idx, 1)[0];
+      const key = normPhraseKey(restored.de);
+      const existing = PROGRESS.saved_phrases.find(p => normPhraseKey(p.de) === key);
+      if (!existing) {
+        const cleanItem = { ...restored };
+        delete cleanItem.deletedAt;
+        PROGRESS.saved_phrases.unshift(cleanItem);
+      } else if (!existing.note && restored.note) {
+        existing.note = restored.note;
+      }
+      await saveProgress();
+      syncAllSaveButtons();
+      renderStatsBar();
+      renderSavedView();
+    }
+
+    async function permanentlyDeleteTrashed(id) {
+      ensureSavedArrays();
+      PROGRESS.saved_trash = PROGRESS.saved_trash.filter(p => p.id !== id);
+      await saveProgress();
+      renderSavedView();
+    }
+
+    async function emptySavedTrash() {
+      ensureSavedArrays();
+      if (!PROGRESS.saved_trash.length) return;
+      if (!confirm(`Permanently delete all ${PROGRESS.saved_trash.length} archived sentence(s) in Trash? Tip: Export an Anki (.tsv) file first if you want a revision deck.`)) return;
+      PROGRESS.saved_trash = [];
+      await saveProgress();
       renderSavedView();
     }
 
@@ -3161,8 +3258,39 @@
       });
     }
 
-    function exportSavedAnkiTsv() {
-      const items = PROGRESS.saved_phrases || [];
+    function getCombinedSavedForAnki() {
+      ensureSavedArrays();
+      const seen = new Set();
+      const merged = [];
+      PROGRESS.saved_phrases.forEach(p => {
+        const k = normPhraseKey(p.de);
+        if (!k || seen.has(k)) return;
+        seen.add(k);
+        merged.push({ ...p, _pool: 'active' });
+      });
+      PROGRESS.saved_trash.forEach(p => {
+        const k = normPhraseKey(p.de);
+        if (!k || seen.has(k)) return;
+        seen.add(k);
+        merged.push({ ...p, _pool: 'trash' });
+      });
+      return merged;
+    }
+
+    function exportSavedAnkiTsv(mode = 'active') {
+      ensureSavedArrays();
+      const dateStr = TODAY?.server_date || new Date().toISOString().slice(0, 10);
+      let items = [];
+      let filename = `anki_focus_deck_${dateStr}.tsv`;
+      if (mode === 'all') {
+        items = getCombinedSavedForAnki();
+        filename = `anki_all_sentences_${dateStr}.tsv`;
+      } else if (mode === 'trash') {
+        items = PROGRESS.saved_trash.map(p => ({ ...p, _pool: 'trash' }));
+        filename = `anki_trash_deck_${dateStr}.tsv`;
+      } else {
+        items = PROGRESS.saved_phrases.map(p => ({ ...p, _pool: 'active' }));
+      }
       if (!items.length) return;
       const lines = items.map(p => {
         const cleanCell = (v) => String(v || '').replace(/[\t\r\n]+/g, ' ').trim();
@@ -3172,14 +3300,16 @@
         if (p.say) parts.push(`<br><i>Say: ${escHtml(cleanCell(p.say))}</i>`);
         if (p.source) parts.push(`<br><small>Source: ${escHtml(cleanCell(p.source))}</small>`);
         if (p.note) parts.push(`<br><small>Note: ${escHtml(cleanCell(p.note))}</small>`);
-        const tagState = p.status === 'mastered' ? 'Mastered' : 'Focus';
+        const tagState = p._pool === 'trash'
+          ? 'Trash'
+          : (p.status === 'mastered' ? 'Mastered' : 'Focus');
         return `${front}\t${parts.join('')}\tGermanAcademy::Saved::${tagState}`;
       });
       const blob = new Blob([lines.join('\n') + '\n'], { type: 'text/tab-separated-values;charset=utf-8' });
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `anki_focus_deck_${TODAY?.server_date || new Date().toISOString().slice(0, 10)}.tsv`;
+      a.download = filename;
       document.body.appendChild(a);
       a.click();
       a.remove();
@@ -3218,7 +3348,8 @@
           lesson_practices: { ...(PROGRESS.lesson_practices || {}), ...(incoming.lesson_practices || {}) },
           story_words: { ...(PROGRESS.story_words || {}), ...(incoming.story_words || {}) },
           stories_done: { ...(PROGRESS.stories_done || {}), ...(incoming.stories_done || {}) },
-          saved_phrases: Array.isArray(incoming.saved_phrases) ? incoming.saved_phrases : (PROGRESS.saved_phrases || [])
+          saved_phrases: Array.isArray(incoming.saved_phrases) ? incoming.saved_phrases : (PROGRESS.saved_phrases || []),
+          saved_trash: Array.isArray(incoming.saved_trash) ? incoming.saved_trash : (PROGRESS.saved_trash || [])
         };
         PROGRESS = nextProg;
         if (Array.isArray(PROGRESS.checked_lessons)) {
@@ -3233,7 +3364,8 @@
         if (statusEl) {
           statusEl.className = 'pq-feedback ok';
           statusEl.style.display = 'block';
-          statusEl.textContent = `✓ Profile imported (${PROGRESS.saved_phrases.length} saved sentences restored).`;
+          const trashN = Array.isArray(PROGRESS.saved_trash) ? PROGRESS.saved_trash.length : 0;
+          statusEl.textContent = `✓ Profile imported (${PROGRESS.saved_phrases.length} saved${trashN ? `, ${trashN} archived in trash` : ''} restored).`;
         }
       } catch {
         if (statusEl) {
@@ -3254,12 +3386,13 @@
         renderSavedView();
         return;
       }
-      if (!Array.isArray(PROGRESS.saved_phrases)) PROGRESS.saved_phrases = [];
+      ensureSavedArrays();
       const key = normPhraseKey(cleanDe);
+      const trashedMatch = removePhraseFromTrashByKey(cleanDe);
       const existing = PROGRESS.saved_phrases.find(p => normPhraseKey(p.de) === key);
-      const cleanEn = String(CUSTOM_DRAFT.en || '').replace(/\s+/g, ' ').trim();
-      const cleanSrc = String(CUSTOM_DRAFT.src || '').replace(/\s+/g, ' ').trim() || 'Custom (YouTube / Notes)';
-      const cleanNote = String(CUSTOM_DRAFT.note || '').trim();
+      const cleanEn = String(CUSTOM_DRAFT.en || '').replace(/\s+/g, ' ').trim() || trashedMatch?.en || '';
+      const cleanSrc = String(CUSTOM_DRAFT.src || '').replace(/\s+/g, ' ').trim() || trashedMatch?.source || 'Custom (YouTube / Notes)';
+      const cleanNote = String(CUSTOM_DRAFT.note || '').trim() || trashedMatch?.note || '';
 
       if (existing) {
         if (cleanEn) existing.en = cleanEn;
@@ -3268,19 +3401,21 @@
         CUSTOM_FEEDBACK = `ok:Updated existing saved card for "${escHtml(cleanDe)}".`;
       } else {
         PROGRESS.saved_phrases.unshift({
-          id: 'sp-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6),
+          id: trashedMatch?.id || ('sp-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6)),
           de: cleanDe,
           say: germanSayIt(cleanDe),
           en: cleanEn,
           source: cleanSrc,
-          modNum: null,
-          lessonNum: null,
+          modNum: trashedMatch?.modNum || null,
+          lessonNum: trashedMatch?.lessonNum || null,
           isCustom: true,
-          status: 'struggle',
+          status: trashedMatch?.status || 'struggle',
           note: cleanNote,
-          savedAt: TODAY?.server_date || new Date().toISOString().slice(0, 10)
+          savedAt: trashedMatch?.savedAt || (TODAY?.server_date || new Date().toISOString().slice(0, 10))
         });
-        CUSTOM_FEEDBACK = `ok:Added "${escHtml(cleanDe)}" to your Focus Deck with live pronunciation audio!`;
+        CUSTOM_FEEDBACK = trashedMatch
+          ? `ok:Restored "${escHtml(cleanDe)}" from Trash to your active Focus Deck!`
+          : `ok:Added "${escHtml(cleanDe)}" to your Focus Deck with live pronunciation audio!`;
       }
       CUSTOM_DRAFT = { de: '', en: '', src: '', note: '' };
       if (IS_LOCAL) {
@@ -3297,12 +3432,17 @@
     function renderSavedView() {
       const body = document.getElementById('savedDeckBody');
       if (!body) return;
-      const allItems = Array.isArray(PROGRESS.saved_phrases) ? PROGRESS.saved_phrases : [];
+      ensureSavedArrays();
+      const allItems = PROGRESS.saved_phrases;
+      const trashItems = PROGRESS.saved_trash;
       const struggleCount = allItems.filter(p => p.status !== 'mastered').length;
       const masteredCount = allItems.filter(p => p.status === 'mastered').length;
+      const combinedCount = getCombinedSavedForAnki().length;
       const q = SAVED_SEARCH.trim().toLowerCase();
+      const isTrashView = SAVED_FILTER === 'trash';
 
-      const visible = allItems.filter(p => {
+      const sourcePool = isTrashView ? trashItems : allItems;
+      const visible = sourcePool.filter(p => {
         if (SAVED_FILTER === 'struggle' && p.status === 'mastered') return false;
         if (SAVED_FILTER === 'mastered' && p.status !== 'mastered') return false;
         if (!q) return true;
@@ -3318,11 +3458,12 @@
         <div class="section-head" style="margin-bottom:10px;">
           <div>
             <h2>⭐ Saved Sentences &amp; Focus Deck</h2>
-            <p class="sub">Bookmark any German sentence or phrase you struggle with inside lessons, tables, tests, or stories, then drill them here with audio, speaking mirror, notes, and Anki export.</p>
+            <p class="sub">Bookmark or add any German sentence, practice here, move completed ones to Trash when ready, and export Active or All (Saved + Trash) to Anki anytime.</p>
           </div>
           <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
             <span class="tag tabular" style="background:#fef3c7;border-color:#fde68a;color:#92400e;">🔥 Needs Focus: ${struggleCount}</span>
             <span class="tag tabular done">✓ Mastered: ${masteredCount}</span>
+            <span class="tag tabular">🗑️ Trash: ${trashItems.length}</span>
           </div>
         </div>
       `;
@@ -3335,7 +3476,8 @@
       [
         { key: 'all', label: `All (${allItems.length})` },
         { key: 'struggle', label: `Needs Focus (${struggleCount})` },
-        { key: 'mastered', label: `Mastered (${masteredCount})` }
+        { key: 'mastered', label: `Mastered (${masteredCount})` },
+        { key: 'trash', label: `🗑️ Trash (${trashItems.length})` }
       ].forEach(tab => {
         const tb = document.createElement('button');
         tb.type = 'button';
@@ -3378,18 +3520,29 @@
       });
       rightTools.appendChild(spMini);
 
-      const ankiBtn = document.createElement('button');
-      ankiBtn.type = 'button';
-      ankiBtn.className = 'btn';
-      ankiBtn.disabled = !allItems.length;
-      ankiBtn.textContent = '⬇️ Export Saved Anki (.tsv)';
-      ankiBtn.onclick = exportSavedAnkiTsv;
-      rightTools.appendChild(ankiBtn);
+      const ankiActiveBtn = document.createElement('button');
+      ankiActiveBtn.type = 'button';
+      ankiActiveBtn.className = 'btn';
+      ankiActiveBtn.disabled = !allItems.length;
+      ankiActiveBtn.title = 'Export only active Focus Deck cards (.tsv)';
+      ankiActiveBtn.textContent = '⬇️ Anki: Active (.tsv)';
+      ankiActiveBtn.onclick = () => exportSavedAnkiTsv('active');
+      rightTools.appendChild(ankiActiveBtn);
+
+      const ankiAllBtn = document.createElement('button');
+      ankiAllBtn.type = 'button';
+      ankiAllBtn.className = 'btn';
+      ankiAllBtn.disabled = !combinedCount;
+      ankiAllBtn.title = 'Export every saved sentence (Active + Trash combined) for full Anki revision';
+      ankiAllBtn.textContent = `⬇️ Anki: All + Trash (${combinedCount})`;
+      ankiAllBtn.onclick = () => exportSavedAnkiTsv('all');
+      rightTools.appendChild(ankiAllBtn);
 
       controls.appendChild(rightTools);
       head.appendChild(controls);
       body.appendChild(head);
 
+      if (!isTrashView) {
       // Custom YouTube / Real-Life Sentence Adder Card
       const addBox = document.createElement('div');
       addBox.className = 'custom-add-card';
@@ -3505,21 +3658,73 @@
         addBox.appendChild(cFb);
       }
       body.appendChild(addBox);
+      }
+
+      if (isTrashView) {
+        const tBanner = document.createElement('div');
+        tBanner.className = 'trash-banner';
+        tBanner.innerHTML = `
+          <div>
+            <strong style="font-size:0.96rem;color:#0f172a;">🗑️ Sentence Archive / Trash (${trashItems.length})</strong>
+            <div class="sub" style="font-size:0.83rem;margin-top:2px;">Removed sentences live safely here so you can export <b>All (Saved + Trash)</b> or <b>Trash Only</b> to Anki anytime, or restore them back to your Focus Deck.</div>
+          </div>
+        `;
+        const tActions = document.createElement('div');
+        tActions.style.cssText = 'display:flex;flex-wrap:wrap;gap:8px;align-items:center;';
+        const expAllTrash = document.createElement('button');
+        expAllTrash.type = 'button';
+        expAllTrash.className = 'btn primary';
+        expAllTrash.disabled = !combinedCount;
+        expAllTrash.textContent = `⬇️ Export All (${combinedCount}) Anki (.tsv)`;
+        expAllTrash.onclick = () => exportSavedAnkiTsv('all');
+        tActions.appendChild(expAllTrash);
+
+        const expTrashOnly = document.createElement('button');
+        expTrashOnly.type = 'button';
+        expTrashOnly.className = 'btn';
+        expTrashOnly.disabled = !trashItems.length;
+        expTrashOnly.textContent = `⬇️ Export Trash Only (${trashItems.length})`;
+        expTrashOnly.onclick = () => exportSavedAnkiTsv('trash');
+        tActions.appendChild(expTrashOnly);
+
+        if (trashItems.length) {
+          const emptyBtn = document.createElement('button');
+          emptyBtn.type = 'button';
+          emptyBtn.className = 'btn quiet';
+          emptyBtn.textContent = '🗑️ Empty Trash';
+          emptyBtn.onclick = emptySavedTrash;
+          tActions.appendChild(emptyBtn);
+        }
+        tBanner.appendChild(tActions);
+        body.appendChild(tBanner);
+      }
 
       if (!visible.length) {
         const empty = document.createElement('div');
         empty.className = 'section-card';
         empty.style.cssText = 'text-align:center;padding:34px 20px;';
-        empty.innerHTML = allItems.length
-          ? `<h3 style="margin-bottom:8px;">No phrases match that filter</h3><p class="sub" style="margin-bottom:14px;">Try switching back to "All" or clearing your search box.</p>`
-          : `<h3 style="margin-bottom:8px;">No saved sentences yet</h3><p class="sub" style="max-width:520px;margin:0 auto 16px;">Open any lesson and click <b>☆ Save</b> on visual cards, phrase tables, examples, practice test sentences, or story lines to build your personal Focus Deck.</p>`;
-        if (!allItems.length) {
-          const goBtn = document.createElement('button');
-          goBtn.type = 'button';
-          goBtn.className = 'btn primary';
-          goBtn.textContent = 'Open Module 1 · L01 →';
-          goBtn.onclick = () => openLesson(1, 1);
-          empty.appendChild(goBtn);
+        if (isTrashView) {
+          empty.innerHTML = trashItems.length
+            ? `<h3 style="margin-bottom:8px;">No trashed sentences match your search</h3><p class="sub" style="margin-bottom:14px;">Clear the search box to see all archived sentences.</p>`
+            : `<h3 style="margin-bottom:8px;">Trash is empty</h3><p class="sub" style="max-width:540px;margin:0 auto 16px;">Whenever you remove a mastered or unwanted sentence using <b>✕</b>, it moves safely here instead of disappearing—so you can restore it or include it in your <b>Anki: All + Trash</b> export.</p>`;
+          const backAllBtn = document.createElement('button');
+          backAllBtn.type = 'button';
+          backAllBtn.className = 'btn primary';
+          backAllBtn.textContent = '← Back to Active Saved Deck';
+          backAllBtn.onclick = () => { SAVED_FILTER = 'all'; SAVED_SEARCH = ''; renderSavedView(); };
+          empty.appendChild(backAllBtn);
+        } else {
+          empty.innerHTML = allItems.length
+            ? `<h3 style="margin-bottom:8px;">No phrases match that filter</h3><p class="sub" style="margin-bottom:14px;">Try switching back to "All" or clearing your search box.</p>`
+            : `<h3 style="margin-bottom:8px;">No saved sentences yet</h3><p class="sub" style="max-width:520px;margin:0 auto 16px;">Open any lesson and click <b>☆ Save</b> on visual cards, phrase tables, examples, practice test sentences, or story lines to build your personal Focus Deck.</p>`;
+          if (!allItems.length) {
+            const goBtn = document.createElement('button');
+            goBtn.type = 'button';
+            goBtn.className = 'btn primary';
+            goBtn.textContent = 'Open Module 1 · L01 →';
+            goBtn.onclick = () => openLesson(1, 1);
+            empty.appendChild(goBtn);
+          }
         }
         body.appendChild(empty);
       } else {
@@ -3528,7 +3733,7 @@
         visible.forEach(item => {
           const isMastered = item.status === 'mastered';
           const card = document.createElement('article');
-          card.className = `saved-card ${isMastered ? 'mastered' : 'struggle'}`;
+          card.className = `saved-card ${isTrashView ? 'trashed' : (isMastered ? 'mastered' : 'struggle')}`;
 
           const top = document.createElement('div');
           top.style.cssText = 'display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;';
@@ -3538,6 +3743,13 @@
           srcBadge.className = 'pq-badge';
           srcBadge.textContent = item.source || 'Saved';
           srcWrap.appendChild(srcBadge);
+          if (isTrashView && item.deletedAt) {
+            const archBadge = document.createElement('span');
+            archBadge.className = 'tag tabular';
+            archBadge.style.cssText = 'padding:2px 8px;font-size:0.72rem;';
+            archBadge.textContent = `Archived ${item.deletedAt}`;
+            srcWrap.appendChild(archBadge);
+          }
           if (item.modNum && item.lessonNum) {
             const jump = document.createElement('button');
             jump.type = 'button';
@@ -3559,23 +3771,45 @@
 
           const topRight = document.createElement('div');
           topRight.style.cssText = 'display:flex;align-items:center;gap:6px;';
-          const stBtn = document.createElement('button');
-          stBtn.type = 'button';
-          stBtn.className = `btn ${isMastered ? 'green' : ''}`;
-          stBtn.style.cssText = 'padding:4px 9px;min-height:28px;font-size:0.75rem;';
-          stBtn.textContent = isMastered ? '✓ Mastered' : '🔥 Needs Focus';
-          stBtn.title = isMastered ? 'Click to move back to Needs Focus' : 'Click to mark Mastered';
-          stBtn.onclick = () => updateSavedPhraseStatus(item.id, isMastered ? 'struggle' : 'mastered');
-          topRight.appendChild(stBtn);
+          if (isTrashView) {
+            const resBtn = document.createElement('button');
+            resBtn.type = 'button';
+            resBtn.className = 'btn green';
+            resBtn.style.cssText = 'padding:4px 10px;min-height:28px;font-size:0.75rem;';
+            resBtn.textContent = '↺ Restore';
+            resBtn.title = 'Restore back to active Focus Deck';
+            resBtn.onclick = () => restoreTrashedPhrase(item.id);
+            topRight.appendChild(resBtn);
 
-          const delBtn = document.createElement('button');
-          delBtn.type = 'button';
-          delBtn.className = 'btn quiet';
-          delBtn.style.cssText = 'padding:4px 8px;min-height:28px;font-size:0.75rem;';
-          delBtn.setAttribute('aria-label', `Remove ${item.de} from Saved`);
-          delBtn.textContent = '✕';
-          delBtn.onclick = () => deleteSavedPhrase(item.id);
-          topRight.appendChild(delBtn);
+            const permBtn = document.createElement('button');
+            permBtn.type = 'button';
+            permBtn.className = 'btn quiet';
+            permBtn.style.cssText = 'padding:4px 8px;min-height:28px;font-size:0.75rem;color:#b91c1c;';
+            permBtn.setAttribute('aria-label', `Delete ${item.de} forever`);
+            permBtn.title = 'Delete forever from Trash';
+            permBtn.textContent = '✕ Delete Forever';
+            permBtn.onclick = () => permanentlyDeleteTrashed(item.id);
+            topRight.appendChild(permBtn);
+          } else {
+            const stBtn = document.createElement('button');
+            stBtn.type = 'button';
+            stBtn.className = `btn ${isMastered ? 'green' : ''}`;
+            stBtn.style.cssText = 'padding:4px 9px;min-height:28px;font-size:0.75rem;';
+            stBtn.textContent = isMastered ? '✓ Mastered' : '🔥 Needs Focus';
+            stBtn.title = isMastered ? 'Click to move back to Needs Focus' : 'Click to mark Mastered';
+            stBtn.onclick = () => updateSavedPhraseStatus(item.id, isMastered ? 'struggle' : 'mastered');
+            topRight.appendChild(stBtn);
+
+            const delBtn = document.createElement('button');
+            delBtn.type = 'button';
+            delBtn.className = 'btn quiet';
+            delBtn.style.cssText = 'padding:4px 8px;min-height:28px;font-size:0.75rem;';
+            delBtn.setAttribute('aria-label', `Move ${item.de} to Trash`);
+            delBtn.title = 'Move to Trash (still kept for Anki export & restore)';
+            delBtn.textContent = '✕';
+            delBtn.onclick = () => deleteSavedPhrase(item.id);
+            topRight.appendChild(delBtn);
+          }
 
           top.appendChild(topRight);
           card.appendChild(top);
@@ -6238,6 +6472,7 @@
       if (!PROGRESS.story_words) PROGRESS.story_words = {};
       if (!PROGRESS.stories_done) PROGRESS.stories_done = {};
       if (!Array.isArray(PROGRESS.saved_phrases)) PROGRESS.saved_phrases = [];
+      if (!Array.isArray(PROGRESS.saved_trash)) PROGRESS.saved_trash = [];
       if (!IS_LOCAL && Array.isArray(PROGRESS.checked_lessons)) {
         TODAY.checked_lessons = PROGRESS.checked_lessons;
         recomputeStaticToday();
