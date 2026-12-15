@@ -12,7 +12,7 @@
 | Strand (Paul Nation) | Time | Daily Practice in German Academy OS |
 | :--- | :--- | :--- |
 | **1. Language-Focused** | 50 min | Study **Visual Lesson Guides (`L01–L66`)** in Studio (rules, tricks, traps, SVG charts) + pass all interactive Micro-Practices. |
-| **2. Meaning Input (LingQ)** | 40 min | Read & listen to **Graded Module Stories (`M1–M9`)** (click unfamiliar words, mark Learning/Known) + *DW Nicos Weg A1* real-speed episodes. |
+| **2. Meaning Input (LingQ)** | 40 min | Read & listen to **Graded Module Stories (`M1–M9`)** (click unfamiliar words, mark Learning/Known) + *Easy German / Super Easy German* & *YourGermanTeacher* topic videos. |
 | **3. Fluency & Muscle Memory** | 40 min | Run **Hands-Free Story Shadowing** (`+2.5s` speaking pause) + **Bidirectional Recall** + **60s *Selbstgespräch*** aloud. |
 | **4. Anki FSRS Memory Lock** | 20 min | **10–15 new/day** `01_Goethe_A1_Wortliste` (read example sentence aloud!) + **10–12 new/day** `02_Chunks_Alltagsdeutsch` (`anki/a1_module_chunks_M1_M9.tsv`). |
 | **5. Output & Immersion** | 30–40 min | Timed `Schreiben` emails, *Sprechen* Teil 1–3 roleplays (`/test-me`), and social videos (*Super Easy German*). |
@@ -27,7 +27,7 @@
 ### Block 1: Core A1 Foundation (Dec 7 – Dec 16, 2026 | 10 Active Days)
 - **Playlist Target (`@LearnGermanOriginal`):** Lessons **16–35** (2 videos/day = 20 lessons; reaches `35 / 65`)
   - Covers: Numbers >100, Adjectives & Opposites, Introducing Someone, Definite/Indefinite/Negation Articles (`der/die/das`, `ein/eine`, `kein`), Official & Casual Time, Possessives (Nom/Akk), Family, Akkusativ Case, Modal `möchten`, `W-Fragen`, Restaurant, Pronouns (Akk), Dativ Articles & Possessives, Ordinal Numbers, Time Questions.
-- **DW *Nicos Weg A1* Target:** **Welcome (Intro) + Chapters 1–6** (~2.5 lessons/day -> ~24 / 76 lessons)
+- **Topic Video Companions:** Verified **Easy German / Super Easy German** + **YourGermanTeacher** videos per module (`studio/data/course_map.json`; *DW Nicos Weg A1 Full Movie* deferred until after finishing L66!).
 - **Anki Target:** ~22 new words/day -> **220 / 650** Goethe A1 *Wortliste*
 - **Exam Pillar Focus:** *Sprechen Teil 1* mastery (self-introduction + *Buchstabieren* + age/phone/numbers) + 24h vs casual time comprehension.
 
@@ -39,7 +39,7 @@
 ### Block 2: A1 Completion & Exam Frameworks (Dec 22, 2026 – Jan 13, 2027 | 23 Active Days)
 - **Playlist Target (`@LearnGermanOriginal`):** Lessons **36–65** (1–2 videos/day = 30 lessons -> **65 / 65 DONE!**)
   - Covers: Dativ Pronouns, Separable & Inseparable Verbs, Daily Routine, Imperative, Directions, `war/hatte`, Health/Doctor, *Perfekt* 1–3 (`haben/sein` + *Partizip II*), Supermarket, Weather, Appointments, Informal Invitation Letter, *welch-/dies-*, Clothes, Taxi, Time Adverbs, Telephone, Formal Hotel Letter, Form Filling, Post, Bank, Apartment, Train Ticket.
-- **DW *Nicos Weg A1* Target:** **Chapters 7–18** (~2–3 lessons/day -> **76 / 76 DONE!**)
+- **Post-A1 Full-Movie Bridge (After L66):** Watch full **DW *Nicos Weg A1* movie** in one/two sittings after completing L01–L66 for pure comprehension reward before timed Goethe mocks!
 - **Anki Target:** ~19 new words/day -> **650 / 650** Goethe A1 *Wortliste* completed!
 - **Exam Pillar Focus:** Goethe *Schreiben* Teil 1 (Forms) & Teil 2 (30-word informal/formal email templates), *Lesen* 1–3, *Hören* 1–3, *Sprechen* Teile 2 & 3 (theme cards + requests).
 - **Target Date:** **100% A1 Syllabus finished by Wednesday, Jan 13, 2027.**
@@ -113,3 +113,4 @@
 | `2026-12-09` | Missed Dec 7–8 + Switch to Playlist-First | 31 / 41 / 82 active days | 2 videos + 2–3 NW + 22 Anki | 0–3 videos/day (avg 1.6) + Daily Core Floor (Anki + Shadowing + Dictation + 60s Talk) | Deferred DW *Nicos Weg* to Phase 1B right after L65; keeps all 50 videos comfortably under cap before Jan 13. |
 | `2026-12-09` | Fresh `0 -> A1` Mastery Reset | 31 / 41 / 82 active days | 50 videos (L16–65) | 65 topics (`~2.1/day` avg to Jan 13, cap 3/day) + Daily Core Floor | Reset L01–L15 to `[ ]` to build true zero-gap foundation (pronunciation, spelling, `sein/haben`, V2, numbers) before L16+. |
 | `2026-12-09` | Polyglot 4-Strand & Chunk Upgrade | 31 / 41 / 82 active days | Heavy Wortliste (22/day) | `2.5–3 hr/day` Intensive: 10–15 Wortliste + 10–12 Module Chunks + LingQ Graded Stories (M1–M9) + Shadowing | Added 66 Visual Lesson Guides, 9 social Graded Stories (`LingQ` click-words + Bidirectional Recall), and `a1_module_chunks_M1_M9.tsv` (`108` chunks) targeting Early A2 Unlock before Feb 1. |
+| `2026-12-15` | Replace Nicos Weg inside A1 Modules 2–9 | — | Generic DW Nicos Weg links on M2–M9 | Module- & lesson-matched **Easy German / Super Easy German** + **YourGermanTeacher** videos across M1–M9 (`L01–L65`) | Moved **DW Nicos Weg A1 (Full Movie)** strictly to Post-A1 Immersion (`after L66`); mapped 50+ live-verified `youtube.com/oembed` videos directly into `studio/data/course_map.json`. |

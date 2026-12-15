@@ -122,12 +122,12 @@
       "name": "A1 · Module 2: Introductions, Sentence Structure, Pronouns & Verbs",
       "goal": "Introduce yourself, ask du/Sie questions, understand V2 word order + Yes/No questions, and master haben/sein, regular, and irregular verbs.",
       "shadowing_video": {
-        "title": "DW Nicos Weg A1 — Von A bis Z & Ch. 1 Meeting People",
-        "url": "https://learngerman.dw.com/en/von-a-bis-z/l-37256418"
+        "title": "Easy German — Introduce Yourself in Slow German (Absolute Beginners)",
+        "url": "https://www.youtube.com/watch?v=huwi-cjPPXU"
       },
       "extra_video": {
-        "title": "DW Nicos Weg A1 — Full Course Hub",
-        "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
+        "title": "YourGermanTeacher — Satzbau Part I (German Sentence Structure & V2)",
+        "url": "https://www.youtube.com/watch?v=O-_cxHx5FD4"
       },
       "lessons": [
         {
@@ -135,6 +135,14 @@
           "title": "L06: Introducing Yourself (sich vorstellen)",
           "url": "https://www.youtube.com/watch?v=RElBVZ1Wke0",
           "worksheet_url": "https://learngermanoriginal.com/wp-content/uploads/2020/09/A1-Lesson-6-Introducing-yourself.pdf",
+          "shadowing_video": {
+            "title": "Easy German — Introduce Yourself in Slow German (Absolute Beginners)",
+            "url": "https://www.youtube.com/watch?v=huwi-cjPPXU"
+          },
+          "extra_video": {
+            "title": "Easy German — Introduce yourself in Slow German | Super Easy German (1)",
+            "url": "https://www.youtube.com/watch?v=r94aqLUO0wo"
+          },
           "subtopics": [
             "Name, origin & residence: Ich heiße/bin ..., Ich komme aus ..., Ich wohne in ...",
             "Age & languages: Ich bin 30 Jahre alt, Ich spreche Deutsch und Englisch",
@@ -174,6 +182,10 @@
           "title": "L09: Sentence Structure Part 1 (V2, W-Fragen & Ja/Nein)",
           "url": "https://www.youtube.com/watch?v=n6db5VSUm2o",
           "worksheet_url": "https://learngermanoriginal.com/wp-content/uploads/2020/09/A1-Lesson-9-Sentence-Structure-Part-1.pdf",
+          "shadowing_video": {
+            "title": "YourGermanTeacher — Satzbau Part I (German Sentence Structure)",
+            "url": "https://www.youtube.com/watch?v=O-_cxHx5FD4"
+          },
           "subtopics": [
             "What is a Subject (`🔵 der Satz, die Sätze`) and Verb Position 2 rule (`Ich spreche Italienisch.`)",
             "W-Questions keep verb at Position 2 (`Woher kommst du?`, `Wie heißen Sie?`)",
@@ -212,6 +224,14 @@
           "title": "L12: Verbs 'haben' & 'sein' (Essential Irregular Conjugation)",
           "url": "https://www.youtube.com/watch?v=xy4a1c7W7k0",
           "worksheet_url": "https://learngermanoriginal.com/wp-content/uploads/2020/09/A1-Lesson-12-haben-und-sein.pdf",
+          "shadowing_video": {
+            "title": "Easy German — Haben vs. Sein | Super Easy German (62)",
+            "url": "https://www.youtube.com/watch?v=hTvyNDDhG2M"
+          },
+          "extra_video": {
+            "title": "YourGermanTeacher — Verb Conjugation (sein & haben)",
+            "url": "https://www.youtube.com/watch?v=84mM9AT3EsI"
+          },
           "subtopics": [
             "Full 'sein' table (bin, bist, ist, sind, seid, sind) for identity, age, job, marital status",
             "Full 'haben' table (habe, hast, hat, haben, habt, haben) for possessions & family (`Wir haben zwei Kinder`)"
@@ -236,6 +256,10 @@
           "title": "L14: Regular Verbs (Regelmäßige Verben)",
           "url": "https://www.youtube.com/watch?v=IowuDehrLFk",
           "worksheet_url": "https://learngermanoriginal.com/wp-content/uploads/2020/09/A1-Lesson-14-Regular-Verbs.pdf",
+          "shadowing_video": {
+            "title": "YourGermanTeacher — Regular vs. Irregular Verbs Guide",
+            "url": "https://www.youtube.com/watch?v=OsgpXYsq3LI"
+          },
           "subtopics": [
             "Standard endings E-ST-T-EN-T-EN (`spielen`: ich spiele, du spielst, er spielt, wir spielen, ihr spielt, sie/Sie spielen)",
             "Special -t / -d stem rule (`warten`: extra -e- -> `du wartest`, `er wartet`, `ihr wartet`)"
@@ -248,6 +272,10 @@
           "title": "L15: Irregular Stem-Changing Verbs (Unregelmäßige Verben)",
           "url": "https://www.youtube.com/watch?v=15hmmpt15ag",
           "worksheet_url": "https://learngermanoriginal.com/wp-content/uploads/2020/09/A1-Lesson-15-Irregular-Verbs.pdf",
+          "shadowing_video": {
+            "title": "YourGermanTeacher — ALL A1 German Irregular Verbs",
+            "url": "https://www.youtube.com/watch?v=5tWo1JIJcBc"
+          },
           "subtopics": [
             "e -> ie vowel shift: `lesen` (`du liest, er/sie/es liest` — note NO double s!)",
             "a -> ä vowel shift: `fahren` (`du fährst, er/sie/es fährt`)",
@@ -265,8 +293,12 @@
       "name": "A1 · Module 3: Large Numbers, Adjectives, Introducing Others & Articles",
       "goal": "Read numbers >100 and birth years, describe things with opposite adjectives, introduce a 3rd person, and master der/die/das, ein/eine, kein/keine.",
       "shadowing_video": {
-        "title": "DW Nicos Weg A1 — Ch. 5 Things (Articles & kein)",
-        "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
+        "title": "YourGermanTeacher — Der Die Das? Tips, Tricks & Hacks",
+        "url": "https://www.youtube.com/watch?v=IFsEX4ZY6bc"
+      },
+      "extra_video": {
+        "title": "Easy German — Der, Die, Das (More Than Just Articles) | Super Easy German (158)",
+        "url": "https://www.youtube.com/watch?v=HGBJfMzLe_w"
       },
       "lessons": [
         {
@@ -310,6 +342,14 @@
           "title": "L19: Definite Articles & Plurals (der / die / das — Tips, Suffix Hacks & Patterns)",
           "url": "https://www.youtube.com/watch?v=b2feLAJX9gI",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-19-Bestimmte-Artikel.pdf",
+          "shadowing_video": {
+            "title": "YourGermanTeacher — Der Die Das? Tips, Tricks and Hacks",
+            "url": "https://www.youtube.com/watch?v=IFsEX4ZY6bc"
+          },
+          "extra_video": {
+            "title": "YourGermanTeacher — German Plural Rules | Tips, Tricks and Hacks",
+            "url": "https://www.youtube.com/watch?v=3Aqc5WDKO9A"
+          },
           "subtopics": [
             "Biological vs grammatical gender (why das Mädchen = das!)",
             "Masculine 🔵 der (-er, -ling, -ig, -ismus, days, months, seasons, weather)",
@@ -325,6 +365,10 @@
           "title": "L20: Indefinite Articles — Nominative (Unbestimmte Artikel)",
           "url": "https://www.youtube.com/watch?v=4M6PN4yfwgI",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-20-Unbestimmte-Artikel.pdf",
+          "shadowing_video": {
+            "title": "Easy German — How to Know a Word's Gender | Super Easy German (70)",
+            "url": "https://www.youtube.com/watch?v=cyRDSqopIyA"
+          },
           "subtopics": [
             "`ein` (masculine/neuter: `ein Mann`, `ein Baby`, `ein Haus`) vs `eine` (feminine: `eine Tasche`, `eine Blume`)",
             "Contrast first mention (`Das ist ein Baby`) -> specific follow-up (`Das Baby ist klein`)",
@@ -338,6 +382,14 @@
           "title": "L21: Negation Mastery (kein / keine vs nicht)",
           "url": "https://www.youtube.com/watch?v=LULFzldtkyk",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-21-Negative-Artikel.pdf",
+          "shadowing_video": {
+            "title": "YourGermanTeacher — Kein vs Nicht Explained!",
+            "url": "https://www.youtube.com/watch?v=NcswV-xuyMc"
+          },
+          "extra_video": {
+            "title": "YourGermanTeacher — Position of 'nicht' in German Sentences",
+            "url": "https://www.youtube.com/watch?v=RIm-xegvgM0"
+          },
           "subtopics": [
             "kein / keine / keinen replacing bare & indefinite nouns (plus Plural keine!)",
             "When to use nicht (verbs, adjectives, proper names, der/die/das/mein)",
@@ -356,8 +408,12 @@
       "name": "A1 · Module 4: Telling Time (24h & Casual), Possessives & Family",
       "goal": "Read official timetables and casual spoken clocks fluently, and describe family members using mein/dein/sein/ihr/unser.",
       "shadowing_video": {
-        "title": "DW Nicos Weg A1 — Ch. 7 Days and Times",
-        "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
+        "title": "YourGermanTeacher — Telling Time in German (Formal & Informal)",
+        "url": "https://www.youtube.com/watch?v=niBAknPZn0I"
+      },
+      "extra_video": {
+        "title": "Easy German — Family Life in Germany | Easy German 158",
+        "url": "https://www.youtube.com/watch?v=B3LagCVBKKc"
       },
       "lessons": [
         {
@@ -365,6 +421,14 @@
           "title": "L22: Official 24h Time & Time Prepositions (um / am / im)",
           "url": "https://www.youtube.com/watch?v=MQhR0AMNr_U",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-22-Time-official.pdf",
+          "shadowing_video": {
+            "title": "YourGermanTeacher — Formal & Informal Time in German",
+            "url": "https://www.youtube.com/watch?v=niBAknPZn0I"
+          },
+          "extra_video": {
+            "title": "Easy German — How to Tell the Time in German",
+            "url": "https://www.youtube.com/watch?v=NsqA8_SmdVI"
+          },
           "subtopics": [
             "24-hour railway, airport & Goethe Hören timetables ([Hour] Uhr [Min], ein Uhr trap)",
             "Time prepositions: um (clock), am (weekdays/dates/times of day), im (months/seasons)",
@@ -403,6 +467,14 @@
           "title": "L25: My Family (Meine Familie)",
           "url": "https://www.youtube.com/watch?v=VuCqbaBXiQs",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-25-Family.pdf",
+          "shadowing_video": {
+            "title": "Easy German — Family Life in Germany | Easy German 158",
+            "url": "https://www.youtube.com/watch?v=B3LagCVBKKc"
+          },
+          "extra_video": {
+            "title": "Easy German — Family Relationships in Germany | Easy German 420",
+            "url": "https://www.youtube.com/watch?v=ZmojDjk_AUs"
+          },
           "subtopics": [
             "Core family nouns: `🔴 die Mutter (die Mütter)`, `🔵 der Vater (die Väter)`, `🔵 der Bruder (die Brüder)`, `🔴 die Schwester (die Schwestern)`",
             "Plural family words: `🟡 die Großeltern (Pl.)`, `🟡 die Eltern (Pl.)`, `🟡 die Geschwister (Pl.)`",
@@ -420,8 +492,12 @@
       "name": "A1 · Module 5: Accusative Case, Modal 'möchten', W-Questions & Café",
       "goal": "Master direct objects (Akkusativ articles, possessives & pronouns), build modal brackets with möchten, form W-questions, and order in a restaurant.",
       "shadowing_video": {
-        "title": "DW Nicos Weg A1 — Ch. 11 Eating and Drinking",
-        "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
+        "title": "Easy German — Ordering in a Restaurant in Slow German",
+        "url": "https://www.youtube.com/watch?v=OFSHdj_2FQA"
+      },
+      "extra_video": {
+        "title": "YourGermanTeacher — Was ist Akkusativ? German Accusative Explained",
+        "url": "https://www.youtube.com/watch?v=fPKH95g_9cs"
       },
       "lessons": [
         {
@@ -429,6 +505,10 @@
           "title": "L26: The Accusative Case (Akkusativartikel)",
           "url": "https://www.youtube.com/watch?v=p4whuXE_f94",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-26-Akkusativ.pdf",
+          "shadowing_video": {
+            "title": "YourGermanTeacher — Was ist Akkusativ? Explained",
+            "url": "https://www.youtube.com/watch?v=fPKH95g_9cs"
+          },
           "subtopics": [
             "Direct object question (`Wen?` for people / `Was?` for things)",
             "ONLY masculine changes: `der -> den` (`den Lehrer`), `ein -> einen` (`einen Apfel, einen Stift`), `kein -> keinen`",
@@ -454,6 +534,14 @@
           "title": "L28: Modal Verbs Core (möchten, können, müssen, wollen, dürfen, sollen)",
           "url": "https://www.youtube.com/watch?v=aS5ZdypKsZE",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-28-Modalverben-möchten.pdf",
+          "shadowing_video": {
+            "title": "YourGermanTeacher — All German Modal Verbs Complete Guide",
+            "url": "https://www.youtube.com/watch?v=Zf97cqx9uRA"
+          },
+          "extra_video": {
+            "title": "YourGermanTeacher — Modalverb KÖNNEN Explained",
+            "url": "https://www.youtube.com/watch?v=rltGCzVa9U4"
+          },
           "subtopics": [
             "All 6 A1 modal verbs + the Lazy Twin conjugation rule (ich = er/sie/es, zero -t!)",
             "Satzklammer bracket: conjugated modal at Pos 2 + infinitive at VERY END",
@@ -479,6 +567,14 @@
           "title": "L30: Ordering in a Restaurant (Im Restaurant bestellen)",
           "url": "https://www.youtube.com/watch?v=jJiE4Rfcl9w",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-30-Im-Restaurant.pdf",
+          "shadowing_video": {
+            "title": "Easy German — Ordering in a Restaurant in Slow German",
+            "url": "https://www.youtube.com/watch?v=OFSHdj_2FQA"
+          },
+          "extra_video": {
+            "title": "Easy German — 22 Sentences for Ordering Food | Super Easy German (160)",
+            "url": "https://www.youtube.com/watch?v=nwssCpXoe-4"
+          },
           "subtopics": [
             "Asking for a table & menu: `Guten Tag, wir wollen einen Tisch für zwei Personen.` -> `Ich bringe die Speisekarte.`",
             "Ordering drinks/food: `Möchten Sie etwas trinken?` -> `Wir nehmen eine Cola und ein Bier.`",
@@ -492,6 +588,10 @@
           "title": "L31: Personal Pronouns in Accusative",
           "url": "https://www.youtube.com/watch?v=_pQICJjSB-c",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-31-Personalpronomen-im-Akkusativ.pdf",
+          "shadowing_video": {
+            "title": "YourGermanTeacher — Personal Pronouns in Akkusativ",
+            "url": "https://www.youtube.com/watch?v=GHRHSR-5thc"
+          },
           "subtopics": [
             "Full table: `ich->mich, du->dich, er->ihn, sie->sie, es->es, wir->uns, ihr->euch, sie/Sie->sie/Sie`",
             "Direct object verbs from L31: `anrufen`, `finden`, `besuchen`, `suchen` (`Ich finde ihn nett`, `Wir suchen euch`)"
@@ -508,8 +608,12 @@
       "name": "A1 · Module 6: Dative Case, Ordinal Dates, Separable Verbs & Directions",
       "goal": "Handle indirect objects (Dative articles, possessives & pronouns), ordinal dates, time questions, separable verbs, imperative commands, and directions.",
       "shadowing_video": {
-        "title": "DW Nicos Weg A1 — Ch. 10 Orientation",
-        "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
+        "title": "YourGermanTeacher — Was ist Dativ? German Dative Case Explained",
+        "url": "https://www.youtube.com/watch?v=G-dgLzu18EU"
+      },
+      "extra_video": {
+        "title": "Easy German — Asking for Directions in Slow German | Super Easy German 240",
+        "url": "https://www.youtube.com/watch?v=4ebH7pms42c"
       },
       "lessons": [
         {
@@ -517,6 +621,14 @@
           "title": "L32: Dative Articles — Indirect Object (Dativ-Artikel)",
           "url": "https://www.youtube.com/watch?v=ywhdo-UQjBM",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-32-Dativ.pdf",
+          "shadowing_video": {
+            "title": "YourGermanTeacher — Was ist Dativ? German Dative Case Explained",
+            "url": "https://www.youtube.com/watch?v=G-dgLzu18EU"
+          },
+          "extra_video": {
+            "title": "Easy German — 15 Simple Verbs That Take the Dative",
+            "url": "https://www.youtube.com/watch?v=YWn2kAjbhrA"
+          },
           "subtopics": [
             "Indirect object question `Wem?` (to/for whom): `der/das -> dem`, `die -> der`, `Plural -> den (+n on noun)`",
             "Indefinite/Negative: `einem / einer / einem`, `keinem / keiner / keinen`",
@@ -568,6 +680,10 @@
           "title": "L36: Personal Pronouns in Dative (mir, dir, ihm, ihr...)",
           "url": "https://www.youtube.com/watch?v=_EvcUxsmE6k",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-36-Personalpronomen-im-Dativ.pdf",
+          "shadowing_video": {
+            "title": "YourGermanTeacher — All 14 Dative Verbs for A1 Level",
+            "url": "https://www.youtube.com/watch?v=qW2-zdSlcxU"
+          },
           "subtopics": [
             "Full table: `ich->mir, du->dir, er->ihm, sie->ihr, es->ihm, wir->uns, ihr->euch, sie->ihnen, Sie->Ihnen`",
             "Indirect-object sentences from L36: `Was schenkst du ihr?`, `Bringst du ihm ein Bier?`, `Wir geben ihnen etwas zu essen`, `Können Sie uns einen Termin geben?`"
@@ -580,6 +696,14 @@
           "title": "L37: Separable Verbs (Trennbare Verben)",
           "url": "https://www.youtube.com/watch?v=le-mSvX_Ekk",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-37-Trennbare-Verben.pdf",
+          "shadowing_video": {
+            "title": "YourGermanTeacher — Separable Verbs Example Sentences",
+            "url": "https://www.youtube.com/watch?v=Tizr0WwCzFQ"
+          },
+          "extra_video": {
+            "title": "YourGermanTeacher — TOP 20 Trennbare Verben",
+            "url": "https://www.youtube.com/watch?v=8Qu7FCL5YEY"
+          },
           "subtopics": [
             "Stressed prefixes split off and move to the VERY END in main statements & questions",
             "Core L37 verbs: `fernsehen` (`Siehst du gern fern?`), `einladen` (`Er lädt mich ein`), `anfangen`, `mitkommen`, `aufstehen`"
@@ -616,6 +740,14 @@
           "title": "L40: Directions & Core A1 Prepositions (Akkusativ / Dativ / Wo vs Wohin)",
           "url": "https://www.youtube.com/watch?v=JsH6DAh0Pqw",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-40-Wegbeschreibung.pdf",
+          "shadowing_video": {
+            "title": "Easy German — Asking for Directions in Slow German | Super Easy German 240",
+            "url": "https://www.youtube.com/watch?v=4ebH7pms42c"
+          },
+          "extra_video": {
+            "title": "YourGermanTeacher — ALL German A1 Prepositions (AKK / DAT)",
+            "url": "https://www.youtube.com/watch?v=OlRQT4V72LM"
+          },
           "subtopics": [
             "Street directions: bis zur Kreuzung, nach links/rechts, an der Kirche vorbei, zum Bahnhof",
             "Always Dativ prepositions (aus, bei, mit, nach, seit, von, zu) + zum/zur/beim",
@@ -633,8 +765,12 @@
       "name": "A1 · Module 7: Past Tense (war/hatte & Perfekt), Health, Weather & Everyday Life",
       "goal": "Talk naturally about past events (war/hatte and Perfekt with haben/sein + Partizip II), non-separable verbs, illness & advice, supermarket sections, weather, and making plans.",
       "shadowing_video": {
-        "title": "DW Nicos Weg A1 — Ch. 8 Appointments & Ch. 17 At the Doctor",
-        "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
+        "title": "YourGermanTeacher — German Perfect Tense (Perfekt)",
+        "url": "https://www.youtube.com/watch?v=cWFjOK9sfBw"
+      },
+      "extra_video": {
+        "title": "Easy German — Supermarket in Slow German (for Beginners)",
+        "url": "https://www.youtube.com/watch?v=D91icSuPYQ4"
       },
       "lessons": [
         {
@@ -642,6 +778,10 @@
           "title": "L41: Simple Past 'war' & 'hatte' (Präteritum von sein/haben)",
           "url": "https://www.youtube.com/watch?v=nmyEEsPEv-k",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-41-war-oder-hatte.pdf",
+          "shadowing_video": {
+            "title": "YourGermanTeacher — HABEN & SEIN in Präteritum (Simple Past)",
+            "url": "https://www.youtube.com/watch?v=g0Zo17VXDAA"
+          },
           "subtopics": [
             "3 core German tenses overview: Vergangenheit (past), Gegenwart (present), Zukunft (future)",
             "`sein` past (`ich/er war, du warst, wir waren, ihr wart, sie waren`) + `haben` past (`ich/er hatte, du hattest, wir hatten...`)"
@@ -679,6 +819,10 @@
           "title": "L44: Perfekt Part 1 — Past Sentence Structure",
           "url": "https://www.youtube.com/watch?v=qX4aVgbD6YY",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-44-Perfekt-Part-1.pdf",
+          "shadowing_video": {
+            "title": "YourGermanTeacher — German Perfect Tense (Das Perfekt mit haben)",
+            "url": "https://www.youtube.com/watch?v=cWFjOK9sfBw"
+          },
           "subtopics": [
             "Two-part bracket: conjugated helping verb `haben` or `sein` at Position 2 + `Partizip II` at the VERY END",
             "Examples: `Ich bin gestern zu Oma gefahren.`, `Haben Sie etwas getrunken?`, `Wann hast du zu Mittag gegessen?`"
@@ -691,6 +835,10 @@
           "title": "L45: Perfekt Part 2 — Choosing 'haben' vs. 'sein'",
           "url": "https://www.youtube.com/watch?v=4XXtiNfuwhY",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-45-Perfekt-Part-2.pdf",
+          "shadowing_video": {
+            "title": "YourGermanTeacher — Perfekt: SEIN or HABEN? Explained!",
+            "url": "https://www.youtube.com/watch?v=5vG9ofF0EHk"
+          },
           "subtopics": [
             "`sein` for movement A -> B (`fahren, gehen, kommen, fliegen, reisen`) & state change (`aufstehen -> bist aufgestanden`)",
             "`haben` for all transitive/direct-object & static actions (`kaufen, essen, machen, kochen, bekommen, anrufen`)"
@@ -703,6 +851,10 @@
           "title": "L46: Perfekt Part 3 — Forming Partizip II",
           "url": "https://www.youtube.com/watch?v=PqboPq6pSUU",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-46-Perfekt-Part-3.pdf",
+          "shadowing_video": {
+            "title": "YourGermanTeacher — Trick for German Past Participle (Partizip II)",
+            "url": "https://www.youtube.com/watch?v=4O_zOuFjWTk"
+          },
           "subtopics": [
             "Regular `ge-...-t` (`gespielt`), Irregular `ge-...-en` (`gefahren, gekommen, gegangen, geholfen`), state-change `geworden`",
             "Separable `prefix + ge + stem` (`zugemacht`), Inseparable NO ge- (`bekommen, verstanden`), `-iert` NO ge- (`studiert`)"
@@ -715,6 +867,10 @@
           "title": "L47: Vacation Stories in Perfekt (Was hast du im Urlaub gemacht?)",
           "url": "https://www.youtube.com/watch?v=CUjRSS7R8Yc",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-47-Was-hast-du-im-Urlaub-gemacht.pdf",
+          "shadowing_video": {
+            "title": "Easy German — Our Vacation in Slow German (Dialogues for Beginners)",
+            "url": "https://www.youtube.com/watch?v=ZqCevnsyMAQ"
+          },
           "subtopics": [
             "Converting present-tense travel & holiday stories into fluent spoken Perfekt",
             "L47 patterns: `nach Paris gefahren`, `Fußball gespielt`, `Verwandte besucht`, `viel eingekauft`, `einen Skikurs gemacht`"
@@ -727,6 +883,14 @@
           "title": "L48: In the Supermarket (Im Supermarkt)",
           "url": "https://www.youtube.com/watch?v=B_muZm2XT8M",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-48-Im-Supermarkt.pdf",
+          "shadowing_video": {
+            "title": "Easy German — Supermarket in Slow German (for Beginners)",
+            "url": "https://www.youtube.com/watch?v=D91icSuPYQ4"
+          },
+          "extra_video": {
+            "title": "Easy German — Going to the Supermarket | Super Easy German 231",
+            "url": "https://www.youtube.com/watch?v=X09NKF5Suq0"
+          },
           "subtopics": [
             "Sections & foods from L48: `die Trauben -> beim Obst`, `das Brot -> bei den Backwaren`, `das Joghurt -> bei Milch und Milchprodukten`",
             "`der Lippenstift -> bei der Drogerie`, `das Waschpulver -> beim Waschmittel`, `die Chips -> beim Knabberzeug`",
@@ -740,6 +904,10 @@
           "title": "L49: How's the Weather? (Wie ist das Wetter?)",
           "url": "https://www.youtube.com/watch?v=5pIb0epkyAk",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-49-Wie-ist-das-Wetter.pdf",
+          "shadowing_video": {
+            "title": "Easy German — Talking About the Weather in German (Beginners)",
+            "url": "https://www.youtube.com/watch?v=RvcmpwHG1eQ"
+          },
           "subtopics": [
             "Weather descriptions from L49: `Es ist sonnig`, `Es ist wolkig`, `Es regnet`, `Es gibt Schnee`, `Es gibt Gewitter`",
             "Quick small talk + seasons & temperature (`Es ist warm/kalt`, `Mir ist kalt`)"
@@ -769,8 +937,12 @@
       "name": "A1 · Module 8: Invitations, Likes, welch-/dies-, Shopping, Taxi & Phone",
       "goal": "Write informal invitation emails (Goethe Schreiben Teil 2), express opinions, decline welch-/dies-, buy clothes, take taxis, use time adverbs, and handle phone calls.",
       "shadowing_video": {
-        "title": "DW Nicos Weg A1 — Ch. 13 Shopping & Ch. 15 Clothes",
-        "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
+        "title": "Easy German — Shopping Clothes in Slow German | Super Easy German 278",
+        "url": "https://www.youtube.com/watch?v=cQo-mL7vPR4"
+      },
+      "extra_video": {
+        "title": "Easy German — Making a Phone Call in German | Super Easy German (107)",
+        "url": "https://www.youtube.com/watch?v=mRgJCvcAFQU"
       },
       "lessons": [
         {
@@ -778,6 +950,10 @@
           "title": "L51: Informal Letter — Invitation (Goethe Schreiben Teil 2)",
           "url": "https://www.youtube.com/watch?v=5alTxRuLvdM",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-51-Einladung.pdf",
+          "shadowing_video": {
+            "title": "YourGermanTeacher — Goethe Zertifikat A1 SCHREIBEN (Written Exam)",
+            "url": "https://www.youtube.com/watch?v=ozAUc8rF450"
+          },
           "subtopics": [
             "Structure: `Liebe/Lieber ...` (salutation) + why you invite (`am Samstag habe ich Geburtstag`) + time (`um 19 Uhr`)",
             "Request & wish (`Kannst du einen Kuchen mitbringen?`, `Hoffentlich hast du Zeit`) + closing (`Viele Grüße`)"
@@ -826,6 +1002,14 @@
           "title": "L55: Buying Clothes (Im Kaufhaus)",
           "url": "https://www.youtube.com/watch?v=trzgP5-zy84",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/08/A1-Lesson-55-Im-Kaufhaus.pdf",
+          "shadowing_video": {
+            "title": "Easy German — Shopping Clothes in Slow German | Super Easy German 278",
+            "url": "https://www.youtube.com/watch?v=cQo-mL7vPR4"
+          },
+          "extra_video": {
+            "title": "Easy German — Clothing | Super Easy German (13)",
+            "url": "https://www.youtube.com/watch?v=HXbYSKRNjqE"
+          },
           "subtopics": [
             "Sales dialogue combining L52–L54: `Kann ich Ihnen helfen?`, `Wie finden Sie dieses hier?`, `Das gefällt mir.`",
             "Sizes & fitting room: `Welche Größe haben Sie denn?` -> `Ich habe Größe 40.`, `Möchten Sie dieses anprobieren?`"
@@ -863,6 +1047,14 @@
           "title": "L58: Telephone Conversations (am Telefon sprechen)",
           "url": "https://www.youtube.com/watch?v=YhURm1cnQww",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/09/A1-Lesson-58-am-Telefon-sprechen.pdf",
+          "shadowing_video": {
+            "title": "Easy German — Making a Phone Call | Super Easy German (107)",
+            "url": "https://www.youtube.com/watch?v=mRgJCvcAFQU"
+          },
+          "extra_video": {
+            "title": "Easy German — 20 Useful Sentences for Making Phone Calls",
+            "url": "https://www.youtube.com/watch?v=96wZCup1-Ws"
+          },
           "subtopics": [
             "Answering & connecting: `Anja Neumann am Apparat. Was kann ich für Sie tun?`, `Einen Moment, bitte. Ich verbinde Sie.`",
             "Leaving a message & rescheduling: `Möchten Sie eine Nachricht hinterlassen?`, `Ich werde es ausrichten`, `einen Termin vorschlagen`",
@@ -880,12 +1072,12 @@
       "name": "A1 · Module 9: Doctor, Formal Letters, Forms, Bureaucracy & A1 Final Check",
       "goal": "Handle doctor visits, Goethe Schreiben Teil 1 forms + formal hotel emails, post office, banking, apartment ads, DB train tickets, and complete the A1 final test.",
       "shadowing_video": {
-        "title": "Goethe-Zertifikat A1 Official Practice Materials",
-        "url": "https://www.goethe.de/de/spr/prf/tam/gzsd1/ubg.html"
+        "title": "YourGermanTeacher — Goethe Zertifikat A1 SPRECHEN (Oral Exam)",
+        "url": "https://www.youtube.com/watch?v=SwDaZZ_PKvU"
       },
       "extra_video": {
-        "title": "DW Nicos Weg A1 — Ch. 16 Housing & Ch. 17 Doctor",
-        "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
+        "title": "Easy German — At The Train Station in Slow German",
+        "url": "https://www.youtube.com/watch?v=StmjIvwtKlg"
       },
       "lessons": [
         {
@@ -893,6 +1085,10 @@
           "title": "L59: At the Doctor's (Beim Arzt)",
           "url": "https://www.youtube.com/watch?v=JybuldB6q5M",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/09/A1-Lesson-59-Beim-Arzt.pdf",
+          "shadowing_video": {
+            "title": "Easy German — Making a Doctor's Appointment | Super Easy German (53)",
+            "url": "https://www.youtube.com/watch?v=Zc22StJ86Bc"
+          },
           "subtopics": [
             "Doctor questions: `Was fehlt Ihnen denn?`, `Seit wann haben Sie Fieber?` -> `Seit gestern.`",
             "Exam & prescription: `Temperatur messen`, `Ich verschreibe Ihnen Medikamente.`, `dreimal am Tag nehmen`",
@@ -906,6 +1102,10 @@
           "title": "L60: Formal Letter — Hotel Reservation (Goethe Schreiben Teil 2)",
           "url": "https://www.youtube.com/watch?v=ATLnq06AfrA",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/09/A1-Lesson-60-Hotelreservierung.pdf",
+          "shadowing_video": {
+            "title": "YourGermanTeacher — Goethe Zertifikat A1 SCHREIBEN (Written Exam)",
+            "url": "https://www.youtube.com/watch?v=ozAUc8rF450"
+          },
           "subtopics": [
             "Formal opening/closing: `Sehr geehrte Damen und Herren,` ... `Mit freundlichen Grüßen`",
             "Booking request: `Ich hätte/möchte gern ein Doppelzimmer mit Frühstück. Ich bleibe drei Nächte.`",
@@ -919,6 +1119,10 @@
           "title": "L61: Filling in a Form (Goethe Schreiben Teil 1)",
           "url": "https://www.youtube.com/watch?v=ZdBp66rzA0o",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/09/A1-Lesson-61-Formular-ausfüllen.pdf",
+          "shadowing_video": {
+            "title": "YourGermanTeacher — Goethe Zertifikat A1 LESEN (Reading Exam)",
+            "url": "https://www.youtube.com/watch?v=W-FRm3NwpUY"
+          },
           "subtopics": [
             "Key form fields from L61: `🔵 der Vorname`, `🔵 der Nachname`, `🔴 die Staatsangehörigkeit`, `🔵 der Beruf`, `🟢 das Reiseziel`",
             "Exam task: transferring details from a short paragraph onto a form FOR someone else (e.g. Martha Müller, Italienisch, Kellnerin, Köln)"
@@ -956,6 +1160,14 @@
           "title": "L64: Looking for an Apartment (Wohnungssuche)",
           "url": "https://www.youtube.com/watch?v=JphfVvja3Bs",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/10/A1-Lesson-64-Wohnungssuche.pdf",
+          "shadowing_video": {
+            "title": "Easy German — Tour Through Our Apartment in Slow German | Super Easy German 243",
+            "url": "https://www.youtube.com/watch?v=jlZjNcgItlY"
+          },
+          "extra_video": {
+            "title": "Easy German — Apartment Viewing in Berlin (Real Life)",
+            "url": "https://www.youtube.com/watch?v=3KZnAVWL5IQ"
+          },
           "subtopics": [
             "Decoding real German apartment ads (`Hamburg/Altona, 3ZKB, AB, OG, 2Blk., 85m², Miete: 800,- mit NK, frei ab Okt`)",
             "Key abbreviations: `3ZKB` (3 Zimmer, Küche, Bad), `AB` (Altbau), `OG` (Obergeschoss), `Blk.` (Balkon), `NK` (Nebenkosten)",
@@ -969,6 +1181,14 @@
           "title": "L65: Buying a Train Ticket (Eine Fahrkarte kaufen)",
           "url": "https://www.youtube.com/watch?v=1_WSkHySOqs",
           "worksheet_url": "https://www.learngermanoriginal.com/wp-content/uploads/2018/10/A1-Lesson-65-eine-Fahrkarte-kaufen.pdf",
+          "shadowing_video": {
+            "title": "Easy German — At The Train Station in Slow German",
+            "url": "https://www.youtube.com/watch?v=StmjIvwtKlg"
+          },
+          "extra_video": {
+            "title": "Easy German — 43 Words for Traveling by Train | Super Easy German 224",
+            "url": "https://www.youtube.com/watch?v=8ZrbA_NplVc"
+          },
           "subtopics": [
             "DB timetable & ticket questions: `Wann fährt der Zug ab?`, `Wann ist die Ankunft?`, `Muss man umsteigen?`",
             "Platform & pricing: `Auf welchem Gleis kommt der Zug an?` (`Auf Gleis 5`), `Was kostet ein Ticket im Sparangebot?`"
@@ -981,9 +1201,17 @@
           "title": "L66: Test Your German | Level A1 Final Quiz",
           "url": "https://www.youtube.com/watch?v=-3TFXzLlJ38",
           "worksheet_url": null,
+          "shadowing_video": {
+            "title": "YourGermanTeacher — Goethe Zertifikat A1 HÖREN & Listening Strategy",
+            "url": "https://www.youtube.com/watch?v=GzwImFG8sJQ"
+          },
+          "extra_video": {
+            "title": "Post-A1 Full Movie Immersion: DW Nicos Weg A1 (Watch After A1!)",
+            "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789"
+          },
           "subtopics": [
             "Full A1 self-assessment covering greetings, numbers, cases (Nom/Akk/Dat), Perfekt, modals, and everyday scenarios",
-            "Bridge directly into DW Nicos Weg A1 + timed Goethe-Zertifikat A1 full mock exams"
+            "Post-A1 Reward: Watch the full DW Nicos Weg A1 movie cleanly after completing L01–L66 + timed Goethe-Zertifikat A1 mocks"
           ],
           "key_rule": "Complete this review video cleanly, then run `/test-me goethe-a1-full` to prove readiness for A2!",
           "practice_target": "Take the A1 Final Quiz + schedule Goethe A1 Mock #1."
