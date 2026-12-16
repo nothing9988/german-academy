@@ -258,16 +258,17 @@
           "id": "L01-Q18",
           "type": "dictation",
           "tag": "Guide Example (Bedtime Only)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Good night, sleep well!\"):",
+          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Good night! See you tomorrow!\"):",
           "audio": "",
-          "audioText": "Gute Nacht, schlaf gut!",
+          "audioText": "Gute Nacht! Bis morgen!",
           "hint": "",
           "answers": [
-            "Gute Nacht, schlaf gut!",
-            "Gute Nacht, schlaf gut"
+            "Gute Nacht! Bis morgen!",
+            "Gute Nacht! Bis morgen",
+            "Gute Nacht, bis morgen!"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 1 Guide: \"Gute Nacht, schlaf gut!\" = Good night, sleep well!"
+          "explanation": "From Lesson 1 Guide: \"Gute Nacht! Bis morgen!\" = Good night! See you tomorrow!"
         },
         {
           "id": "L01-Q19",
@@ -355,15 +356,15 @@
         {
           "id": "L02-Q3",
           "type": "fill_blank",
-          "tag": "Worksheet L02",
-          "prompt": "Say \"No idea!\":",
-          "sentence": "___ Ahnung!",
+          "tag": "Goethe Polite Don't-Know",
+          "prompt": "Say politely \"I unfortunately do NOT know that!\" (\"das ___ ich leider nicht.\"):",
+          "sentence": "Das ___ ich leider nicht.",
           "hint": "",
           "answers": [
-            "Keine"
+            "weiß"
           ],
           "ignoreCase": false,
-          "explanation": "\"Keine Ahnung!\" is super high-frequency everyday German."
+          "explanation": "\"Das weiß ich leider nicht.\" (= I unfortunately don't know that) uses 100% Goethe A1 Wortliste words!"
         },
         {
           "id": "L02-Q4",
@@ -390,7 +391,7 @@
           "audioText": "",
           "options": [
             "Entschuldigung, noch einmal, bitte!",
-            "Keine Ahnung, tschüss!",
+            "Nein, tschüss!",
             "Einen Tag, bitte!"
           ],
           "answer": 0,
@@ -484,7 +485,7 @@
           "id": "L02-Q12",
           "type": "mcq",
           "tag": "Goethe Exam Polite Don’t-Know",
-          "prompt": "During Goethe Sprechen, you don’t know the answer. Avoid slang \"Keine Ahnung!\" — what should you say?",
+          "prompt": "During Goethe Sprechen, you don’t know the answer. What polite sentence should you say?",
           "audio": "",
           "audioText": "",
           "options": [
@@ -543,17 +544,17 @@
         {
           "id": "L02-Q16",
           "type": "dictation",
-          "tag": "Guide Example (Street German)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"No idea! Sorry.\"):",
+          "tag": "Guide Example (Polite Rescue)",
+          "prompt": "Listen & type the complete German rescue sentence (\"I'm sorry, I didn't understand that.\"):",
           "audio": "",
-          "audioText": "Keine Ahnung! Tut mir leid.",
+          "audioText": "Tut mir leid, das habe ich nicht verstanden.",
           "hint": "",
           "answers": [
-            "Keine Ahnung! Tut mir leid.",
-            "Keine Ahnung! Tut mir leid"
+            "Tut mir leid, das habe ich nicht verstanden.",
+            "Tut mir leid, das habe ich nicht verstanden"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 2 Guide: \"Keine Ahnung! Tut mir leid.\" = No idea! Sorry."
+          "explanation": "From Lesson 2 Guide: \"Tut mir leid, das habe ich nicht verstanden.\" = I'm sorry, I didn't understand that."
         }
       ]
     },
@@ -1059,16 +1060,16 @@
           "id": "L04-Q15",
           "type": "dictation",
           "tag": "Guide Example (Price)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"The T-shirt costs 30 euros.\"):",
+          "prompt": "Listen & type the complete German sentence taught in this lesson (\"The jacket costs 30 euros.\"):",
           "audio": "",
-          "audioText": "Das T-Shirt kostet dreißig Euro.",
+          "audioText": "Die Jacke kostet dreißig Euro.",
           "hint": "",
           "answers": [
-            "Das T-Shirt kostet dreißig Euro.",
-            "Das T-Shirt kostet dreißig Euro"
+            "Die Jacke kostet dreißig Euro.",
+            "Die Jacke kostet dreißig Euro"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 4 Guide: \"Das T-Shirt kostet dreißig Euro.\" = The T-shirt costs 30 euros."
+          "explanation": "From Lesson 4 Guide: \"Die Jacke kostet dreißig Euro.\" = The jacket costs 30 euros."
         },
         {
           "id": "L04-Q16",
@@ -1143,45 +1144,45 @@
           "id": "L05-Q3",
           "type": "dictation",
           "tag": "Audio Spelling",
-          "prompt": "Buchstabieren Dictation: Listen and type the spelled German word (Capitalize noun!):",
+          "prompt": "Buchstabieren Dictation: Listen and type the spelled Goethe A1 noun (Capitalize noun!):",
           "audio": "",
-          "audioText": "Vau, Oh, Geh, Eh, Ell.",
-          "speakText": "Vogel",
-          "hint": "Starts with V (\"fau\") = F sound! (V – O – G – E – L)",
+          "audioText": "Vau, Ah, Teh, Eh, Err.",
+          "speakText": "Vater",
+          "hint": "Starts with V (\"fau\") = F sound! (V – A – T – E – R)",
           "answers": [
-            "Vogel"
+            "Vater"
           ],
           "ignoreCase": false,
           "ignorePunctuation": true,
-          "explanation": "\"Vogel\" (bird) — V sounds like English F in native German words!"
+          "explanation": "\"Vater\" (father) — V sounds like English F in native German words!"
         },
         {
           "id": "L05-Q4",
           "type": "dictation",
           "tag": "Audio Spelling",
-          "prompt": "Listen and type the animal word starting with Z (\"tsett\" = ts sound):",
+          "prompt": "Listen and type the Goethe A1 transport word starting with Z (\"tsett\" = ts sound):",
           "audio": "",
-          "audioText": "Zebra",
-          "hint": "Starts with Z!",
+          "audioText": "Zug",
+          "hint": "3 letters, starts with Z!",
           "answers": [
-            "Zebra"
+            "Zug"
           ],
           "ignoreCase": false,
           "ignorePunctuation": true,
-          "explanation": "\"Zebra\" — German Z always sounds like TS (\"Tsebra\")."
+          "explanation": "\"Zug\" (train) — German Z always sounds like TS (\"Tsook\")."
         },
         {
           "id": "L05-Q5",
           "type": "fill_blank",
-          "tag": "Worksheet L05",
-          "prompt": "Complete the Worksheet L05 food noun starting with J (\"yot\"):",
-          "sentence": "___oghurt",
+          "tag": "Goethe A1 J-Sound",
+          "prompt": "Complete the Goethe A1 clothing noun starting with J (\"yot\" = Y sound, die ___):",
+          "sentence": "___acke",
           "hint": "1 letter",
           "answers": [
             "J"
           ],
           "ignoreCase": false,
-          "explanation": "German J = English Y sound (\"Joghurt\")."
+          "explanation": "German J = English Y sound (\"die Jacke\" = jacket)."
         },
         {
           "id": "L05-Q6",
@@ -1376,31 +1377,31 @@
           "id": "L05-Q19",
           "type": "dictation",
           "tag": "Guide Example (Sound Trap)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Vogel (bird) is written with V.\"):",
+          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Vater (father) is written with V.\"):",
           "audio": "",
-          "audioText": "Vogel schreibt man mit V.",
+          "audioText": "Vater schreibt man mit V.",
           "hint": "",
           "answers": [
-            "Vogel schreibt man mit V.",
-            "Vogel schreibt man mit V"
+            "Vater schreibt man mit V.",
+            "Vater schreibt man mit V"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 5 Guide: \"Vogel schreibt man mit V.\" = Vogel (bird) is written with V."
+          "explanation": "From Lesson 5 Guide: \"Vater schreibt man mit V.\" = Vater (father) is written with V."
         },
         {
           "id": "L05-Q20",
           "type": "dictation",
           "tag": "Guide Example (ß Rule)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"My name is Paul and I live on Mozartstraße.\"):",
+          "prompt": "Listen & type the complete German sentence taught in this lesson (\"My name is Paul and I live on Bahnhofstraße.\"):",
           "audio": "",
-          "audioText": "Ich heiße Paul und wohne in der Mozartstraße.",
+          "audioText": "Ich heiße Paul und wohne in der Bahnhofstraße.",
           "hint": "",
           "answers": [
-            "Ich heiße Paul und wohne in der Mozartstraße.",
-            "Ich heiße Paul und wohne in der Mozartstraße"
+            "Ich heiße Paul und wohne in der Bahnhofstraße.",
+            "Ich heiße Paul und wohne in der Bahnhofstraße"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 5 Guide: \"Ich heiße Paul und wohne in der Mozartstraße.\" = My name is Paul and I live on Mozartstraße."
+          "explanation": "From Lesson 5 Guide: \"Ich heiße Paul und wohne in der Bahnhofstraße.\""
         }
       ]
     },
@@ -1542,8 +1543,8 @@
           "id": "L06-Q10",
           "type": "fill_blank",
           "tag": "Street Self-Intro",
-          "prompt": "Complete the casual party intro (\"Hi, I am Kishan!\"):",
-          "sentence": "Hi, ich ___ Kishan!",
+          "prompt": "Complete the casual party intro (\"Hi, I am Lukas!\"):",
+          "sentence": "Hi, ich ___ Lukas!",
           "hint": "",
           "answers": [
             "bin"
@@ -1559,12 +1560,12 @@
           "audio": "",
           "audioText": "",
           "options": [
-            "Professions (\"Ich bin Student / Ingenieur\") & Countries (\"aus Österreich\")",
+            "Professions (\"Ich bin Student / Lehrer\") & Countries (\"aus Österreich\")",
             "Everyday furniture (\"Ich bin Tisch\")",
             "Age (\"Ich habe 25 Jahre\")"
           ],
           "answer": 0,
-          "explanation": "In German, say \"Ich bin Student/Ingenieur\" (no \"ein\") and \"aus Österreich\" (no \"das\")."
+          "explanation": "In German, say \"Ich bin Student/Lehrer\" (no \"ein\") and \"aus Österreich\" (no \"das\")."
         },
         {
           "id": "L06-Q12",
@@ -1584,17 +1585,17 @@
         {
           "id": "L06-Q13",
           "type": "dictation",
-          "tag": "Guide Example (Bonus Polish)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"I speak a little German and fluent English.\"):",
+          "tag": "Guide Example (Languages)",
+          "prompt": "Listen & type the complete German sentence taught in this lesson (\"I speak a little German and very good English.\"):",
           "audio": "",
-          "audioText": "Ich spreche ein bisschen Deutsch und fließend Englisch.",
+          "audioText": "Ich spreche ein bisschen Deutsch und sehr gut Englisch.",
           "hint": "",
           "answers": [
-            "Ich spreche ein bisschen Deutsch und fließend Englisch.",
-            "Ich spreche ein bisschen Deutsch und fließend Englisch"
+            "Ich spreche ein bisschen Deutsch und sehr gut Englisch.",
+            "Ich spreche ein bisschen Deutsch und sehr gut Englisch"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 6 Guide: \"Ich spreche ein bisschen Deutsch und fließend Englisch.\" = I speak a little German and fluent English."
+          "explanation": "From Lesson 6 Guide: \"Ich spreche ein bisschen Deutsch und sehr gut Englisch.\""
         }
       ]
     },
@@ -1622,16 +1623,16 @@
           "id": "L07-Q2",
           "type": "mcq",
           "tag": "Professions Rule",
-          "prompt": "How do you say \"I am a pilot\" in German (Worksheet L07)?",
+          "prompt": "How do you say \"I am a doctor\" in German?",
           "audio": "",
           "audioText": "",
           "options": [
-            "Ich bin Pilot.",
-            "Ich bin ein Pilot.",
-            "Ich habe Pilot."
+            "Ich bin Arzt.",
+            "Ich bin ein Arzt.",
+            "Ich habe Arzt."
           ],
           "answer": 0,
-          "explanation": "Professions with \"sein\" normally drop the article (\"Ich bin Pilot / Studentin / Lehrer\")."
+          "explanation": "Professions with \"sein\" normally drop the article (\"Ich bin Arzt / Studentin / Lehrer\")."
         },
         {
           "id": "L07-Q3",
@@ -1707,14 +1708,14 @@
           "id": "L07-Q8",
           "type": "fill_blank",
           "tag": "DU Question 4",
-          "prompt": "Ask a friend informally \"What do you do for work?\":",
-          "sentence": "Was ___ du beruflich?",
+          "prompt": "Ask a friend informally \"What is your job?\" (\"Was bist du ___ Beruf?\"):",
+          "sentence": "Was bist du ___ Beruf?",
           "hint": "",
           "answers": [
-            "machst"
+            "von"
           ],
           "ignoreCase": false,
-          "explanation": "\"Was machst du beruflich?\" = What do you do for work?"
+          "explanation": "\"Was bist du von Beruf?\" = What is your occupation?"
         },
         {
           "id": "L07-Q9",
@@ -1759,14 +1760,14 @@
           "id": "L07-Q12",
           "type": "fill_blank",
           "tag": "SIE Question 4",
-          "prompt": "Ask a new colleague politely \"What is your profession?\":",
-          "sentence": "Was ___ Sie beruflich?",
+          "prompt": "Ask a new colleague politely \"What is your profession?\" (\"Was sind Sie ___ Beruf?\"):",
+          "sentence": "Was sind Sie ___ Beruf?",
           "hint": "",
           "answers": [
-            "machen"
+            "von"
           ],
           "ignoreCase": false,
-          "explanation": "\"Was machen Sie beruflich?\" = What is your occupation?"
+          "explanation": "\"Was sind Sie von Beruf?\" = What is your occupation? (Formal Sie)"
         },
         {
           "id": "L07-Q13",
@@ -1815,7 +1816,7 @@
           "id": "L07-Q16",
           "type": "dictation",
           "tag": "Guide Example (Job Rule)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"What is your job? – I am a pilot. (No article!)\"):",
+          "prompt": "Listen & type the complete German question taught in this lesson (\"What is your job?\"):",
           "audio": "",
           "audioText": "Was bist du von Beruf?",
           "hint": "",
@@ -1824,7 +1825,7 @@
             "Was bist du von Beruf"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 7 Guide: \"Was bist du von Beruf?\" = What is your job? – I am a pilot. (No article!)"
+          "explanation": "From Lesson 7 Guide: \"Was bist du von Beruf?\" = What is your job?"
         }
       ]
     },
@@ -1901,7 +1902,7 @@
           "audioText": "",
           "options": [
             "Es geht, danke!",
-            "Keine Ahnung!",
+            "Das geht nicht!",
             "Entschuldigung!"
           ],
           "answer": 0,
@@ -2419,14 +2420,14 @@
           "id": "L11-Q1",
           "type": "fill_blank",
           "tag": "Worksheet L11",
-          "prompt": "Replace Martina with a pronoun (\"This is Martina. She is a student.\"):",
-          "sentence": "Das ist Martina. ___ ist Studentin.",
+          "prompt": "Replace Anna with a pronoun (\"This is Anna. She is a student.\"):",
+          "sentence": "Das ist Anna. ___ ist Studentin.",
           "hint": "",
           "answers": [
             "Sie"
           ],
           "ignoreCase": false,
-          "explanation": "Martina -> \"Sie\" (starts the sentence capitalized too)."
+          "explanation": "Anna -> \"Sie\" (starts the sentence capitalized too)."
         },
         {
           "id": "L11-Q2",
@@ -2618,8 +2619,8 @@
           "id": "L12-Q2",
           "type": "fill_blank",
           "tag": "Worksheet L12",
-          "prompt": "Conjugate \"sein\" = to be (\"Stefanie is a teacher.\"):",
-          "sentence": "Stefanie ___ Lehrerin.",
+          "prompt": "Conjugate \"sein\" = to be (\"Anna is a teacher.\"):",
+          "sentence": "Anna ___ Lehrerin.",
           "hint": "",
           "answers": [
             "ist"
@@ -2631,8 +2632,8 @@
           "id": "L12-Q3",
           "type": "fill_blank",
           "tag": "Worksheet L12",
-          "prompt": "Conjugate \"sein\" = to be, Formal (\"Are you Mr. Schuhmacher?\"):",
-          "sentence": "___ Sie Herr Schuhmacher?",
+          "prompt": "Conjugate \"sein\" = to be, Formal (\"Are you Mr. Müller?\"):",
+          "sentence": "___ Sie Herr Müller?",
           "hint": "",
           "answers": [
             "Sind"
@@ -2670,8 +2671,8 @@
           "id": "L12-Q6",
           "type": "fill_blank",
           "tag": "SEIN: du",
-          "prompt": "Conjugate sein (= to be) with du (\"You are very nice.\"):",
-          "sentence": "Du ___ sehr nett.",
+          "prompt": "Conjugate sein (= to be) with du (\"You are very happy.\"):",
+          "sentence": "Du ___ sehr glücklich.",
           "hint": "",
           "answers": [
             "bist"
@@ -2736,7 +2737,7 @@
           "type": "fill_blank",
           "tag": "HABEN: Sie (Formal)",
           "prompt": "Conjugate haben with formal Sie (\"Do you have a pen?\"):",
-          "sentence": "___ Sie einen Kuli?",
+          "sentence": "___ Sie einen Kugelschreiber?",
           "hint": "",
           "answers": [
             "Haben"
@@ -2748,18 +2749,16 @@
           "id": "L12-Q12",
           "type": "dictation",
           "tag": "Street Haben Contraction",
-          "prompt": "Listen and type the spoken everyday phrase (\"I have no time!\" — with full written \"-e\" or street \"hab\"):",
+          "prompt": "Listen and type the everyday phrase (\"I have no time!\"):",
           "audio": "",
           "audioText": "Ich habe keine Zeit!",
           "hint": "",
           "answers": [
             "Ich habe keine Zeit!",
-            "Ich habe keine Zeit",
-            "Ich hab keine Zeit!",
-            "Ich hab keine Zeit"
+            "Ich habe keine Zeit"
           ],
           "ignoreCase": false,
-          "explanation": "\"Ich habe keine Zeit!\" (Casual speech contracts habe -> hab)."
+          "explanation": "\"Ich habe keine Zeit!\" = I have no time!"
         },
         {
           "id": "L12-Q13",
@@ -2957,16 +2956,16 @@
           "id": "L13-Q13",
           "type": "dictation",
           "tag": "Guide Example (Regular)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"She studies medicine and likes playing tennis. (Both regular!)\"):",
+          "prompt": "Listen & type the complete German sentence taught in this lesson (\"She studies in Mainz and likes playing football.\"):",
           "audio": "",
-          "audioText": "Sie studiert Medizin und spielt gern Tennis.",
+          "audioText": "Sie studiert in Mainz und spielt gern Fußball.",
           "hint": "",
           "answers": [
-            "Sie studiert Medizin und spielt gern Tennis.",
-            "Sie studiert Medizin und spielt gern Tennis"
+            "Sie studiert in Mainz und spielt gern Fußball.",
+            "Sie studiert in Mainz und spielt gern Fußball"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 13 Guide: \"Sie studiert Medizin und spielt gern Tennis.\" = She studies medicine and likes playing tennis. (Both regular!)"
+          "explanation": "From Lesson 13 Guide: \"Sie studiert in Mainz und spielt gern Fußball.\""
         },
         {
           "id": "L13-Q14",
@@ -3295,8 +3294,8 @@
           "id": "L15-Q9",
           "type": "fill_blank",
           "tag": "Family a->ä: tragen (du)",
-          "prompt": "Conjugate \"tragen\" (= to wear/carry, a->ä) with du (\"You wear a coat.\"):",
-          "sentence": "Du ___ einen Mantel.",
+          "prompt": "Conjugate \"tragen\" (= to wear/carry, a->ä) with du (\"You wear a jacket.\"):",
+          "sentence": "Du ___ eine Jacke.",
           "hint": "",
           "answers": [
             "trägst"
@@ -3334,8 +3333,8 @@
           "id": "L15-Q12",
           "type": "fill_blank",
           "tag": "ihr Revert-to-Normal Trap 2!",
-          "prompt": "TRAP: Conjugate \"essen\" with ihr (\"Are you all eating pizza?\"):",
-          "sentence": "___ ihr Pizza?",
+          "prompt": "TRAP: Conjugate \"essen\" with ihr (\"Are you all eating cake?\"):",
+          "sentence": "___ ihr Kuchen?",
           "hint": "",
           "answers": [
             "Esst"
@@ -3645,7 +3644,7 @@
         {
           "id": "L17-Q1",
           "type": "fill_blank",
-          "tag": "Worksheet L17",
+          "tag": "Goethe A1 Opposite",
           "prompt": "What is the opposite of \"schwer\" (heavy/difficult)?",
           "sentence": "schwer <-> ___",
           "hint": "",
@@ -3658,21 +3657,21 @@
         {
           "id": "L17-Q2",
           "type": "fill_blank",
-          "tag": "Worksheet L17",
-          "prompt": "What is the opposite of \"hell\" (bright)?",
-          "sentence": "hell <-> ___",
+          "tag": "Goethe A1 Opposite",
+          "prompt": "What is the opposite of \"geöffnet\" (open)?",
+          "sentence": "geöffnet <-> ___",
           "hint": "",
           "answers": [
-            "dunkel"
+            "geschlossen"
           ],
           "ignoreCase": true,
-          "explanation": "hell (bright) <-> dunkel (dark)."
+          "explanation": "geöffnet (open) <-> geschlossen (closed)."
         },
         {
           "id": "L17-Q3",
           "type": "fill_blank",
-          "tag": "Worksheet L17",
-          "prompt": "What is the opposite of \"langsam\" (= slow)? (Hint: \"fast\"):",
+          "tag": "Goethe A1 Opposite",
+          "prompt": "What is the opposite of \"langsam\" (slow)?",
           "sentence": "langsam <-> ___",
           "hint": "",
           "answers": [
@@ -3754,14 +3753,14 @@
           "id": "L17-Q9",
           "type": "fill_blank",
           "tag": "Antonym: alt <-> neu / jung",
-          "prompt": "Complete the opposite of \"old\" for a house/phone (\"new\"):",
+          "prompt": "Complete the opposite of \"old\" for a house/car (\"new\"):",
           "sentence": "alt <-> ___",
           "hint": "",
           "answers": [
             "neu"
           ],
           "ignoreCase": false,
-          "explanation": "alt <-> neu (things) or jung (people/animals)."
+          "explanation": "alt <-> neu (things) or jung (people)."
         },
         {
           "id": "L17-Q10",
@@ -3779,23 +3778,23 @@
         {
           "id": "L17-Q11",
           "type": "dictation",
-          "tag": "Guide Example (L17 Worksheet)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"The task isn’t hard, it’s quite easy.\"):",
+          "tag": "Goethe A1 Contrast",
+          "prompt": "Listen & type the complete German sentence (\"The test was not hard, the test was easy.\"):",
           "audio": "",
-          "audioText": "Die Aufgabe ist nicht schwer, sie ist ziemlich leicht.",
+          "audioText": "Der Test war nicht schwer, der Test war einfach.",
           "hint": "",
           "answers": [
-            "Die Aufgabe ist nicht schwer, sie ist ziemlich leicht.",
-            "Die Aufgabe ist nicht schwer, sie ist ziemlich leicht"
+            "Der Test war nicht schwer, der Test war einfach.",
+            "Der Test war nicht schwer, der Test war einfach"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 17 Guide: \"Die Aufgabe ist nicht schwer, sie ist ziemlich leicht.\" = The task isn’t hard, it’s quite easy."
+          "explanation": "From Lesson 17 Guide: \"Der Test war nicht schwer, der Test war einfach.\""
         },
         {
           "id": "L17-Q12",
           "type": "dictation",
           "tag": "Guide Example (Goethe Lesen)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"The room is bright, but unfortunately too expensive.\"):",
+          "prompt": "Listen & type the complete German sentence (\"The room is bright, but unfortunately too expensive.\"):",
           "audio": "",
           "audioText": "Das Zimmer ist hell, aber leider zu teuer.",
           "hint": "",
@@ -3804,39 +3803,38 @@
             "Das Zimmer ist hell, aber leider zu teuer"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 17 Guide: \"Das Zimmer ist hell, aber leider zu teuer.\" = The room is bright, but unfortunately too expensive."
+          "explanation": "From Lesson 17 Guide: \"Das Zimmer ist hell, aber leider zu teuer.\""
         },
         {
           "id": "L17-Q13",
           "type": "fill_blank",
-          "tag": "Video L17: glücklich <-> traurig",
-          "prompt": "Complete the opposite from Video L17 (\"happy <-> sad\"):",
-          "sentence": "Paul ist glücklich, aber Robert ist ___.",
-          "hint": "7 letters, lowercase",
+          "tag": "Goethe A1: laut <-> leise",
+          "prompt": "Complete the opposite (\"loud <-> quiet\"):",
+          "sentence": "Die Kinder sind laut, aber im Zimmer sind alle ___.",
+          "hint": "5 letters, starts with l-",
           "answers": [
-            "traurig"
+            "leise"
           ],
           "ignoreCase": true,
-          "explanation": "glücklich (happy) <-> traurig (sad)."
+          "explanation": "laut (loud) <-> leise (quiet)."
         },
         {
           "id": "L17-Q14",
           "type": "fill_blank",
-          "tag": "Video L17: warm <-> kühl",
-          "prompt": "Complete the Video L17 seasonal contrast (\"warm <-> cool\"):",
-          "sentence": "Im Sommer ist es warm, aber im Winter ist es ___.",
-          "hint": "uses ü",
+          "tag": "Goethe A1: Koffer <-> Tasche",
+          "prompt": "Complete the opposite (\"heavy <-> light\"):",
+          "sentence": "Mein Koffer ist schwer, aber meine Tasche ist ___.",
+          "hint": "6 letters",
           "answers": [
-            "kühl",
-            "kalt"
+            "leicht"
           ],
           "ignoreCase": true,
-          "explanation": "Video L17 specifically pairs warm <-> kühl (cool) and heiß <-> kalt (cold)."
+          "explanation": "schwer (heavy/hard) <-> leicht (light/easy)."
         },
         {
           "id": "L17-Q15",
           "type": "fill_blank",
-          "tag": "Video L17: Haare Plural Trap",
+          "tag": "Haare Plural Trap",
           "prompt": "Careful! \"Haare\" is plural in German. Complete (\"My hair is long\"):",
           "sentence": "Meine Haare ___ lang.",
           "hint": "verb \"sein\" plural",
@@ -3849,35 +3847,23 @@
         {
           "id": "L17-Q16",
           "type": "fill_blank",
-          "tag": "Video L17: arm <-> reich",
-          "prompt": "Complete the Video L17 opposite (\"poor <-> rich\"):",
-          "sentence": "Der Mann ist arm, aber die Frau ist ___.",
-          "hint": "starts with r-",
+          "tag": "Goethe A1: Hotel <-> Apartment",
+          "prompt": "Complete the opposite (\"expensive <-> affordable\"):",
+          "sentence": "Das Hotel ist teuer, aber das Apartment ist ___.",
+          "hint": "starts with g- or b-",
           "answers": [
-            "reich"
+            "günstig",
+            "billig"
           ],
           "ignoreCase": true,
-          "explanation": "arm (poor) <-> reich (rich)."
+          "explanation": "teuer (expensive) <-> günstig (affordable) / billig (cheap)."
         },
         {
           "id": "L17-Q17",
           "type": "fill_blank",
-          "tag": "Video L17: dick <-> dünn",
-          "prompt": "Complete the Video L17 opposite (\"fat/thick <-> thin\"):",
-          "sentence": "Philipp ist dick, aber Maria ist ___.",
-          "hint": "uses ü + double n",
-          "answers": [
-            "dünn"
-          ],
-          "ignoreCase": true,
-          "explanation": "dick (thick/fat) <-> dünn (thin)."
-        },
-        {
-          "id": "L17-Q18",
-          "type": "fill_blank",
-          "tag": "Video L17: alt <-> jung",
-          "prompt": "Complete the Video L17 opposite for PEOPLE (\"old <-> young\"):",
-          "sentence": "Meine Großmutter ist alt, aber meine Mutter ist ___.",
+          "tag": "Goethe A1: alt <-> jung",
+          "prompt": "Complete the opposite for PEOPLE (\"old <-> young\"):",
+          "sentence": "Meine Großmutter ist alt, aber mein Sohn ist ___.",
           "hint": "4 letters",
           "answers": [
             "jung"
@@ -3886,11 +3872,11 @@
           "explanation": "For people use jung (for objects use neu!)."
         },
         {
-          "id": "L17-Q19",
+          "id": "L17-Q18",
           "type": "fill_blank",
-          "tag": "Video L17: gut <-> schlecht",
-          "prompt": "Complete the Video L17 opposite (\"good <-> bad\"):",
-          "sentence": "Lachen ist gut, aber Stress ist ___.",
+          "tag": "Goethe A1: gut <-> schlecht",
+          "prompt": "Complete the opposite (\"good <-> bad\"):",
+          "sentence": "Das Essen ist gut, aber das Wetter ist ___.",
           "hint": "starts with schl-",
           "answers": [
             "schlecht"
@@ -3899,52 +3885,39 @@
           "explanation": "gut (good) <-> schlecht (bad)."
         },
         {
-          "id": "L17-Q20",
-          "type": "fill_blank",
-          "tag": "Video L17: doof <-> intelligent",
-          "prompt": "Complete the Video L17 sentence (\"dumb <-> intelligent\"):",
-          "sentence": "Ein Esel ist doof, aber ein Fuchs ist ___.",
-          "hint": "11 letters",
+          "id": "L17-Q19",
+          "type": "dictation",
+          "tag": "Goethe A1 Audio Drill",
+          "prompt": "Listen and type the full German contrast sentence for big vs small:",
+          "audio": "",
+          "audioText": "Das Haus ist groß, aber das Bad ist klein.",
+          "hint": "Watch ß in groß!",
           "answers": [
-            "intelligent"
+            "Das Haus ist groß, aber das Bad ist klein.",
+            "Das Haus ist groß, aber das Bad ist klein"
           ],
-          "ignoreCase": true,
-          "explanation": "doof (silly/dumb) <-> intelligent (intelligent)."
+          "ignoreCase": false,
+          "ignorePunctuation": true,
+          "explanation": "100% Goethe A1 contrast sentence: \"Das Haus ist groß, aber das Bad ist klein.\""
+        },
+        {
+          "id": "L17-Q20",
+          "type": "dictation",
+          "tag": "Goethe A1 Audio Drill",
+          "prompt": "Listen and type the full German contrast sentence for fast vs slow:",
+          "audio": "",
+          "audioText": "Der Zug ist schnell, aber das Fahrrad ist langsam.",
+          "hint": "Capitalize Zug and Fahrrad!",
+          "answers": [
+            "Der Zug ist schnell, aber das Fahrrad ist langsam.",
+            "Der Zug ist schnell, aber das Fahrrad ist langsam"
+          ],
+          "ignoreCase": false,
+          "ignorePunctuation": true,
+          "explanation": "100% Goethe A1 contrast sentence: \"Der Zug ist schnell, aber das Fahrrad ist langsam.\""
         },
         {
           "id": "L17-Q21",
-          "type": "dictation",
-          "tag": "Video L17 Listening",
-          "prompt": "Listen and type the full German contrast sentence for hot vs cold:",
-          "audio": "",
-          "audioText": "Kaffee trinkt man heiß, aber Limonade kalt.",
-          "hint": "Watch ß in heiß!",
-          "answers": [
-            "Kaffee trinkt man heiß, aber Limonade kalt.",
-            "Kaffee trinkt man heiß, aber Limonade kalt"
-          ],
-          "ignoreCase": false,
-          "ignorePunctuation": true,
-          "explanation": "Exact Video L17 sentence: \"Kaffee trinkt man heiß, aber Limonade kalt.\""
-        },
-        {
-          "id": "L17-Q22",
-          "type": "dictation",
-          "tag": "Video L17 Listening",
-          "prompt": "Listen and type the full German contrast sentence for big vs small:",
-          "audio": "",
-          "audioText": "Ein Elefant ist groß, aber eine Katze ist klein.",
-          "hint": "Watch ß in groß!",
-          "answers": [
-            "Ein Elefant ist groß, aber eine Katze ist klein.",
-            "Ein Elefant ist groß, aber eine Katze ist klein"
-          ],
-          "ignoreCase": false,
-          "ignorePunctuation": true,
-          "explanation": "Exact Video L17 sentence: \"Ein Elefant ist groß, aber eine Katze ist klein.\""
-        },
-        {
-          "id": "L17-Q23",
           "type": "mcq",
           "tag": "Goethe A1 Sign Antonym",
           "prompt": "On a museum door: \"Montags geschlossen.\" Which statement matches in Goethe Lesen?",
@@ -3960,7 +3933,7 @@
           "explanation": "geschlossen (closed) = nicht geöffnet!"
         },
         {
-          "id": "L17-Q24",
+          "id": "L17-Q22",
           "type": "fill_blank",
           "tag": "Goethe A1 Seat Phrase",
           "prompt": "You see an empty seat on the train. Ask: \"Is this seat still free?\"",
@@ -3971,38 +3944,6 @@
           ],
           "ignoreCase": true,
           "explanation": "frei (free/vacant) <-> besetzt (taken/occupied)."
-        },
-        {
-          "id": "L17-Q25",
-          "type": "mcq",
-          "tag": "Goethe A1 Essential Opposites",
-          "prompt": "Match ALL pairs accurately: which pair is WRONG?",
-          "audio": "",
-          "audioText": "",
-          "options": [
-            "sauber <-> schmutzig (clean <-> dirty)",
-            "laut <-> leise (loud <-> quiet)",
-            "hoch <-> niedrig (high <-> low)",
-            "einfach <-> wichtig (easy <-> important)"
-          ],
-          "answer": 3,
-          "explanation": "einfach (easy/simple) pairs with kompliziert / schwer; wichtig pairs with unwichtig!"
-        },
-        {
-          "id": "L17-Q26",
-          "type": "dictation",
-          "tag": "Video L17 Audio Drill",
-          "prompt": "Listen and type the Video L17 contrast sentence for bright vs dark:",
-          "audio": "",
-          "audioText": "Ein Espresso ist dunkel, aber eine Latte ist hell.",
-          "hint": "Capitalize Espresso and Latte!",
-          "answers": [
-            "Ein Espresso ist dunkel, aber eine Latte ist hell.",
-            "Ein Espresso ist dunkel, aber eine Latte ist hell"
-          ],
-          "ignoreCase": false,
-          "ignorePunctuation": true,
-          "explanation": "Exact Video L17 sentence: \"Ein Espresso ist dunkel, aber eine Latte ist hell.\""
         }
       ]
     },
@@ -4043,31 +3984,31 @@
           "id": "L18-Q3",
           "type": "mcq",
           "tag": "Profession Gender",
-          "prompt": "How do you say Petra is a female waiter (Worksheet L18)?",
+          "prompt": "How do you say Eva is a female teacher?",
           "audio": "",
           "audioText": "",
           "options": [
-            "Sie ist Kellnerin.",
-            "Sie ist Kellner.",
-            "Sie hat Kellnerin."
+            "Sie ist Lehrerin.",
+            "Sie ist Lehrer.",
+            "Sie hat Lehrerin."
           ],
           "answer": 0,
-          "explanation": "Add \"-in\" for female professions: der Kellner -> die Kellnerin (and drop the article after sein!)."
+          "explanation": "Add \"-in\" for female professions: der Lehrer -> die Lehrerin (and drop the article after sein!)."
         },
         {
           "id": "L18-Q4",
           "type": "word_order",
           "tag": "Build the 3rd-person sentence:",
-          "prompt": "Put the words in order (\"She lives in Breslau.\"):",
+          "prompt": "Put the words in order (\"She lives in Munich.\"):",
           "words": [
-            "Breslau.",
+            "München.",
             "in",
             "wohnt",
             "Sie"
           ],
           "answers": [
-            "Sie wohnt in Breslau",
-            "Sie wohnt in Breslau."
+            "Sie wohnt in München",
+            "Sie wohnt in München."
           ],
           "explanation": "Verb \"wohnt\" locks at Position 2."
         },
@@ -4090,14 +4031,14 @@
           "id": "L18-Q6",
           "type": "fill_blank",
           "tag": "3rd Person Profession (-in)",
-          "prompt": "Use female job suffix \"-in\" (\"She is a waitress by profession.\"):",
+          "prompt": "Use female job suffix \"-in\" (\"She is a teacher by profession.\"):",
           "sentence": "Sie ist ___ von Beruf.",
           "hint": "",
           "answers": [
-            "Kellnerin"
+            "Lehrerin"
           ],
           "ignoreCase": false,
-          "explanation": "der Kellner -> die Kellnerin (-in for female professions, drop article after sein!)."
+          "explanation": "der Lehrer -> die Lehrerin (-in for female professions, drop article after sein!)."
         },
         {
           "id": "L18-Q7",
@@ -4116,16 +4057,16 @@
           "id": "L18-Q8",
           "type": "dictation",
           "tag": "Guide Example (L18 Profile)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"This is Petra. She comes from Poland and works as a waitress.\"):",
+          "prompt": "Listen & type the complete German sentence (\"This is Eva. She comes from Poland and works as a teacher.\"):",
           "audio": "",
-          "audioText": "Das ist Petra. Sie kommt aus Polen und arbeitet als Kellnerin.",
+          "audioText": "Das ist Eva. Sie kommt aus Polen und arbeitet als Lehrerin.",
           "hint": "",
           "answers": [
-            "Das ist Petra. Sie kommt aus Polen und arbeitet als Kellnerin.",
-            "Das ist Petra. Sie kommt aus Polen und arbeitet als Kellnerin"
+            "Das ist Eva. Sie kommt aus Polen und arbeitet als Lehrerin.",
+            "Das ist Eva. Sie kommt aus Polen und arbeitet als Lehrerin"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 18 Guide: \"Das ist Petra. Sie kommt aus Polen und arbeitet als Kellnerin.\" = This is Petra. She comes from Poland and works as a waitress."
+          "explanation": "From Lesson 18 Guide: \"Das ist Eva. Sie kommt aus Polen und arbeitet als Lehrerin.\""
         },
         {
           "id": "L18-Q9",
@@ -4160,8 +4101,8 @@
           "id": "L18-Q11",
           "type": "fill_blank",
           "tag": "Video L18: Country with Article",
-          "prompt": "Switzerland takes \"die\" (\"aus der Schweiz\"). Complete Martina’s sentence:",
-          "sentence": "Martina kommt ___ Schweiz.",
+          "prompt": "Switzerland takes \"die\" (\"aus der Schweiz\"). Complete Anna’s sentence:",
+          "sentence": "Anna kommt ___ Schweiz.",
           "hint": "aus + Dative feminine",
           "answers": [
             "aus der"
@@ -4173,21 +4114,21 @@
           "id": "L18-Q12",
           "type": "fill_blank",
           "tag": "Female Job + Umlaut",
-          "prompt": "Convert \"der Koch\" (male chef) to female (\"cook / chef\"):",
+          "prompt": "Convert \"der Arzt\" (male doctor) to female (\"doctor\" with umlaut!):",
           "sentence": "Sie ist ___ von Beruf.",
-          "hint": "K -> ö + -in",
+          "hint": "A -> Ä + -in",
           "answers": [
-            "Köchin"
+            "Ärztin"
           ],
           "ignoreCase": false,
-          "explanation": "der Koch -> die Köchin (umlaut ö + -in, capitalized!)."
+          "explanation": "der Arzt -> die Ärztin (umlaut Ä + -in, capitalized!)."
         },
         {
           "id": "L18-Q13",
           "type": "fill_blank",
           "tag": "Plural 3rd Person",
-          "prompt": "Laura and Antonio live in Munich. Complete with plural verb ending:",
-          "sentence": "Laura und Antonio: Sie ___ in München.",
+          "prompt": "Laura and Lukas live in Munich. Complete with plural verb ending:",
+          "sentence": "Laura und Lukas: Sie ___ in München.",
           "hint": "wohnen conjugated for sie (Pl.)",
           "answers": [
             "wohnen"
@@ -4199,17 +4140,17 @@
           "id": "L18-Q14",
           "type": "dictation",
           "tag": "Video L18 Audio Drill",
-          "prompt": "Listen & type the 3rd-person sentence about Petra from Worksheet L18:",
+          "prompt": "Listen & type the 3rd-person sentence about Eva:",
           "audio": "",
-          "audioText": "Sie ist Kellnerin von Beruf.",
+          "audioText": "Sie ist Lehrerin von Beruf.",
           "hint": "4 words, period at end",
           "answers": [
-            "Sie ist Kellnerin von Beruf.",
-            "Sie ist Kellnerin von Beruf"
+            "Sie ist Lehrerin von Beruf.",
+            "Sie ist Lehrerin von Beruf"
           ],
           "ignoreCase": false,
           "ignorePunctuation": true,
-          "explanation": "Zero article before profession: \"Sie ist Kellnerin von Beruf.\""
+          "explanation": "Zero article before profession: \"Sie ist Lehrerin von Beruf.\""
         }
       ]
     },
@@ -4359,8 +4300,8 @@
           "id": "L19-Q10",
           "type": "fill_blank",
           "tag": "🔴 DIE Suffix: -ung / -heit / -keit",
-          "prompt": "Fill the exact feminine article for \"-keit\" noun (\"Possibility\"):",
-          "sentence": "___ Möglichkeit",
+          "prompt": "Fill the exact feminine article for \"-ung\" noun (\"Apartment\"):",
+          "sentence": "___ Wohnung",
           "hint": "",
           "answers": [
             "die"
@@ -4426,61 +4367,61 @@
           "id": "L19-Q15",
           "type": "dictation",
           "tag": "Guide Example (Calendar + Weather)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Monday is cold and the rain is annoying me.\"):",
+          "prompt": "Listen & type the complete German sentence taught in this lesson (\"The wind comes from the east.\"):",
           "audio": "",
-          "audioText": "Der Montag ist kalt und der Regen nervt mich.",
+          "audioText": "Der Wind kommt aus Osten.",
           "hint": "",
           "answers": [
-            "Der Montag ist kalt und der Regen nervt mich.",
-            "Der Montag ist kalt und der Regen nervt mich"
+            "Der Wind kommt aus Osten.",
+            "Der Wind kommt aus Osten"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 19 Guide: \"Der Montag ist kalt und der Regen nervt mich.\" = Monday is cold and the rain is annoying me."
+          "explanation": "From Lesson 19 Guide (Goethe A1 PDF): \"Der Wind kommt aus Osten.\""
         },
         {
           "id": "L19-Q16",
           "type": "dictation",
-          "tag": "Guide Example (Suffix -ig)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"The honey (-ig) and coffee are on the table.\"):",
+          "tag": "Guide Example (Drinks = der)",
+          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Wine and coffee are on the table.\"):",
           "audio": "",
-          "audioText": "Der Honig und der Kaffee stehen auf dem Tisch.",
+          "audioText": "Der Wein und der Kaffee stehen auf dem Tisch.",
           "hint": "",
           "answers": [
-            "Der Honig und der Kaffee stehen auf dem Tisch.",
-            "Der Honig und der Kaffee stehen auf dem Tisch"
+            "Der Wein und der Kaffee stehen auf dem Tisch.",
+            "Der Wein und der Kaffee stehen auf dem Tisch"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 19 Guide: \"Der Honig und der Kaffee stehen auf dem Tisch.\" = The honey (-ig) and coffee are on the table."
+          "explanation": "From Lesson 19 Guide: \"Der Wein und der Kaffee stehen auf dem Tisch.\""
         },
         {
           "id": "L19-Q17",
           "type": "dictation",
           "tag": "Guide Example (Suffix Cheat)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Notice ALL THREE end in -ung / -ung / -tät -> 100% DIE!\"):",
+          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Notice -ung/-ung/-tion -> 100% DIE!\"):",
           "audio": "",
-          "audioText": "Die Wohnung und die Rechnung liegen bei der Universität.",
+          "audioText": "Die Wohnung, die Rechnung und die Information liegen auf dem Tisch.",
           "hint": "",
           "answers": [
-            "Die Wohnung und die Rechnung liegen bei der Universität.",
-            "Die Wohnung und die Rechnung liegen bei der Universität"
+            "Die Wohnung, die Rechnung und die Information liegen auf dem Tisch.",
+            "Die Wohnung, die Rechnung und die Information liegen auf dem Tisch"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 19 Guide: \"Die Wohnung und die Rechnung liegen bei der Universität.\" = Notice ALL THREE end in -ung / -ung / -tät -> 100% DIE!"
+          "explanation": "From Lesson 19 Guide: \"Die Wohnung, die Rechnung und die Information liegen auf dem Tisch.\""
         },
         {
           "id": "L19-Q18",
           "type": "dictation",
           "tag": "Guide Example (Suffix -ei)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"The bakery (-ei -> ALWAYS die!) sells fresh bread.\"):",
+          "prompt": "Listen & type the complete German sentence taught in this lesson (\"The bakery sells bread and rolls.\"):",
           "audio": "",
-          "audioText": "Die Bäckerei verkauft frisches Brot.",
+          "audioText": "Die Bäckerei verkauft Brot und Brötchen.",
           "hint": "",
           "answers": [
-            "Die Bäckerei verkauft frisches Brot.",
-            "Die Bäckerei verkauft frisches Brot"
+            "Die Bäckerei verkauft Brot und Brötchen.",
+            "Die Bäckerei verkauft Brot und Brötchen"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 19 Guide: \"Die Bäckerei verkauft frisches Brot.\" = The bakery (-ei -> ALWAYS die!) sells fresh bread."
+          "explanation": "From Lesson 19 Guide: \"Die Bäckerei verkauft Brot und Brötchen.\""
         },
         {
           "id": "L19-Q19",
@@ -4501,16 +4442,16 @@
           "id": "L19-Q20",
           "type": "dictation",
           "tag": "Guide Example (Nominalized Verb)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"The food here is super! (Verb essen -> Noun das Essen)\"):",
+          "prompt": "Listen & type the complete German sentence taught in this lesson (\"The food here tastes wonderful!\"):",
           "audio": "",
-          "audioText": "Das Essen hier ist super!",
+          "audioText": "Das Essen hier schmeckt wunderbar!",
           "hint": "",
           "answers": [
-            "Das Essen hier ist super!",
-            "Das Essen hier ist super"
+            "Das Essen hier schmeckt wunderbar!",
+            "Das Essen hier schmeckt wunderbar"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 19 Guide: \"Das Essen hier ist super!\" = The food here is super! (Verb essen -> Noun das Essen)"
+          "explanation": "From Lesson 19 Guide: \"Das Essen hier schmeckt wunderbar!\""
         },
         {
           "id": "L19-Q21",
@@ -4669,16 +4610,16 @@
           "id": "L20-Q10",
           "type": "dictation",
           "tag": "Guide Example (L20 Worksheet)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"That is a man. The man is a pilot.\"):",
+          "prompt": "Listen & type the complete German sentence taught in this lesson (\"That is a man. The man is a teacher.\"):",
           "audio": "",
-          "audioText": "Das ist ein Mann. Der Mann ist Pilot.",
+          "audioText": "Das ist ein Mann. Der Mann ist Lehrer.",
           "hint": "",
           "answers": [
-            "Das ist ein Mann. Der Mann ist Pilot.",
-            "Das ist ein Mann. Der Mann ist Pilot"
+            "Das ist ein Mann. Der Mann ist Lehrer.",
+            "Das ist ein Mann. Der Mann ist Lehrer"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 20 Guide: \"Das ist ein Mann. Der Mann ist Pilot.\" = That is a man. The man is a pilot."
+          "explanation": "From Lesson 20 Guide: \"Das ist ein Mann. Der Mann ist Lehrer.\""
         },
         {
           "id": "L20-Q11",
@@ -4723,7 +4664,7 @@
           "type": "fill_blank",
           "tag": "Worksheet L21",
           "prompt": "Fill negative article (🟢 das Baby -> Hund):",
-          "sentence": "Das ist ___ Baby, sondern ein Hund.",
+          "sentence": "Das ist ___ Baby, das ist ein Hund.",
           "hint": "",
           "answers": [
             "kein"
@@ -4736,7 +4677,7 @@
           "type": "fill_blank",
           "tag": "Worksheet L21",
           "prompt": "Fill negative article (🔴 die Blume -> Buch):",
-          "sentence": "Das ist ___ Blume, sondern ein Buch.",
+          "sentence": "Das ist ___ Blume, das ist ein Buch.",
           "hint": "",
           "answers": [
             "keine"
@@ -4748,8 +4689,8 @@
           "id": "L21-Q3",
           "type": "fill_blank",
           "tag": "Worksheet L21",
-          "prompt": "Fill negative article (🔵 der Kuli -> Bleistift):",
-          "sentence": "Das ist ___ Kuli, sondern ein Bleistift.",
+          "prompt": "Fill negative article (🔵 der Kugelschreiber -> Bleistift):",
+          "sentence": "Das ist ___ Kugelschreiber, das ist ein Bleistift.",
           "hint": "",
           "answers": [
             "kein"
@@ -4888,16 +4829,16 @@
           "id": "L21-Q13",
           "type": "dictation",
           "tag": "Guide Example (Target Negation)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"We don’t live in Hamburg (cross out \"in Hamburg\" -> put \"nicht\" right before \"in\"!).\"):",
+          "prompt": "Listen & type the complete German sentence (\"We don’t live in Hamburg, we live in Cologne.\"):",
           "audio": "",
-          "audioText": "Wir wohnen nicht in Hamburg, wir wohnen in Bremen.",
+          "audioText": "Wir wohnen nicht in Hamburg, wir wohnen in Köln.",
           "hint": "",
           "answers": [
-            "Wir wohnen nicht in Hamburg, wir wohnen in Bremen.",
-            "Wir wohnen nicht in Hamburg, wir wohnen in Bremen"
+            "Wir wohnen nicht in Hamburg, wir wohnen in Köln.",
+            "Wir wohnen nicht in Hamburg, wir wohnen in Köln"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 21 Guide: \"Wir wohnen nicht in Hamburg, wir wohnen in Bremen.\" = We don’t live in Hamburg (cross out \"in Hamburg\" -> put \"nicht\" right before \"in\"!)."
+          "explanation": "From Lesson 21 Guide: \"Wir wohnen nicht in Hamburg, wir wohnen in Köln.\""
         },
         {
           "id": "L21-Q14",
@@ -5541,8 +5482,8 @@
           "id": "L25-Q7",
           "type": "fill_blank",
           "tag": "Plural-Only Trap: Eltern",
-          "prompt": "Watch verb agreement! \"Parents\" is ALWAYS plural (\"My parents are nice.\"):",
-          "sentence": "Meine Eltern ___ nett.",
+          "prompt": "Watch verb agreement! \"Parents\" is ALWAYS plural (\"My parents are happy.\"):",
+          "sentence": "Meine Eltern ___ glücklich.",
           "hint": "",
           "answers": [
             "sind"
@@ -5553,17 +5494,17 @@
         {
           "id": "L25-Q8",
           "type": "dictation",
-          "tag": "Only Child Phrase",
-          "prompt": "Listen and type how to say \"I am an only child\":",
+          "tag": "Siblings Phrase",
+          "prompt": "Listen and type how to say \"I have no siblings\":",
           "audio": "",
-          "audioText": "Ich bin Einzelkind.",
+          "audioText": "Ich habe keine Geschwister.",
           "hint": "",
           "answers": [
-            "Ich bin Einzelkind.",
-            "Ich bin Einzelkind"
+            "Ich habe keine Geschwister.",
+            "Ich habe keine Geschwister"
           ],
           "ignoreCase": false,
-          "explanation": "Useful Sprechen Teil 1 / 2 phrase!"
+          "explanation": "die Geschwister (Pl.) -> keine Geschwister!"
         },
         {
           "id": "L25-Q9",
@@ -5751,31 +5692,31 @@
           "id": "L26-Q9",
           "type": "dictation",
           "tag": "Guide Example (L26 Contrast)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Apfel = Masc -> einen! Fahrrad = Neut -> stays ein!\"):",
+          "prompt": "Listen & type the complete German sentence (\"Apfel = Masc -> einen! Fahrrad = Neut -> stays ein!\"):",
           "audio": "",
-          "audioText": "Romina isst einen Apfel, aber er hat ein Fahrrad.",
+          "audioText": "Anna isst einen Apfel, aber er hat ein Fahrrad.",
           "hint": "",
           "answers": [
-            "Romina isst einen Apfel, aber er hat ein Fahrrad.",
-            "Romina isst einen Apfel, aber er hat ein Fahrrad"
+            "Anna isst einen Apfel, aber er hat ein Fahrrad.",
+            "Anna isst einen Apfel, aber er hat ein Fahrrad"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 26 Guide: \"Romina isst einen Apfel, aber er hat ein Fahrrad.\" = Apfel = Masc -> einen! Fahrrad = Neut -> stays ein!"
+          "explanation": "From Lesson 26 Guide: \"Anna isst einen Apfel, aber er hat ein Fahrrad.\""
         },
         {
           "id": "L26-Q10",
           "type": "dictation",
           "tag": "Guide Example (L26 Worksheet)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"I find the teacher (der Lehrer) very nice.\"):",
+          "prompt": "Listen & type the complete German sentence (\"I find the teacher (der Lehrer) very good.\"):",
           "audio": "",
-          "audioText": "Ich finde den Lehrer sehr nett.",
+          "audioText": "Ich finde den Lehrer sehr gut.",
           "hint": "",
           "answers": [
-            "Ich finde den Lehrer sehr nett.",
-            "Ich finde den Lehrer sehr nett"
+            "Ich finde den Lehrer sehr gut.",
+            "Ich finde den Lehrer sehr gut"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 26 Guide: \"Ich finde den Lehrer sehr nett.\" = I find the teacher (der Lehrer) very nice."
+          "explanation": "From Lesson 26 Guide: \"Ich finde den Lehrer sehr gut.\""
         },
         {
           "id": "L26-Q11",
@@ -5811,16 +5752,16 @@
           "id": "L26-Q13",
           "type": "dictation",
           "tag": "Guide Example (Everyday)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"I drink coffee without sugar.\"):",
+          "prompt": "Listen & type the complete German sentence (\"I drink coffee without milk.\"):",
           "audio": "",
-          "audioText": "Ich trinke den Kaffee ohne Zucker.",
+          "audioText": "Ich trinke den Kaffee ohne Milch.",
           "hint": "",
           "answers": [
-            "Ich trinke den Kaffee ohne Zucker.",
-            "Ich trinke den Kaffee ohne Zucker"
+            "Ich trinke den Kaffee ohne Milch.",
+            "Ich trinke den Kaffee ohne Milch"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 26 Guide: \"Ich trinke den Kaffee ohne Zucker.\" = I drink coffee without sugar."
+          "explanation": "From Lesson 26 Guide: \"Ich trinke den Kaffee ohne Milch.\""
         }
       ]
     },
@@ -5936,16 +5877,16 @@
           "id": "L27-Q8",
           "type": "dictation",
           "tag": "Guide Example (L27 Worksheet)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Maria loves her husband (ihr+en) and looks for his hat (sein+en).\"):",
+          "prompt": "Listen & type the complete German sentence (\"Maria loves her husband (ihr+en) and looks for his suitcase (sein+en).\"):",
           "audio": "",
-          "audioText": "Maria liebt ihren Mann und sucht seinen Hut.",
+          "audioText": "Maria liebt ihren Mann und sucht seinen Koffer.",
           "hint": "",
           "answers": [
-            "Maria liebt ihren Mann und sucht seinen Hut.",
-            "Maria liebt ihren Mann und sucht seinen Hut"
+            "Maria liebt ihren Mann und sucht seinen Koffer.",
+            "Maria liebt ihren Mann und sucht seinen Koffer"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 27 Guide: \"Maria liebt ihren Mann und sucht seinen Hut.\" = Maria loves her husband (ihr+en) and looks for his hat (sein+en)."
+          "explanation": "From Lesson 27 Guide: \"Maria liebt ihren Mann und sucht seinen Koffer.\""
         },
         {
           "id": "L27-Q9",
@@ -6028,16 +5969,16 @@
           "id": "L28-Q4",
           "type": "word_order",
           "tag": "Satzklammer Builder",
-          "prompt": "Build a sentence with the infinitive at the END:",
+          "prompt": "Build a sentence with the infinitive at the END (\"We would like to eat a cake.\"):",
           "words": [
-            "eine Pizza",
+            "einen Kuchen",
             "essen.",
             "möchten",
             "Wir"
           ],
           "answers": [
-            "Wir möchten eine Pizza essen",
-            "Wir möchten eine Pizza essen."
+            "Wir möchten einen Kuchen essen",
+            "Wir möchten einen Kuchen essen."
           ],
           "explanation": "Pos 2: möchten ... End: essen!"
         },
@@ -6158,9 +6099,9 @@
           "audio": "",
           "audioText": "",
           "options": [
-            "Wir möchten heute Pizza essen.",
-            "Wir möchten heute Pizza zu essen.",
-            "Wir möchten essen heute Pizza."
+            "Wir möchten heute Kuchen essen.",
+            "Wir möchten heute Kuchen zu essen.",
+            "Wir möchten essen heute Kuchen."
           ],
           "answer": 0,
           "explanation": "NEVER put \"zu\" before the end infinitive after modal verbs!"
@@ -6169,16 +6110,16 @@
           "id": "L28-Q14",
           "type": "dictation",
           "tag": "Guide Example (L28 + Modal Bracket)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"He would like to buy bananas, but he must work first.\"):",
+          "prompt": "Listen & type the complete German sentence (\"He would like to buy bananas, but he must work today.\"):",
           "audio": "",
-          "audioText": "Er möchte Bananen kaufen, aber er muss zuerst arbeiten.",
+          "audioText": "Er möchte Bananen kaufen, aber er muss heute arbeiten.",
           "hint": "",
           "answers": [
-            "Er möchte Bananen kaufen, aber er muss zuerst arbeiten.",
-            "Er möchte Bananen kaufen, aber er muss zuerst arbeiten"
+            "Er möchte Bananen kaufen, aber er muss heute arbeiten.",
+            "Er möchte Bananen kaufen, aber er muss heute arbeiten"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 28 Guide: \"Er möchte Bananen kaufen, aber er muss zuerst arbeiten.\" = He would like to buy bananas, but he must work first."
+          "explanation": "From Lesson 28 Guide: \"Er möchte Bananen kaufen, aber er muss heute arbeiten.\""
         },
         {
           "id": "L28-Q15",
@@ -6470,17 +6411,18 @@
         {
           "id": "L30-Q7",
           "type": "dictation",
-          "tag": "Waiter Question: Cash Split",
-          "prompt": "Listen and type what the waiter asks before printing the bill (\"Together or separate?\"):",
+          "tag": "Bill Chunk: zusammen",
+          "prompt": "Listen and type what the server says for the total (\"That comes to 2.80 euros together.\"):",
           "audio": "",
-          "audioText": "Zusammen oder getrennt?",
+          "audioText": "Das macht zusammen 2 Euro 80.",
           "hint": "",
           "answers": [
-            "Zusammen oder getrennt?",
-            "Zusammen oder getrennt"
+            "Das macht zusammen 2 Euro 80.",
+            "Das macht zusammen 2 Euro 80",
+            "Das macht zusammen zwei Euro achtzig."
           ],
           "ignoreCase": false,
-          "explanation": "Very common in German restaurants!"
+          "explanation": "Verbatim Goethe A1 PDF phrase: \"Das macht zusammen 2 Euro 80.\""
         },
         {
           "id": "L30-Q8",
@@ -6586,7 +6528,7 @@
           "type": "fill_blank",
           "tag": "Worksheet L31",
           "prompt": "Replace \"Peter\":",
-          "sentence": "Das ist Peter. Ich finde ___ sehr nett.",
+          "sentence": "Das ist Peter. Ich finde ___ sehr gut.",
           "hint": "",
           "answers": [
             "ihn"
@@ -6599,7 +6541,7 @@
           "type": "fill_blank",
           "tag": "Worksheet L31",
           "prompt": "Replace \"unsere neue Lehrerin\":",
-          "sentence": "Das ist unsere Lehrerin. Wir finden ___ nett.",
+          "sentence": "Das ist unsere Lehrerin. Wir finden ___ gut.",
           "hint": "",
           "answers": [
             "sie"
@@ -6651,7 +6593,7 @@
           "type": "fill_blank",
           "tag": "Worksheet L31 #3",
           "prompt": "Replace \"die Lehrerin\" (f.) in Accusative:",
-          "sentence": "Das ist unsere Lehrerin. Wir finden ___ nett.",
+          "sentence": "Das ist unsere Lehrerin. Wir finden ___ gut.",
           "hint": "same as Nominative",
           "answers": [
             "sie"
@@ -6689,13 +6631,13 @@
           "id": "L31-Q10",
           "type": "dictation",
           "tag": "Worksheet L31 Audio",
-          "prompt": "Listen & type sentence #2 (\"I find him very nice\"):",
+          "prompt": "Listen & type (\"I think he is very good\"):",
           "audio": "",
-          "audioText": "Das ist Peter. Ich finde ihn sehr nett.",
+          "audioText": "Das ist Peter. Ich finde ihn sehr gut.",
           "hint": "Two short sentences",
           "answers": [
-            "Das ist Peter. Ich finde ihn sehr nett.",
-            "Das ist Peter. Ich finde ihn sehr nett"
+            "Das ist Peter. Ich finde ihn sehr gut.",
+            "Das ist Peter. Ich finde ihn sehr gut"
           ],
           "ignoreCase": false,
           "ignorePunctuation": true,
@@ -6714,7 +6656,7 @@
           "id": "L32-Q1",
           "type": "mcq",
           "tag": "Worksheet L32",
-          "prompt": "Der Kellner bringt ___ Gast (🔵 der Gast) einen Kaffee.",
+          "prompt": "Der Herr bringt ___ Gast (🔵 der Gast) einen Kaffee.",
           "audio": "",
           "audioText": "",
           "options": [
@@ -6774,7 +6716,7 @@
           "id": "L32-Q5",
           "type": "mcq",
           "tag": "Worksheet L32",
-          "prompt": "Die Mutter kauft ___ Tochter (🔴 die Tochter) ein Kleid.",
+          "prompt": "Die Mutter kauft ___ Tochter (🔴 die Tochter) eine Jacke.",
           "audio": "",
           "audioText": "",
           "options": [
@@ -6828,31 +6770,31 @@
           "id": "L32-Q9",
           "type": "dictation",
           "tag": "Guide Example (L32 Worksheet)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"der Gast -> dem Gast (to the guest).\"):",
+          "prompt": "Listen & type (\"der Gast -> dem Gast (to the guest).\"):",
           "audio": "",
-          "audioText": "Der Kellner bringt dem Gast einen Kaffee.",
+          "audioText": "Der Herr bringt dem Gast einen Kaffee.",
           "hint": "",
           "answers": [
-            "Der Kellner bringt dem Gast einen Kaffee.",
-            "Der Kellner bringt dem Gast einen Kaffee"
+            "Der Herr bringt dem Gast einen Kaffee.",
+            "Der Herr bringt dem Gast einen Kaffee"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 32 Guide: \"Der Kellner bringt dem Gast einen Kaffee.\" = der Gast -> dem Gast (to the guest)."
+          "explanation": "From Lesson 32 Guide: \"Der Herr bringt dem Gast einen Kaffee.\""
         },
         {
           "id": "L32-Q10",
           "type": "dictation",
           "tag": "Guide Example (Feminine Dativ Trap)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"WAIT — feminine die Frau shifts to \"DER Frau\" after geben!\"):",
+          "prompt": "Listen & type (\"WAIT — feminine die Frau shifts to DER Frau after geben!\"):",
           "audio": "",
-          "audioText": "Er gibt der Frau einen Kuss.",
+          "audioText": "Er gibt der Frau eine Blume.",
           "hint": "",
           "answers": [
-            "Er gibt der Frau einen Kuss.",
-            "Er gibt der Frau einen Kuss"
+            "Er gibt der Frau eine Blume.",
+            "Er gibt der Frau eine Blume"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 32 Guide: \"Er gibt der Frau einen Kuss.\" = WAIT — feminine die Frau shifts to \"DER Frau\" after geben!"
+          "explanation": "From Lesson 32 Guide: \"Er gibt der Frau eine Blume.\""
         },
         {
           "id": "L32-Q11",
@@ -6970,16 +6912,16 @@
           "id": "L33-Q7",
           "type": "dictation",
           "tag": "Guide Example (Goethe Exam Date)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"The exam takes place on February 1st. (\"am\" -> \"-en\"!)\"):",
+          "prompt": "Listen & type (\"The exam is on February 1st.\"):",
           "audio": "",
-          "audioText": "Die Prüfung findet am ersten Februar statt.",
+          "audioText": "Die Prüfung ist am ersten Februar.",
           "hint": "",
           "answers": [
-            "Die Prüfung findet am ersten Februar statt.",
-            "Die Prüfung findet am ersten Februar statt"
+            "Die Prüfung ist am ersten Februar.",
+            "Die Prüfung ist am ersten Februar"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 33 Guide: \"Die Prüfung findet am ersten Februar statt.\" = The exam takes place on February 1st. (\"am\" -> \"-en\"!)"
+          "explanation": "From Lesson 33 Guide: \"Die Prüfung ist am ersten Februar.\""
         },
         {
           "id": "L33-Q8",
@@ -7177,7 +7119,7 @@
           "id": "L35-Q1",
           "type": "mcq",
           "tag": "Worksheet L35",
-          "prompt": "Petra schenkt ___ Vater (🔵) eine Schokolade.",
+          "prompt": "Eva gibt ___ Vater (🔵) ein Buch.",
           "audio": "",
           "audioText": "",
           "options": [
@@ -7222,7 +7164,7 @@
           "id": "L35-Q4",
           "type": "mcq",
           "tag": "Worksheet L35",
-          "prompt": "Er gibt ___ Bruder (🔵) eine Schokolade.",
+          "prompt": "Er gibt ___ Bruder (🔵) eine Jacke.",
           "audio": "",
           "audioText": "",
           "options": [
@@ -7237,7 +7179,7 @@
           "id": "L35-Q5",
           "type": "mcq",
           "tag": "Worksheet L35",
-          "prompt": "Hast du ___ Kindern (🟡 Pl.) Süßigkeiten gekauft?",
+          "prompt": "Hast du ___ Kindern (🟡 Pl.) Bananen gekauft?",
           "audio": "",
           "audioText": "",
           "options": [
@@ -7291,31 +7233,31 @@
           "id": "L35-Q9",
           "type": "dictation",
           "tag": "Guide Example (L35 Worksheet)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Father (masc) -> ihrem; Mother (fem) -> ihrer!\"):",
+          "prompt": "Listen & type (\"Father (masc) -> ihrem; Mother (fem) -> ihrer!\"):",
           "audio": "",
-          "audioText": "Petra schenkt ihrem Vater eine Schokolade und ihrer Mutter Blumen.",
+          "audioText": "Eva gibt ihrem Vater ein Buch und ihrer Mutter Blumen.",
           "hint": "",
           "answers": [
-            "Petra schenkt ihrem Vater eine Schokolade und ihrer Mutter Blumen.",
-            "Petra schenkt ihrem Vater eine Schokolade und ihrer Mutter Blumen"
+            "Eva gibt ihrem Vater ein Buch und ihrer Mutter Blumen.",
+            "Eva gibt ihrem Vater ein Buch und ihrer Mutter Blumen"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 35 Guide: \"Petra schenkt ihrem Vater eine Schokolade und ihrer Mutter Blumen.\" = Father (masc) -> ihrem; Mother (fem) -> ihrer!"
+          "explanation": "From Lesson 35 Guide: \"Eva gibt ihrem Vater ein Buch und ihrer Mutter Blumen.\""
         },
         {
           "id": "L35-Q10",
           "type": "dictation",
           "tag": "Guide Example (Plural -n Rule)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Plural Kinder takes \"-en\" on possessive AND \"-n\" on Kinder -> deinen Kindern!\"):",
+          "prompt": "Listen & type (\"Plural Kinder takes -en on possessive AND -n on Kinder!\"):",
           "audio": "",
-          "audioText": "Hast du deinen Kindern Süßigkeiten gekauft?",
+          "audioText": "Hast du deinen Kindern Bananen gekauft?",
           "hint": "",
           "answers": [
-            "Hast du deinen Kindern Süßigkeiten gekauft?",
-            "Hast du deinen Kindern Süßigkeiten gekauft"
+            "Hast du deinen Kindern Bananen gekauft?",
+            "Hast du deinen Kindern Bananen gekauft"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 35 Guide: \"Hast du deinen Kindern Süßigkeiten gekauft?\" = Plural Kinder takes \"-en\" on possessive AND \"-n\" on Kinder -> deinen Kindern!"
+          "explanation": "From Lesson 35 Guide: \"Hast du deinen Kindern Bananen gekauft?\""
         }
       ]
     },
@@ -7330,8 +7272,8 @@
           "id": "L36-Q1",
           "type": "fill_blank",
           "tag": "Worksheet L36",
-          "prompt": "Hannah has a birthday. What do you give HER?",
-          "sentence": "Was schenkst du ___?",
+          "prompt": "Julia has a birthday. What do you give HER?",
+          "sentence": "Was gibst du ___?",
           "hint": "",
           "answers": [
             "ihr"
@@ -7434,16 +7376,16 @@
           "id": "L36-Q9",
           "type": "dictation",
           "tag": "Guide Example (L36 Worksheet)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Hannah has a birthday. What are you giving her?\"):",
+          "prompt": "Listen & type (\"Julia has a birthday. What are you giving her?\"):",
           "audio": "",
-          "audioText": "Hannah hat Geburtstag. Was schenkst du ihr?",
+          "audioText": "Julia hat Geburtstag. Was gibst du ihr?",
           "hint": "",
           "answers": [
-            "Hannah hat Geburtstag. Was schenkst du ihr?",
-            "Hannah hat Geburtstag. Was schenkst du ihr"
+            "Julia hat Geburtstag. Was gibst du ihr?",
+            "Julia hat Geburtstag. Was gibst du ihr"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 36 Guide: \"Hannah hat Geburtstag. Was schenkst du ihr?\" = Hannah has a birthday. What are you giving her?"
+          "explanation": "From Lesson 36 Guide: \"Julia hat Geburtstag. Was gibst du ihr?\""
         },
         {
           "id": "L36-Q10",
@@ -7776,16 +7718,16 @@
           "id": "L38-Q8",
           "type": "dictation",
           "tag": "Guide Example (L38 Worksheet)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Notice BOTH sentences put time in Pos 1 and verb in Pos 2!\"):",
+          "prompt": "Listen & type (\"Notice BOTH sentences put time in Pos 1 and verb in Pos 2!\"):",
           "audio": "",
-          "audioText": "Um 6 Uhr stehe ich auf. Danach gehe ich mit meiner Frau spazieren.",
+          "audioText": "Um 6 Uhr stehe ich auf. Dann gehe ich mit meiner Frau zur Arbeit.",
           "hint": "",
           "answers": [
-            "Um 6 Uhr stehe ich auf. Danach gehe ich mit meiner Frau spazieren.",
-            "Um 6 Uhr stehe ich auf. Danach gehe ich mit meiner Frau spazieren"
+            "Um 6 Uhr stehe ich auf. Dann gehe ich mit meiner Frau zur Arbeit.",
+            "Um 6 Uhr stehe ich auf. Dann gehe ich mit meiner Frau zur Arbeit"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 38 Guide: \"Um 6 Uhr stehe ich auf. Danach gehe ich mit meiner Frau spazieren.\" = Notice BOTH sentences put time in Pos 1 and verb in Pos 2!"
+          "explanation": "From Lesson 38 Guide: \"Um 6 Uhr stehe ich auf. Dann gehe ich mit meiner Frau zur Arbeit.\""
         },
         {
           "id": "L38-Q9",
@@ -7883,13 +7825,13 @@
           "id": "L39-Q5",
           "type": "dictation",
           "tag": "Audio Spelling",
-          "prompt": "Listen and type the informal plural command \"Drive safely!\" -> \"Fahrt vorsichtig!\":",
+          "prompt": "Listen and type the informal plural command \"Drive slowly!\" -> \"Fahrt langsam!\":",
           "audio": "",
-          "audioText": "Fahrt vorsichtig",
+          "audioText": "Fahrt langsam",
           "hint": "ihr-form = -t ending!",
           "answers": [
-            "Fahrt vorsichtig",
-            "Fahrt vorsichtig!"
+            "Fahrt langsam",
+            "Fahrt langsam!"
           ],
           "ignoreCase": false,
           "ignorePunctuation": true,
@@ -7966,16 +7908,16 @@
           "id": "L39-Q11",
           "type": "dictation",
           "tag": "Guide Example (L39 Worksheet)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Notice NO umlaut in Fahr! (even though du fährst has ä).\"):",
+          "prompt": "Listen & type (\"Notice NO umlaut in Fahr!\"):",
           "audio": "",
-          "audioText": "Fahr bitte nicht so schnell! / Fahrt vorsichtig!",
+          "audioText": "Fahr bitte nicht so schnell! / Fahrt langsam!",
           "hint": "",
           "answers": [
-            "Fahr bitte nicht so schnell! / Fahrt vorsichtig!",
-            "Fahr bitte nicht so schnell! / Fahrt vorsichtig"
+            "Fahr bitte nicht so schnell! / Fahrt langsam!",
+            "Fahr bitte nicht so schnell! / Fahrt langsam"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 39 Guide: \"Fahr bitte nicht so schnell! / Fahrt vorsichtig!\" = Notice NO umlaut in Fahr! (even though du fährst has ä)."
+          "explanation": "From Lesson 39 Guide: \"Fahr bitte nicht so schnell! / Fahrt langsam!\""
         },
         {
           "id": "L39-Q12",
@@ -7998,21 +7940,21 @@
       "lessonNum": 40,
       "moduleNum": 6,
       "exam_tag": "Asking & Giving Directions (Wegbeschreibung)",
-      "intro": "Survival navigation in German cities: links, rechts, geradeaus, bis zur Kreuzung, an ... vorbei.",
+      "intro": "Survival navigation in German cities: links, rechts, geradeaus, bis zur Post, an der Ecke.",
       "ai_prompt": "/test-me quick L40",
       "exercises": [
         {
           "id": "L40-Q1",
           "type": "fill_blank",
           "tag": "Worksheet L40",
-          "prompt": "Go as far as the intersection:",
-          "sentence": "Gehen Sie ___ zur Kreuzung!",
+          "prompt": "Go as far as the post office:",
+          "sentence": "Gehen Sie ___ zur Post!",
           "hint": "",
           "answers": [
             "bis"
           ],
           "ignoreCase": false,
-          "explanation": "\"bis zu + Dativ\" -> feminine die Kreuzung becomes \"zur (= zu der) Kreuzung\"!"
+          "explanation": "\"bis zu + Dativ\" -> feminine die Post becomes \"zur (= zu der) Post\"!"
         },
         {
           "id": "L40-Q2",
@@ -8031,14 +7973,14 @@
           "id": "L40-Q3",
           "type": "fill_blank",
           "tag": "Worksheet L40",
-          "prompt": "Walk past the church (🔴 die Kirche):",
-          "sentence": "Gehen Sie ___ der Kirche vorbei.",
+          "prompt": "The bank is at the corner (🔴 die Ecke):",
+          "sentence": "Die Bank ist ___ der Ecke.",
           "hint": "",
           "answers": [
             "an"
           ],
           "ignoreCase": false,
-          "explanation": "Pattern: \"an + [Dativ] + vorbei\" -> \"an der Kirche vorbei\"."
+          "explanation": "Static Wo? with an -> \"an der Ecke\"."
         },
         {
           "id": "L40-Q4",
@@ -8168,7 +8110,7 @@
           "type": "fill_blank",
           "tag": "Worksheet L41",
           "prompt": "Fill war or hatte:",
-          "sentence": "Gestern ___ ich Halsschmerzen.",
+          "sentence": "Gestern ___ ich Fieber.",
           "hint": "",
           "answers": [
             "hatte"
@@ -8258,16 +8200,16 @@
           "id": "L41-Q8",
           "type": "dictation",
           "tag": "Guide Example (L41 Mix)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Yesterday I had a sore throat (hatte), so I wasn’t at school (war).\"):",
+          "prompt": "Listen & type (\"Yesterday I had a fever (hatte), so I wasn’t at school (war).\")",
           "audio": "",
-          "audioText": "Gestern hatte ich Halsschmerzen, also war ich nicht in der Schule.",
+          "audioText": "Gestern hatte ich Fieber, also war ich nicht in der Schule.",
           "hint": "",
           "answers": [
-            "Gestern hatte ich Halsschmerzen, also war ich nicht in der Schule.",
-            "Gestern hatte ich Halsschmerzen, also war ich nicht in der Schule"
+            "Gestern hatte ich Fieber, also war ich nicht in der Schule.",
+            "Gestern hatte ich Fieber, also war ich nicht in der Schule"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 41 Guide: \"Gestern hatte ich Halsschmerzen, also war ich nicht in der Schule.\" = Yesterday I had a sore throat (hatte), so I wasn’t at school (war)."
+          "explanation": "From Lesson 41 Guide: \"Gestern hatte ich Fieber, also war ich nicht in der Schule.\""
         },
         {
           "id": "L41-Q9",
@@ -8349,8 +8291,8 @@
           "id": "L42-Q4",
           "type": "fill_blank",
           "tag": "Worksheet L42",
-          "prompt": "Grandma tells stories (erzählen):",
-          "sentence": "Meine Oma ___ mir viele Geschichten.",
+          "prompt": "Grandma tells about vacation (erzählen):",
+          "sentence": "Meine Oma ___ mir viel vom Urlaub.",
           "hint": "",
           "answers": [
             "erzählt"
@@ -8362,16 +8304,16 @@
           "id": "L42-Q5",
           "type": "mcq",
           "tag": "Worksheet L42 (No ge- Trap!)",
-          "prompt": "Pick the correct Perfekt Partizip II for \"entdecken\" (to discover):",
+          "prompt": "Pick the correct Perfekt Partizip II for \"entschuldigen\" (to discover):",
           "audio": "",
           "audioText": "",
           "options": [
-            "Ich habe viele Fehler entdeckt.",
-            "Ich habe viele Fehler geentdeckt.",
-            "Ich bin viele Fehler entgedeckt."
+            "Ich habe viele Fehler entschuldigt.",
+            "Ich habe viele Fehler geentschuldigt.",
+            "Ich bin viele Fehler entgeschuldigt."
           ],
           "answer": 0,
-          "explanation": "be-/ver-/er-/ent-/ge- NEVER take \"ge-\" in Partizip II -> \"entdeckt\"!"
+          "explanation": "be-/ver-/er-/ent-/ge- NEVER take \"ge-\" in Partizip II -> \"entschuldigt\"!"
         },
         {
           "id": "L42-Q6",
@@ -8405,16 +8347,16 @@
           "id": "L42-Q8",
           "type": "dictation",
           "tag": "Guide Example (No-ge Trap)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"entdecken -> entdeckt (NEVER geentdeckt!).\"):",
+          "prompt": "Listen & type (\"entschuldigen -> entschuldigt (NEVER geentschuldigt!).\"):",
           "audio": "",
-          "audioText": "Ich habe in meinem Brief viele Fehler entdeckt.",
+          "audioText": "Ich habe den Fehler schon entschuldigt.",
           "hint": "",
           "answers": [
-            "Ich habe in meinem Brief viele Fehler entdeckt.",
-            "Ich habe in meinem Brief viele Fehler entdeckt"
+            "Ich habe den Fehler schon entschuldigt.",
+            "Ich habe den Fehler schon entschuldigt"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 42 Guide: \"Ich habe in meinem Brief viele Fehler entdeckt.\" = entdecken -> entdeckt (NEVER geentdeckt!)."
+          "explanation": "From Lesson 42 Guide: \"Ich habe den Fehler schon entschuldigt.\""
         },
         {
           "id": "L42-Q9",
@@ -8461,8 +8403,8 @@
           "id": "L43-Q1",
           "type": "fill_blank",
           "tag": "Worksheet L43",
-          "prompt": "Give advice for \"Ich habe Husten\" (Take cough syrup!):",
-          "sentence": "___ Hustensaft! (nehmen)",
+          "prompt": "Give advice for \"Mein Bauch tut weh\" (Take the medicine!):",
+          "sentence": "___ das Medikament! (nehmen)",
           "hint": "",
           "answers": [
             "Nimm"
@@ -8474,30 +8416,30 @@
           "id": "L43-Q2",
           "type": "fill_blank",
           "tag": "Worksheet L43",
-          "prompt": "Give advice for \"Ich habe Halsschmerzen\" (Drink ginger tea!):",
-          "sentence": "___ Ingwertee! (trinken)",
+          "prompt": "Give advice for \"Mir tut der Kopf weh\" (Drink lots of tea!):",
+          "sentence": "___ viel Tee! (trinken)",
           "hint": "",
           "answers": [
             "Trink",
             "Trinke"
           ],
           "ignoreCase": false,
-          "explanation": "Regular verb -> drop -st/-du: \"Trink Ingwertee!\"."
+          "explanation": "Regular verb -> drop -st/-du: \"Trink viel Tee!\"."
         },
         {
           "id": "L43-Q3",
           "type": "mcq",
           "tag": "Body Pain Idiom",
-          "prompt": "How do you say \"My back hurts\" in natural German?",
+          "prompt": "How do you say \"My leg hurts\" in natural German?",
           "audio": "",
           "audioText": "",
           "options": [
-            "Mein Rücken tut weh. / Mir tut der Rücken weh.",
-            "Ich habe mein Rücken weh.",
-            "Mein Rücken ist Schmerz."
+            "Mein Bein tut weh. / Mir tut das Bein weh.",
+            "Ich habe mein Bein weh.",
+            "Mein Bein ist krank."
           ],
           "answer": 0,
-          "explanation": "\"tut weh\" = hurts (plural: \"Die Augen tun weh\")."
+          "explanation": "\"tut weh\" = hurts (plural: \"Meine Augen tun weh\")."
         },
         {
           "id": "L43-Q4",
@@ -8533,15 +8475,15 @@
         {
           "id": "L43-Q6",
           "type": "fill_blank",
-          "tag": "Symptom: Sore Throat",
-          "prompt": "Say \"I have a sore throat\":",
-          "sentence": "Ich habe ___.",
+          "tag": "Symptom: Stomachache",
+          "prompt": "Say \"My stomach hurts\" (\"Mein ___ tut weh.\"):",
+          "sentence": "Mein ___ tut weh.",
           "hint": "",
           "answers": [
-            "Halsschmerzen"
+            "Bauch"
           ],
           "ignoreCase": false,
-          "explanation": "Hals (neck/throat) + Schmerzen (pain) = Halsschmerzen!"
+          "explanation": "🔵 der Bauch -> Mein Bauch tut weh."
         },
         {
           "id": "L43-Q7",
@@ -8554,22 +8496,22 @@
             "tun"
           ],
           "ignoreCase": false,
-          "explanation": "Singular \"tut weh\" (Mein Rücken tut weh) -> Plural \"tun weh\" (Meine Augen tun weh)!"
+          "explanation": "Singular \"tut weh\" (Mein Bein tut weh) -> Plural \"tun weh\" (Meine Augen tun weh)!"
         },
         {
           "id": "L43-Q8",
           "type": "dictation",
-          "tag": "Get Well Wish",
-          "prompt": "Listen and type the classic German get-well phrase:",
+          "tag": "Good Wishes",
+          "prompt": "Listen and type the classic Goethe A1 good-wishes phrase:",
           "audio": "",
-          "audioText": "Gute Besserung!",
+          "audioText": "Alles Gute!",
           "hint": "",
           "answers": [
-            "Gute Besserung!",
-            "Gute Besserung"
+            "Alles Gute!",
+            "Alles Gute"
           ],
           "ignoreCase": false,
-          "explanation": "Always say \"Gute Besserung!\" (= Get well soon!) when someone is sick!"
+          "explanation": "\"Alles Gute!\" (= All the best!) is straight from the Goethe A1 Wortliste!"
         },
         {
           "id": "L43-Q9",
@@ -8590,16 +8532,16 @@
           "id": "L43-Q10",
           "type": "dictation",
           "tag": "Guide Example (L43 Advice)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Clean advice dialogue.\"):",
+          "prompt": "Listen & type (\"I have a fever and am sick.\"):",
           "audio": "",
-          "audioText": "Ich habe Fieber und Husten.",
+          "audioText": "Ich habe Fieber und bin krank.",
           "hint": "",
           "answers": [
-            "Ich habe Fieber und Husten.",
-            "Ich habe Fieber und Husten"
+            "Ich habe Fieber und bin krank.",
+            "Ich habe Fieber und bin krank"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 43 Guide: \"Ich habe Fieber und Husten.\" = Clean advice dialogue."
+          "explanation": "From Lesson 43 Guide: \"Ich habe Fieber und bin krank.\""
         }
       ]
     },
@@ -8702,18 +8644,18 @@
           "id": "L44-Q6",
           "type": "word_order",
           "tag": "Perfekt Satzklammer Bracket",
-          "prompt": "Arrange with Partizip II at the VERY END (\"Yesterday I ate pizza in Berlin.\"):",
+          "prompt": "Arrange with Partizip II at the VERY END (\"Yesterday I ate cake in Berlin.\"):",
           "words": [
             "Ich",
             "habe",
             "gestern in Berlin",
-            "Pizza",
+            "Kuchen",
             "gegessen."
           ],
           "answers": [
-            "Ich habe gestern in Berlin Pizza gegessen."
+            "Ich habe gestern in Berlin Kuchen gegessen."
           ],
-          "explanation": "Pos 2 = habe, Middle = gestern in Berlin Pizza, VERY END = gegessen!"
+          "explanation": "Pos 2 = habe, Middle = gestern in Berlin Kuchen, VERY END = gegessen!"
         },
         {
           "id": "L44-Q7",
@@ -8784,8 +8726,8 @@
           "id": "L45-Q3",
           "type": "fill_blank",
           "tag": "Worksheet L45",
-          "prompt": "Ralf came home late (kommen):",
-          "sentence": "Ralf ___ spät nach Hause gekommen.",
+          "prompt": "Paul came home late (kommen):",
+          "sentence": "Paul ___ spät nach Hause gekommen.",
           "hint": "",
           "answers": [
             "ist"
@@ -8850,16 +8792,16 @@
           "id": "L45-Q8",
           "type": "dictation",
           "tag": "Guide Example (L45 Worksheet)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"kommen (motion) & aufstehen (wake state change) -> SEIN!\"):",
+          "prompt": "Listen & type (\"kommen (motion) & aufstehen (wake state change) -> SEIN!\"):",
           "audio": "",
-          "audioText": "Ralf ist spät nach Hause gekommen und wann bist du gestern aufgestanden?",
+          "audioText": "Paul ist spät nach Hause gekommen und wann bist du gestern aufgestanden?",
           "hint": "",
           "answers": [
-            "Ralf ist spät nach Hause gekommen und wann bist du gestern aufgestanden?",
-            "Ralf ist spät nach Hause gekommen und wann bist du gestern aufgestanden"
+            "Paul ist spät nach Hause gekommen und wann bist du gestern aufgestanden?",
+            "Paul ist spät nach Hause gekommen und wann bist du gestern aufgestanden"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 45 Guide: \"Ralf ist spät nach Hause gekommen und wann bist du gestern aufgestanden?\" = kommen (motion) & aufstehen (wake state change) -> SEIN!"
+          "explanation": "From Lesson 45 Guide: \"Paul ist spät nach Hause gekommen und wann bist du gestern aufgestanden?\""
         },
         {
           "id": "L45-Q9",
@@ -8889,8 +8831,8 @@
           "id": "L46-Q1",
           "type": "fill_blank",
           "tag": "Worksheet L46 (NO ge- on -iert!)",
-          "prompt": "What did you study at university? (studieren):",
-          "sentence": "Was hast du an der Uni ___?",
+          "prompt": "Where did you study in Mainz? (studieren):",
+          "sentence": "Wo hast du in Mainz ___?",
           "hint": "",
           "answers": [
             "studiert"
@@ -8914,22 +8856,22 @@
         {
           "id": "L46-Q3",
           "type": "fill_blank",
-          "tag": "Worksheet L46 (Separable zu-)",
-          "prompt": "Did you close the window? (zumachen):",
-          "sentence": "Hast du das Fenster ___?",
+          "tag": "Separable aus-",
+          "prompt": "Did you turn off the light? (ausmachen):",
+          "sentence": "Hast du das Licht ___?",
           "hint": "",
           "answers": [
-            "zugemacht"
+            "ausgemacht"
           ],
           "ignoreCase": false,
-          "explanation": "Separable prefix + ge + stem + t -> \"zugemacht\"!"
+          "explanation": "Separable prefix + ge + stem + t -> \"ausgemacht\"!"
         },
         {
           "id": "L46-Q4",
           "type": "fill_blank",
           "tag": "Worksheet L46 (werden -> sein!)",
-          "prompt": "Today it became very warm (werden):",
-          "sentence": "Heute ___ es sehr warm geworden.",
+          "prompt": "Today it became very cold (werden):",
+          "sentence": "Heute ___ es sehr kalt geworden.",
           "hint": "",
           "answers": [
             "ist"
@@ -8980,38 +8922,38 @@
           "id": "L46-Q8",
           "type": "dictation",
           "tag": "Guide Example (L46 Contrast)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"ver- (no ge-) = verstanden · zu- (separable!) = zugemacht!\"):",
+          "prompt": "Listen & type (\"ver- (no ge-) = verstanden · aus- (separable!) = ausgemacht!\"):",
           "audio": "",
-          "audioText": "Hast du die Lehrerin verstanden und das Fenster zugemacht?",
+          "audioText": "Hast du die Lehrerin verstanden und das Licht ausgemacht?",
           "hint": "",
           "answers": [
-            "Hast du die Lehrerin verstanden und das Fenster zugemacht?",
-            "Hast du die Lehrerin verstanden und das Fenster zugemacht"
+            "Hast du die Lehrerin verstanden und das Licht ausgemacht?",
+            "Hast du die Lehrerin verstanden und das Licht ausgemacht"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 46 Guide: \"Hast du die Lehrerin verstanden und das Fenster zugemacht?\" = ver- (no ge-) = verstanden · zu- (separable!) = zugemacht!"
+          "explanation": "From Lesson 46 Guide: \"Hast du die Lehrerin verstanden und das Licht ausgemacht?\""
         },
         {
           "id": "L46-Q9",
           "type": "dictation",
           "tag": "Guide Example (L46 Strong Verbs)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"werden (state change -> ist geworden) · helfen -> geholfen!\"):",
+          "prompt": "Listen & type (\"werden (state change -> ist geworden) · helfen -> geholfen!\"):",
           "audio": "",
-          "audioText": "Heute ist es sehr warm geworden, und meine Mutter hat mir geholfen.",
+          "audioText": "Heute ist es sehr kalt geworden, und meine Mutter hat mir geholfen.",
           "hint": "",
           "answers": [
-            "Heute ist es sehr warm geworden, und meine Mutter hat mir geholfen.",
-            "Heute ist es sehr warm geworden, und meine Mutter hat mir geholfen"
+            "Heute ist es sehr kalt geworden, und meine Mutter hat mir geholfen.",
+            "Heute ist es sehr kalt geworden, und meine Mutter hat mir geholfen"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 46 Guide: \"Heute ist es sehr warm geworden, und meine Mutter hat mir geholfen.\" = werden (state change -> ist geworden) · helfen -> geholfen!"
+          "explanation": "From Lesson 46 Guide: \"Heute ist es sehr kalt geworden, und meine Mutter hat mir geholfen.\""
         },
         {
           "id": "L46-Q10",
           "type": "fill_blank",
           "tag": "No-ge Trap: -iert",
-          "prompt": "Form Partizip II of \"studieren\" (\"What did you study at university?\"):",
-          "sentence": "Was hast du an der Uni ___?",
+          "prompt": "Form Partizip II of \"studieren\" (\"What did you study in Mainz?\"):",
+          "sentence": "Was hast du in Mainz ___?",
           "hint": "-iert drops ge-!",
           "answers": [
             "studiert"
@@ -9023,17 +8965,17 @@
           "id": "L46-Q11",
           "type": "dictation",
           "tag": "Separable Partizip II",
-          "prompt": "Listen & type Worksheet L46 #10 (\"Did you close the window?\"):",
+          "prompt": "Listen & type (\"Did you turn off the light?\"):",
           "audio": "",
-          "audioText": "Hast du das Fenster zugemacht?",
+          "audioText": "Hast du das Licht ausgemacht?",
           "hint": "Question mark at end",
           "answers": [
-            "Hast du das Fenster zugemacht?",
-            "Hast du das Fenster zugemacht"
+            "Hast du das Licht ausgemacht?",
+            "Hast du das Licht ausgemacht"
           ],
           "ignoreCase": false,
           "ignorePunctuation": true,
-          "explanation": "Separable zumachen -> zu-ge-macht!"
+          "explanation": "Separable ausmachen -> aus-ge-macht!"
         }
       ]
     },
@@ -9111,17 +9053,17 @@
           "id": "L47-Q5",
           "type": "dictation",
           "tag": "Audio Spelling",
-          "prompt": "Listen and type \"made a ski course\" sentence:",
+          "prompt": "Listen and type \"took an excursion\" sentence:",
           "audio": "",
-          "audioText": "Wir haben einen Skikurs gemacht",
-          "hint": "Capital W & S, Accusative einen!",
+          "audioText": "Wir haben einen Ausflug gemacht",
+          "hint": "Capital W & A, Accusative einen!",
           "answers": [
-            "Wir haben einen Skikurs gemacht",
-            "Wir haben einen Skikurs gemacht."
+            "Wir haben einen Ausflug gemacht",
+            "Wir haben einen Ausflug gemacht."
           ],
           "ignoreCase": false,
           "ignorePunctuation": true,
-          "explanation": "🔵 der Skikurs (Akk: einen Skikurs)."
+          "explanation": "🔵 der Ausflug (Akk: einen Ausflug)."
         },
         {
           "id": "L47-Q6",
@@ -9142,16 +9084,16 @@
           "id": "L47-Q7",
           "type": "dictation",
           "tag": "Guide Example (Plural Trap)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Note: `die Ferien` (vacations) is always Plural -> `in den Ferien`!\"):",
+          "prompt": "Listen & type (\"Note: einen Ausflug machen = day trip!\"):",
           "audio": "",
-          "audioText": "In den Ferien haben wir zusammen einen Skikurs gemacht.",
+          "audioText": "Im Urlaub haben wir zusammen einen Ausflug gemacht.",
           "hint": "",
           "answers": [
-            "In den Ferien haben wir zusammen einen Skikurs gemacht.",
-            "In den Ferien haben wir zusammen einen Skikurs gemacht"
+            "Im Urlaub haben wir zusammen einen Ausflug gemacht.",
+            "Im Urlaub haben wir zusammen einen Ausflug gemacht"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 47 Guide: \"In den Ferien haben wir zusammen einen Skikurs gemacht.\" = Note: `die Ferien` (vacations) is always Plural -> `in den Ferien`!"
+          "explanation": "From Lesson 47 Guide: \"Im Urlaub haben wir zusammen einen Ausflug gemacht.\""
         },
         {
           "id": "L47-Q8",
@@ -9201,58 +9143,58 @@
       "lessonNum": 48,
       "moduleNum": 7,
       "exam_tag": "At the Supermarket (Goethe Lesen Teil 2)",
-      "intro": "Master department signs (\"beim Obst\", \"bei den Backwaren\") — exact format tested in Goethe Lesen Teil 2!",
+      "intro": "Master supermarket sections (\"beim Obst\", \"beim Gemüse\", \"in der Bäckerei\") — exact format tested in Goethe Lesen!",
       "ai_prompt": "/test-me quick L48",
       "exercises": [
         {
           "id": "L48-Q1",
           "type": "mcq",
           "tag": "Worksheet L48",
-          "prompt": "Where do you find \"🟡 die Trauben\" (grapes) in the supermarket?",
+          "prompt": "Where do you find \"🔵 der Apfel / 🔴 die Banane\" in the supermarket?",
           "audio": "",
           "audioText": "",
           "options": [
             "beim Obst",
-            "bei der Drogerie",
-            "bei den Backwaren"
+            "bei der Post",
+            "beim Bahnhof"
           ],
           "answer": 0,
-          "explanation": "Trauben = fruit -> beim Obst (bei + dem Obst)."
+          "explanation": "Äpfel / Bananen = fruit -> beim Obst (bei + dem Obst)."
         },
         {
           "id": "L48-Q2",
           "type": "mcq",
           "tag": "Worksheet L48",
-          "prompt": "Where do you find \"🟢 das Brot\" (bread)?",
+          "prompt": "Where do you buy \"🟢 das Brot / 🟢 das Brötchen\"?",
           "audio": "",
           "audioText": "",
           "options": [
-            "bei den Backwaren",
-            "bei den Milchprodukten",
-            "beim Waschmittel"
+            "in der Bäckerei",
+            "bei der Polizei",
+            "am Flughafen"
           ],
           "answer": 0,
-          "explanation": "Brot -> bei den Backwaren (bakery goods)."
+          "explanation": "Brot & Brötchen -> in der Bäckerei (or beim Essen / Geschäft)."
         },
         {
           "id": "L48-Q3",
           "type": "lesen",
           "tag": "Goethe Lesen Teil 2 (Supermarket)",
-          "passage": "Schild im Erdgeschoss: \"Frisches Obst & Gemüse, Brot & Brötchen, Käse und Milch.\" — Schild im 1. Stock: \"Shampoo, Seife, Waschpulver und Lippenstift.\"",
-          "prompt": "Sie suchen Lippenstift und Waschpulver (🟢 das Waschpulver). Wohin gehen Sie?",
+          "passage": "Schild im Erdgeschoss: \"Obst & Gemüse, Brot & Brötchen, Käse und Milch.\" — Schild im ersten Stock: \"Jacken, Jeans und Sportschuhe.\"",
+          "prompt": "Sie möchten Jeans und Sportschuhe kaufen. Wohin gehen Sie?",
           "options": [
-            "Ins Erdgeschoss",
-            "In den 1. Stock (Drogerie / Waschmittel)"
+            "Nach unten (Obst & Gemüse)",
+            "In den ersten Stock (Kleidung & Schuhe)"
           ],
           "answer": 1,
-          "explanation": "Lippenstift (Drogerie) & Waschpulver (Waschmittel) are upstairs on floor 1!"
+          "explanation": "Kleidung (Jeans & Sportschuhe) sind im ersten Stock!"
         },
         {
           "id": "L48-Q4",
           "type": "fill_blank",
           "tag": "Worksheet L48",
           "prompt": "Complete the Dativ contraction (bei + dem):",
-          "sentence": "Die Trauben findet man ___ Obst.",
+          "sentence": "Die Äpfel findet man ___ Obst.",
           "hint": "",
           "answers": [
             "beim"
@@ -9264,16 +9206,16 @@
           "id": "L48-Q5",
           "type": "dictation",
           "tag": "Audio Spelling",
-          "prompt": "Listen and type the noun for \"yogurt\" (Capital J!):",
+          "prompt": "Listen and type the noun for \"cheese\" (Capital K!):",
           "audio": "",
-          "audioText": "Joghurt",
-          "hint": "🔵 der / 🟢 das Joghurt",
+          "audioText": "Käse",
+          "hint": "🔵 der Käse",
           "answers": [
-            "Joghurt"
+            "Käse"
           ],
           "ignoreCase": false,
           "ignorePunctuation": true,
-          "explanation": "Both der and das Joghurt exist in German."
+          "explanation": "🔵 der Käse = cheese (100% Goethe A1 Wortliste!)."
         },
         {
           "id": "L48-Q6",
@@ -9292,31 +9234,31 @@
           "id": "L48-Q7",
           "type": "dictation",
           "tag": "Guide Example (L48 Worksheet)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"beim (bei+dem) Obst (n), bei den Backwaren (Pl.)!\"):",
+          "prompt": "Listen & type (\"beim Obst / beim Gemüse\"):",
           "audio": "",
-          "audioText": "Die Trauben findet man beim Obst und das Brot bei den Backwaren.",
+          "audioText": "Die Äpfel findet man beim Obst und die Tomaten beim Gemüse.",
           "hint": "",
           "answers": [
-            "Die Trauben findet man beim Obst und das Brot bei den Backwaren.",
-            "Die Trauben findet man beim Obst und das Brot bei den Backwaren"
+            "Die Äpfel findet man beim Obst und die Tomaten beim Gemüse.",
+            "Die Äpfel findet man beim Obst und die Tomaten beim Gemüse"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 48 Guide: \"Die Trauben findet man beim Obst und das Brot bei den Backwaren.\" = beim (bei+dem) Obst (n), bei den Backwaren (Pl.)!"
+          "explanation": "From Lesson 48 Guide: \"Die Äpfel findet man beim Obst und die Tomaten beim Gemüse.\""
         },
         {
           "id": "L48-Q8",
           "type": "dictation",
           "tag": "Guide Example (Bakery/Counter)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"No \"von\" between quantity and food noun!\"):",
+          "prompt": "Listen & type (\"No von between quantity and food noun!\"):",
           "audio": "",
-          "audioText": "Ich hätte gern zweihundert Gramm Käse und eine Flasche Mineralwasser.",
+          "audioText": "Ich hätte gern zweihundert Gramm Käse und eine Flasche Wasser.",
           "hint": "",
           "answers": [
-            "Ich hätte gern zweihundert Gramm Käse und eine Flasche Mineralwasser.",
-            "Ich hätte gern zweihundert Gramm Käse und eine Flasche Mineralwasser"
+            "Ich hätte gern zweihundert Gramm Käse und eine Flasche Wasser.",
+            "Ich hätte gern zweihundert Gramm Käse und eine Flasche Wasser"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 48 Guide: \"Ich hätte gern zweihundert Gramm Käse und eine Flasche Mineralwasser.\" = No \"von\" between quantity and food noun!"
+          "explanation": "From Lesson 48 Guide: \"Ich hätte gern zweihundert Gramm Käse und eine Flasche Wasser.\""
         },
         {
           "id": "L48-Q9",
@@ -9338,17 +9280,17 @@
           "id": "L48-Q10",
           "type": "dictation",
           "tag": "Worksheet L48 Audio",
-          "prompt": "Listen & type Worksheet L48 sentence #2 (\"Bread is found at baked goods\"):",
+          "prompt": "Listen & type (\"You get bread and rolls in the bakery\"):",
           "audio": "",
-          "audioText": "Das Brot findet man bei den Backwaren.",
+          "audioText": "Brot und Brötchen bekommt man in der Bäckerei.",
           "hint": "man = impersonal \"one/you\"",
           "answers": [
-            "Das Brot findet man bei den Backwaren.",
-            "Das Brot findet man bei den Backwaren"
+            "Brot und Brötchen bekommt man in der Bäckerei.",
+            "Brot und Brötchen bekommt man in der Bäckerei"
           ],
           "ignoreCase": false,
           "ignorePunctuation": true,
-          "explanation": "\"bei den Backwaren\" uses Dative plural den + Backwaren."
+          "explanation": "in der Bäckerei = feminine Dative!"
         }
       ]
     },
@@ -9356,52 +9298,52 @@
       "lessonNum": 49,
       "moduleNum": 7,
       "exam_tag": "Weather & Small Talk (Wie ist das Wetter?)",
-      "intro": "Weather nouns & impersonal verbs: \"Es regnet\", \"Es schneit\", \"Es gibt Gewitter\".",
+      "intro": "Weather nouns & expressions (100% Goethe A1): \"Die Sonne scheint\", \"Es regnet\", \"Heute ist es kalt\".",
       "ai_prompt": "/test-me quick L49",
       "exercises": [
         {
           "id": "L49-Q1",
           "type": "fill_blank",
           "tag": "Worksheet L49",
-          "prompt": "There is a thunderstorm:",
-          "sentence": "Es ___ Gewitter.",
+          "prompt": "The sun is shining:",
+          "sentence": "Die Sonne ___.",
           "hint": "",
           "answers": [
-            "gibt"
+            "scheint"
           ],
           "ignoreCase": false,
-          "explanation": "Idiomatic weather: \"Es gibt Gewitter / Schnee / Wind\"."
+          "explanation": "scheinen -> Die Sonne scheint."
         },
         {
           "id": "L49-Q2",
           "type": "mcq",
           "tag": "Worksheet L49",
-          "prompt": "It is cloudy (clouds outside):",
+          "prompt": "The sun is shining:",
           "audio": "",
           "audioText": "",
           "options": [
-            "Es ist wolkig.",
+            "Die Sonne scheint.",
             "Es regnet.",
-            "Es gibt Schnee."
+            "Es ist kalt."
           ],
           "answer": 0,
-          "explanation": "die Wolke -> \"Es ist wolkig\"."
+          "explanation": "die Sonne -> Die Sonne scheint."
         },
         {
           "id": "L49-Q3",
           "type": "dictation",
           "tag": "Audio Spelling",
-          "prompt": "Listen and type \"It is sunny\" (3 words):",
+          "prompt": "Listen and type \"It is raining\" (2 words):",
           "audio": "",
-          "audioText": "Es ist sonnig",
-          "hint": "sonnig has double n!",
+          "audioText": "Es regnet",
+          "hint": "verb regnen",
           "answers": [
-            "Es ist sonnig",
-            "Es ist sonnig."
+            "Es regnet",
+            "Es regnet."
           ],
           "ignoreCase": false,
           "ignorePunctuation": true,
-          "explanation": "🔴 die Sonne -> sonnig."
+          "explanation": "🔵 der Regen -> Es regnet."
         },
         {
           "id": "L49-Q4",
@@ -9423,22 +9365,22 @@
           "id": "L49-Q5",
           "type": "mcq",
           "tag": "Goethe Hören Weather",
-          "prompt": "Weather report: \"Heute 28 Grad und kein Regen, nur sonnig!\" Take an umbrella?",
+          "prompt": "Weather report: \"Heute ist das Wetter schön — kein Regen!\" Take an umbrella?",
           "audio": "",
           "audioText": "",
           "options": [
             "Nein, es regnet nicht.",
-            "Ja, es gibt Gewitter."
+            "Ja, es regnet viel."
           ],
           "answer": 0,
-          "explanation": "kein Regen + sonnig = warm & dry."
+          "explanation": "kein Regen = dry!"
         },
         {
           "id": "L49-Q6",
           "type": "fill_blank",
           "tag": "All 4 Seasons = der / im",
-          "prompt": "Fill the season preposition (\"In winter it often snows.\"):",
-          "sentence": "___ Winter schneit es oft.",
+          "prompt": "Fill the season preposition (\"In winter it is cold.\"):",
+          "sentence": "___ Winter ist es kalt.",
           "hint": "",
           "answers": [
             "Im"
@@ -9450,31 +9392,31 @@
           "id": "L49-Q7",
           "type": "dictation",
           "tag": "Guide Example (L49 Forecast)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"V2 inversion after Heute -> \"ist es\" / \"gibt es\"!\"):",
+          "prompt": "Listen & type (\"V2 inversion after Heute -> regnet es!\"):",
           "audio": "",
-          "audioText": "Heute ist es wolkig und später gibt es Gewitter.",
+          "audioText": "Heute regnet es viel und der Wind kommt aus Osten.",
           "hint": "",
           "answers": [
-            "Heute ist es wolkig und später gibt es Gewitter.",
-            "Heute ist es wolkig und später gibt es Gewitter"
+            "Heute regnet es viel und der Wind kommt aus Osten.",
+            "Heute regnet es viel und der Wind kommt aus Osten"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 49 Guide: \"Heute ist es wolkig und später gibt es Gewitter.\" = V2 inversion after Heute -> \"ist es\" / \"gibt es\"!"
+          "explanation": "From Lesson 49 Guide: \"Heute regnet es viel und der Wind kommt aus Osten.\""
         },
         {
           "id": "L49-Q8",
           "type": "dictation",
           "tag": "Guide Example (Seasons)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Season uses `im` + V2 inversion!\"):",
+          "prompt": "Listen & type (\"Season uses im + V2 inversion!\"):",
           "audio": "",
-          "audioText": "Im Winter schneit es oft, aber im Sommer ist es heiß und sonnig.",
+          "audioText": "Im Winter ist es kalt, aber im Sommer scheint die Sonne.",
           "hint": "",
           "answers": [
-            "Im Winter schneit es oft, aber im Sommer ist es heiß und sonnig.",
-            "Im Winter schneit es oft, aber im Sommer ist es heiß und sonnig"
+            "Im Winter ist es kalt, aber im Sommer scheint die Sonne.",
+            "Im Winter ist es kalt, aber im Sommer scheint die Sonne"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 49 Guide: \"Im Winter schneit es oft, aber im Sommer ist es heiß und sonnig.\" = Season uses `im` + V2 inversion!"
+          "explanation": "From Lesson 49 Guide: \"Im Winter ist es kalt, aber im Sommer scheint die Sonne.\""
         },
         {
           "id": "L49-Q9",
@@ -9562,8 +9504,8 @@
           "audioText": "",
           "options": [
             "Tut mir leid, heute kann ich nicht.",
-            "Keine Ahnung, ich gehe.",
-            "Es geht mir leid, nein."
+            "Nein danke, ich gehe.",
+            "Es geht mir gut, nein."
           ],
           "answer": 0,
           "explanation": "\"Tut mir leid\" + V2 inversion \"heute kann ich nicht\"."
@@ -9748,7 +9690,7 @@
             },
             {
               "label": "Mentions what to bring",
-              "regex": "(mitbringen|kuchen|salat|getränke|pizza|essen|trinken)"
+              "regex": "(mitbringen|kuchen|salat|getränke|essen|trinken)"
             },
             {
               "label": "Warm closing (Viele Grüße / Liebe Grüße)",
@@ -9816,18 +9758,18 @@
         {
           "id": "L51-Q10",
           "type": "dictation",
-          "tag": "Video L51 Full Line",
-          "prompt": "Listen & type the warm closing request (\"Hopefully you have time!\"):",
+          "tag": "Goethe A1 Email Request",
+          "prompt": "Listen & type the polite invitation closing (\"Please reply soon!\"):",
           "audio": "",
-          "audioText": "Hoffentlich hast du Zeit!",
+          "audioText": "Bitte antworte bald!",
           "hint": "Exclamation mark at end",
           "answers": [
-            "Hoffentlich hast du Zeit!",
-            "Hoffentlich hast du Zeit"
+            "Bitte antworte bald!",
+            "Bitte antworte bald"
           ],
           "ignoreCase": false,
           "ignorePunctuation": true,
-          "explanation": "Notice V2 inversion: Hoffentlich (Pos 1) + hast (Pos 2) + du + Zeit!"
+          "explanation": "Clean Goethe A1 invitation closing: \"Bitte antworte bald!\""
         }
       ]
     },
@@ -9842,8 +9784,8 @@
           "id": "L52-Q1",
           "type": "fill_blank",
           "tag": "Worksheet L52",
-          "prompt": "How do you find/like my dress?",
-          "sentence": "Wie ___ du mein Kleid?",
+          "prompt": "How do you find/like my jacket?",
+          "sentence": "Wie ___ du meine Jacke?",
           "hint": "",
           "answers": [
             "findest"
@@ -9855,8 +9797,8 @@
           "id": "L52-Q2",
           "type": "fill_blank",
           "tag": "Worksheet L52",
-          "prompt": "Does my hairstyle please you? (gefallen -> Dativ!):",
-          "sentence": "Sag mal, ___ dir meine Frisur?",
+          "prompt": "Do you like the hotel? (gefallen -> Dativ!):",
+          "sentence": "Sag mal, ___ dir das Hotel?",
           "hint": "",
           "answers": [
             "gefällt"
@@ -9868,16 +9810,16 @@
           "id": "L52-Q3",
           "type": "mcq",
           "tag": "Emphasis Check",
-          "prompt": "Strong dislike in natural German (Worksheet L52):",
+          "prompt": "Natural dislike in Goethe A1 German:",
           "audio": "",
           "audioText": "",
           "options": [
-            "Die finde ich überhaupt nicht schön.",
-            "Die finde ich sehr nicht schön.",
-            "Die finde ich viel nicht schön."
+            "Das finde ich nicht schön.",
+            "Das finde ich sehr nicht schön.",
+            "Das finde ich viel nicht schön."
           ],
           "answer": 0,
-          "explanation": "Say \"überhaupt nicht\" or \"gar nicht\" — NEVER \"sehr nicht\"!"
+          "explanation": "Say \"Das finde ich nicht schön.\" — NEVER \"sehr nicht\"!"
         },
         {
           "id": "L52-Q4",
@@ -9903,8 +9845,8 @@
           "audio": "",
           "audioText": "",
           "options": [
-            "Gefällt dir das Hemd?",
-            "Findest du das Hemd gut?"
+            "Gefällt dir die Jacke?",
+            "Findest du die Jacke gut?"
           ],
           "answer": 0,
           "explanation": "\"gefallen\" triggers Dativ (mir/dir/Ihnen); \"finden\" triggers Akkusativ!"
@@ -9913,13 +9855,13 @@
           "id": "L52-B1",
           "type": "mcq",
           "tag": "gefallen (Plural) + lieber",
-          "prompt": "Say \"I like these shoes (🟡 die Schuhe), but I prefer wearing sneakers!\"",
+          "prompt": "Say \"I like these shoes (🟡 die Schuhe), but I prefer wearing sports shoes (🔵 der Sportschuh)!\"",
           "audio": "",
           "audioText": "",
           "options": [
-            "Die Schuhe gefallen mir, aber lieber trage ich Turnschuhe!",
-            "Die Schuhe gefällt mir, aber mehr gern trage ich Turnschuhe!",
-            "Die Schuhe gefallen mich, aber am liebsten nicht trage ich sie."
+            "Die Schuhe gefallen mir, aber lieber trage ich Sportschuhe!",
+            "Die Schuhe gefällt mir, aber mehr gern trage ich Sportschuhe!",
+            "Die Schuhe gefallen mich, aber nicht trage ich sie."
           ],
           "answer": 0,
           "explanation": "Plural `die Schuhe` takes plural `gefallen` + Dative `mir`! And \"prefer\" is ALWAYS `lieber` (NEVER `mehr gern`)!"
@@ -9928,14 +9870,15 @@
           "id": "L52-Q7",
           "type": "fill_blank",
           "tag": "Activity Favorite: am liebsten",
-          "prompt": "Complete superlative favorite (\"I love eating pizza most of all!\"):",
-          "sentence": "Am ___ esse ich Pizza!",
+          "prompt": "Complete preference (\"I prefer eating cake!\") -> gern / lieber:",
+          "sentence": "Ich esse ___ Kuchen!",
           "hint": "",
           "answers": [
-            "liebsten"
+            "lieber",
+            "gern"
           ],
           "ignoreCase": false,
-          "explanation": "gern (like) -> lieber (prefer) -> am liebsten (love most)!"
+          "explanation": "gern (like) / lieber (prefer) -> ALWAYS in Goethe A1!"
         },
         {
           "id": "L52-Q8",
@@ -9956,27 +9899,26 @@
           "id": "L52-Q9",
           "type": "fill_blank",
           "tag": "Video L52 Strong Dislike",
-          "prompt": "Express strong dislike (\"I don’t like it AT ALL\"):",
-          "sentence": "Das gefällt mir ___ nicht!",
-          "hint": "über... or gar",
+          "prompt": "Express dislike cleanly using Goethe A1 (\"I don't like that.\"):",
+          "sentence": "Das gefällt ___ nicht!",
+          "hint": "Dative pronoun: to me",
           "answers": [
-            "überhaupt",
-            "gar"
+            "mir"
           ],
           "ignoreCase": true,
-          "explanation": "überhaupt nicht / gar nicht = not at all!"
+          "explanation": "gefallen + Dativ -> Das gefällt mir nicht!"
         },
         {
           "id": "L52-Q10",
           "type": "dictation",
           "tag": "Worksheet L52 Audio",
-          "prompt": "Listen & type the question asking opinion on a dress:",
+          "prompt": "Listen & type the question asking opinion on a jacket:",
           "audio": "",
-          "audioText": "Wie findest du mein Kleid?",
+          "audioText": "Wie findest du meine Jacke?",
           "hint": "Question mark at end",
           "answers": [
-            "Wie findest du mein Kleid?",
-            "Wie findest du mein Kleid"
+            "Wie findest du meine Jacke?",
+            "Wie findest du meine Jacke"
           ],
           "ignoreCase": false,
           "ignorePunctuation": true,
@@ -9995,8 +9937,8 @@
           "id": "L53-Q1",
           "type": "fill_blank",
           "tag": "Worksheet L53",
-          "prompt": "Pick \"which\" for 🔴 die Hose (Nom: \"Which pants do you like?\"):",
-          "sentence": "___ Hose gefällt dir? – Die blaue.",
+          "prompt": "Pick \"which\" for 🔴 die Tasche (Nom: \"Which bag do you like?\"):",
+          "sentence": "___ Tasche gefällt dir? – Die blaue.",
           "hint": "",
           "answers": [
             "Welche"
@@ -10047,8 +9989,8 @@
           "id": "L53-Q5",
           "type": "fill_blank",
           "tag": "Worksheet L53",
-          "prompt": "Neuter Accusative (🟢 das Kind: \"Which child do you find cute?\"):",
-          "sentence": "___ Kind findest du süß?",
+          "prompt": "Neuter Accusative (🟢 das Buch: \"Which book would you like?\"):",
+          "sentence": "___ Buch möchtest du?",
           "hint": "",
           "answers": [
             "Welches"
@@ -10060,31 +10002,31 @@
           "id": "L53-Q6",
           "type": "dictation",
           "tag": "Guide Example (L53 Worksheet)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Look how BOTH question (`Welche / Welchen`) AND short answer (`Die / Den`) match!\"):",
+          "prompt": "Listen & type (\"Welche / die blaue\"):",
           "audio": "",
-          "audioText": "Welche Hose gefällt dir?",
+          "audioText": "Welche Tasche gefällt dir?",
           "hint": "",
           "answers": [
-            "Welche Hose gefällt dir?",
-            "Welche Hose gefällt dir"
+            "Welche Tasche gefällt dir?",
+            "Welche Tasche gefällt dir"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 53 Guide: \"Welche Hose gefällt dir?\" = Look how BOTH question (`Welche / Welchen`) AND short answer (`Die / Den`) match!"
+          "explanation": "From Lesson 53 Guide: \"Welche Tasche gefällt dir?\""
         },
         {
           "id": "L53-Q7",
           "type": "dictation",
           "tag": "Guide Example (L53 Cases)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"In + Wo = Dativ Fem (`welcher`); finden + Neut = Akk Neut (`welches`)!\"):",
+          "prompt": "Listen & type (\"In welcher Stadt wohnst du und welches Buch liest du?\"):",
           "audio": "",
-          "audioText": "In welcher Stadt wohnst du und welches Kind findest du süß?",
+          "audioText": "In welcher Stadt wohnst du und welches Buch liest du?",
           "hint": "",
           "answers": [
-            "In welcher Stadt wohnst du und welches Kind findest du süß?",
-            "In welcher Stadt wohnst du und welches Kind findest du süß"
+            "In welcher Stadt wohnst du und welches Buch liest du?",
+            "In welcher Stadt wohnst du und welches Buch liest du"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 53 Guide: \"In welcher Stadt wohnst du und welches Kind findest du süß?\" = In + Wo = Dativ Fem (`welcher`); finden + Neut = Akk Neut (`welches`)!"
+          "explanation": "From Lesson 53 Guide: \"In welcher Stadt wohnst du und welches Buch liest du?\""
         },
         {
           "id": "L53-Q8",
@@ -10103,14 +10045,14 @@
           "id": "L53-Q9",
           "type": "fill_blank",
           "tag": "Neuter welch-",
-          "prompt": "Ask \"Which dress fits me?\" (🟢 das Kleid, Nom.):",
-          "sentence": "___ Kleid passt mir?",
+          "prompt": "Ask \"Which room costs 50 euros?\" (🟢 das Zimmer, Nom.):",
+          "sentence": "___ Zimmer kostet 50 Euro?",
           "hint": "neuter -es",
           "answers": [
             "Welches"
           ],
           "ignoreCase": true,
-          "explanation": "das Kleid -> Welches Kleid."
+          "explanation": "das Zimmer -> Welches Zimmer."
         },
         {
           "id": "L53-Q10",
@@ -10167,14 +10109,14 @@
           "id": "L54-Q3",
           "type": "fill_blank",
           "tag": "Worksheet L54",
-          "prompt": "Accusative 🔵 der Mantel (\"finden\": \"How do you like this coat?\"):",
-          "sentence": "Wie findest du ___ Mantel?",
+          "prompt": "Accusative 🔵 der Tisch (\"finden\": \"How do you like this table?\"):",
+          "sentence": "Wie findest du ___ Tisch?",
           "hint": "",
           "answers": [
             "diesen"
           ],
           "ignoreCase": false,
-          "explanation": "Akkusativ masculine -> diesen Mantel."
+          "explanation": "Akkusativ masculine -> diesen Tisch."
         },
         {
           "id": "L54-Q4",
@@ -10193,7 +10135,7 @@
           "id": "L54-Q5",
           "type": "mcq",
           "tag": "Fixed Time Chunk",
-          "prompt": "Complete \"This year\" (🟢 das Jahr): \"___ Jahr möchte ich eine Weltreise machen.\"",
+          "prompt": "Complete \"This year\" (🟢 das Jahr): \"___ Jahr möchte ich eine Reise machen.\"",
           "audio": "",
           "audioText": "",
           "options": [
@@ -10223,27 +10165,27 @@
           "id": "L54-Q7",
           "type": "fill_blank",
           "tag": "Video L54 Masc Dat",
-          "prompt": "Preposition \"zu\" takes Dative (\"What matches with this sweater?\", 🔵 der Pullover):",
-          "sentence": "Was passt zu ___ Pullover?",
+          "prompt": "Preposition \"auf\" (static Wo?) takes Dative (\"What is on this table?\", 🔵 der Tisch):",
+          "sentence": "Was steht auf ___ Tisch?",
           "hint": "m. Dat ending -em",
           "answers": [
             "diesem"
           ],
           "ignoreCase": true,
-          "explanation": "zu + Dative masculine -> diesem Pullover."
+          "explanation": "auf + Dative masculine -> diesem Tisch."
         },
         {
           "id": "L54-Q8",
           "type": "fill_blank",
           "tag": "Video L54 Fem Dat",
-          "prompt": "Preposition \"zu\" takes Dative (\"What goes with this blouse?\", 🔴 die Bluse):",
-          "sentence": "Was passt zu ___ Bluse?",
+          "prompt": "Preposition \"zu\" takes Dative (\"What goes with this jacket?\", 🔴 die Jacke):",
+          "sentence": "Was passt zu ___ Jacke?",
           "hint": "f. Dat ending -er",
           "answers": [
             "dieser"
           ],
           "ignoreCase": true,
-          "explanation": "zu + Dative feminine -> dieser Bluse."
+          "explanation": "zu + Dative feminine -> dieser Jacke."
         },
         {
           "id": "L54-Q9",
@@ -10312,15 +10254,16 @@
         {
           "id": "L55-Q3",
           "type": "fill_blank",
-          "tag": "Worksheet L55",
-          "prompt": "Ask \"Would you like to try this on?\":",
+          "tag": "Goethe A1 Shop Choice",
+          "prompt": "Say \"Would you like to buy this one?\" (das Kaufhaus / Buch):",
           "sentence": "Möchten Sie dieses ___?",
           "hint": "",
           "answers": [
-            "anprobieren"
+            "kaufen",
+            "nehmen"
           ],
           "ignoreCase": false,
-          "explanation": "Inseparable after modal -> \"anprobieren\" at the end."
+          "explanation": "After modal möchten -> infinitive kaufen / nehmen at the end!"
         },
         {
           "id": "L55-Q4",
@@ -10336,18 +10279,18 @@
           ],
           "ignoreCase": false,
           "ignorePunctuation": true,
-          "explanation": "\"es\" refers to 🟢 das Kleid."
+          "explanation": "\"es\" refers to 🟢 das Buch."
         },
         {
           "id": "L55-Q5",
           "type": "lesen",
           "tag": "Goethe Lesen (Kaufhaus Sign)",
           "passage": "Aufzug-Schild: \"2. OG: Damenmode & Kleider | 3. OG: Herrenmode & Schuhe | EG: Kasse & Information\"",
-          "prompt": "Wo finden Sie ein Kleid für eine Hochzeit?",
+          "prompt": "Wo finden Sie ein Jacke für eine Hochzeit?",
           "options": [
             "Im 2. OG",
             "Im 3. OG",
-            "Im Erdgeschoss (EG)"
+            "Im ersten Stock (EG)"
           ],
           "answer": 0,
           "explanation": "Kleider (dresses) & Damenmode are on the 2nd upper floor (\"2. OG\")."
@@ -10355,18 +10298,17 @@
         {
           "id": "L55-Q6",
           "type": "dictation",
-          "tag": "Just Browsing Chunk",
-          "prompt": "Listen and type how to politely tell a clerk \"Thanks, I am just looking!\":",
+          "tag": "Just Looking (Goethe A1)",
+          "prompt": "Listen and type how to politely tell a clerk \"No thanks, I don't buy anything here!\":",
           "audio": "",
-          "audioText": "Danke, ich schaue nur!",
+          "audioText": "Nein danke, ich möchte heute nichts kaufen.",
           "hint": "",
           "answers": [
-            "Danke, ich schaue nur!",
-            "Danke, ich schaue nur",
-            "Danke ich schaue nur"
+            "Nein danke, ich möchte heute nichts kaufen.",
+            "Nein danke, ich möchte heute nichts kaufen"
           ],
           "ignoreCase": false,
-          "explanation": "Super natural everyday shop German!"
+          "explanation": "100% Goethe A1 words: \"Nein danke, ich möchte heute nichts kaufen.\""
         },
         {
           "id": "L55-Q7",
@@ -10391,26 +10333,27 @@
           "audio": "",
           "audioText": "",
           "options": [
-            "die Hose",
-            "das Kleid",
-            "der Rock (skirt!)",
-            "die Bluse"
+            "die Jacke",
+            "das Buch",
+            "der Schuh (shoe!)",
+            "die Tasche"
           ],
           "answer": 2,
-          "explanation": "der Rock (skirt), der Pullover, der Mantel, and der Schuh are masculine!"
+          "explanation": "🔵 der Schuh (shoe) and 🔵 der Tisch / der Koffer are masculine!"
         },
         {
           "id": "L55-Q9",
           "type": "fill_blank",
-          "tag": "Fitting Room Verb",
-          "prompt": "Ask the clerk \"Where can I try this on?\"",
-          "sentence": "Wo kann ich das ___?",
-          "hint": "separable verb from L55",
+          "tag": "Department Store Paying",
+          "prompt": "Ask the clerk \"Where must I pay?\"",
+          "sentence": "Wo muss ich ___?",
+          "hint": "verb from Goethe A1: bezahlen / zahlen",
           "answers": [
-            "anprobieren"
+            "bezahlen",
+            "zahlen"
           ],
           "ignoreCase": true,
-          "explanation": "anprobieren = to try on (clothes/shoes)!"
+          "explanation": "Verbatim Goethe A1 PDF: \"Wo muss ich bezahlen?\""
         },
         {
           "id": "L55-Q10",
@@ -10468,7 +10411,7 @@
           "type": "fill_blank",
           "tag": "Worksheet L56",
           "prompt": "Ask duration:",
-          "sentence": "Wie lange ___ die Fahrt bis dahin?",
+          "sentence": "Wie lange ___ die Fahrt bis zum Bahnhof?",
           "hint": "",
           "answers": [
             "dauert"
@@ -10480,14 +10423,14 @@
           "id": "L56-Q4",
           "type": "fill_blank",
           "tag": "Worksheet L56",
-          "prompt": "Ask to be dropped off up ahead:",
-          "sentence": "Sie können mich da vorne ___.",
+          "prompt": "Ask the taxi driver to stop here at the corner (aussteigen):",
+          "sentence": "Hier möchte ich ___.",
           "hint": "",
           "answers": [
-            "rauslassen"
+            "aussteigen"
           ],
           "ignoreCase": false,
-          "explanation": "\"rauslassen\" = let out / drop off (colloquial everyday for herauslassen!)."
+          "explanation": "aussteigen = to get out (of taxi/bus/train)!"
         },
         {
           "id": "L56-Q5",
@@ -10509,31 +10452,32 @@
           "id": "L56-Q6",
           "type": "dictation",
           "tag": "Guide Example (L56 Worksheet)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Standard polite opener!\"):",
+          "prompt": "Listen & type (\"Standard polite opener!\"):",
           "audio": "",
-          "audioText": "Entschuldigen Sie, sind Sie frei? Können Sie mich zum Hauptbahnhof fahren?",
+          "audioText": "Entschuldigen Sie, sind Sie frei? Können Sie mich zum Bahnhof fahren?",
           "hint": "",
           "answers": [
-            "Entschuldigen Sie, sind Sie frei? Können Sie mich zum Hauptbahnhof fahren?",
-            "Entschuldigen Sie, sind Sie frei? Können Sie mich zum Hauptbahnhof fahren"
+            "Entschuldigen Sie, sind Sie frei? Können Sie mich zum Bahnhof fahren?",
+            "Entschuldigen Sie, sind Sie frei? Können Sie mich zum Bahnhof fahren"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 56 Guide: \"Entschuldigen Sie, sind Sie frei? Können Sie mich zum Hauptbahnhof fahren?\" = Standard polite opener!"
+          "explanation": "From Lesson 56 Guide: \"Entschuldigen Sie, sind Sie frei? Können Sie mich zum Bahnhof fahren?\""
         },
         {
           "id": "L56-Q7",
           "type": "dictation",
           "tag": "Guide Example (Street German)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Tipping smoothly without awkward silence!\"):",
+          "prompt": "Listen & type (\"Clean directions & fare\"):",
           "audio": "",
-          "audioText": "Sie können mich da vorne rechts rauslassen. Das macht 10,20 €",
+          "audioText": "Fahren Sie bitte hier rechts! Das macht zehn Euro zwanzig.",
           "hint": "",
           "answers": [
-            "Sie können mich da vorne rechts rauslassen. Das macht 10,20 €",
-            "Sie können mich da vorne rechts rauslassen. Das macht 10,20 €"
+            "Fahren Sie bitte hier rechts! Das macht zehn Euro zwanzig.",
+            "Fahren Sie bitte hier rechts! Das macht zehn Euro zwanzig",
+            "Fahren Sie bitte hier rechts! Das macht 10,20 Euro."
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 56 Guide: \"Sie können mich da vorne rechts rauslassen. Das macht 10,20 €\" = Tipping smoothly without awkward silence!"
+          "explanation": "From Lesson 56 Guide: \"Fahren Sie bitte hier rechts!\""
         },
         {
           "id": "L56-Q8",
@@ -10565,17 +10509,17 @@
           "id": "L56-Q10",
           "type": "dictation",
           "tag": "Worksheet L56 Listening",
-          "prompt": "Listen & type the polite drop-off sentence (\"You can let me out right up ahead\"):",
+          "prompt": "Listen & type (\"I would like to get out here.\"):",
           "audio": "",
-          "audioText": "Sie können mich da vorne rauslassen.",
-          "hint": "Ends in rauslassen.",
+          "audioText": "Ich möchte hier aussteigen.",
+          "hint": "Ends in aussteigen.",
           "answers": [
-            "Sie können mich da vorne rauslassen.",
-            "Sie können mich da vorne rauslassen"
+            "Ich möchte hier aussteigen.",
+            "Ich möchte hier aussteigen"
           ],
           "ignoreCase": false,
           "ignorePunctuation": true,
-          "explanation": "rauslassen = street spoken version of \"aussteigen lassen\"!"
+          "explanation": "aussteigen = to get out of a vehicle!"
         }
       ]
     },
@@ -10635,7 +10579,7 @@
           "id": "L57-Q4",
           "type": "mcq",
           "tag": "Worksheet L57",
-          "prompt": "Zuerst trinken wir Tee und ___ eine Cola.",
+          "prompt": "Wir trinken Tee und ___ einen Saft.",
           "audio": "",
           "audioText": "",
           "options": [
@@ -10644,7 +10588,7 @@
             "nie"
           ],
           "answer": 0,
-          "explanation": "Sequence pair: \"Zuerst ... und dann ...\"."
+          "explanation": "\"... und dann ...\" connects steps in sequence."
         },
         {
           "id": "L57-Q5",
@@ -10694,16 +10638,16 @@
           "id": "L57-Q8",
           "type": "dictation",
           "tag": "Guide Example (L57 Worksheet)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Clean sequence + `-s` habit with V2 inversion!\"):",
+          "prompt": "Listen & type (\"Clean sequence + -s habit!\"):",
           "audio": "",
-          "audioText": "Zuerst trinken wir Tee und dann eine Cola. Samstags gehe ich einkaufen.",
+          "audioText": "Wir trinken Tee und dann einen Saft. Samstags gehe ich einkaufen.",
           "hint": "",
           "answers": [
-            "Zuerst trinken wir Tee und dann eine Cola. Samstags gehe ich einkaufen.",
-            "Zuerst trinken wir Tee und dann eine Cola. Samstags gehe ich einkaufen"
+            "Wir trinken Tee und dann einen Saft. Samstags gehe ich einkaufen.",
+            "Wir trinken Tee und dann einen Saft. Samstags gehe ich einkaufen"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 57 Guide: \"Zuerst trinken wir Tee und dann eine Cola. Samstags gehe ich einkaufen.\" = Clean sequence + `-s` habit with V2 inversion!"
+          "explanation": "From Lesson 57 Guide: \"Wir trinken Tee und dann einen Saft. Samstags gehe ich einkaufen.\""
         },
         {
           "id": "L57-Q9",
@@ -10750,27 +10694,27 @@
           "id": "L58-Q1",
           "type": "fill_blank",
           "tag": "Worksheet L58",
-          "prompt": "Answer the phone professionally:",
-          "sentence": "Guten Tag. Anja Neumann am ___.",
+          "prompt": "Answer a phone call politely (Goethe A1 PDF):",
+          "sentence": "Guten Tag. ___ ist Eva Müller.",
           "hint": "",
           "answers": [
-            "Apparat"
+            "Hier"
           ],
           "ignoreCase": false,
-          "explanation": "\"... am Apparat\" = speaking!"
+          "explanation": "Verbatim Goethe A1 Phone PDF: \"Hier ist 06131-553221, Pamela Linke.\""
         },
         {
           "id": "L58-Q2",
           "type": "fill_blank",
           "tag": "Worksheet L58",
-          "prompt": "Ask if the caller wants to leave a message:",
-          "sentence": "Möchten Sie eine Nachricht ___?",
+          "prompt": "Ask the caller to speak on the answering machine (der ___):",
+          "sentence": "Sprechen Sie bitte auf den ___.",
           "hint": "",
           "answers": [
-            "hinterlassen"
+            "Anrufbeantworter"
           ],
           "ignoreCase": false,
-          "explanation": "🔴 die Nachricht hinterlassen = leave a message."
+          "explanation": "🔵 der Anrufbeantworter = answering machine (100% Goethe A1 Wortliste!)."
         },
         {
           "id": "L58-Q3",
@@ -10794,8 +10738,8 @@
           "audioText": "",
           "options": [
             "Auf Wiederhören!",
-            "Auf Wiederlesen!",
-            "Keine Ahnung!"
+            "Auf Wiedertreffen!",
+            "Guten Tag!"
           ],
           "answer": 0,
           "explanation": "WiederHÖREN = hear you again (phone/radio)!"
@@ -10804,17 +10748,17 @@
           "id": "L58-Q5",
           "type": "dictation",
           "tag": "Audio Spelling",
-          "prompt": "Listen and type \"I’ll transfer/connect you\" (3 words):",
+          "prompt": "Listen and type \"I will call later\" (4 words):",
           "audio": "",
-          "audioText": "Ich verbinde Sie",
-          "hint": "Capital S on Sie!",
+          "audioText": "Ich rufe später an",
+          "hint": "Separable anrufen!",
           "answers": [
-            "Ich verbinde Sie",
-            "Ich verbinde Sie."
+            "Ich rufe später an",
+            "Ich rufe später an."
           ],
           "ignoreCase": false,
           "ignorePunctuation": true,
-          "explanation": "Am Telefon standard: \"Einen Moment, bitte. Ich verbinde Sie.\""
+          "explanation": "anrufen splits cleanly: Ich rufe später an."
         },
         {
           "id": "L58-Q6",
@@ -10835,31 +10779,31 @@
           "id": "L58-Q7",
           "type": "dictation",
           "tag": "Guide Example (L58 Script)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Classic office phone opening!\"):",
+          "prompt": "Listen & type (\"Classic polite phone opening!\")",
           "audio": "",
-          "audioText": "Guten Tag. Anja Neumann am Apparat. Was kann ich für Sie tun?",
+          "audioText": "Guten Tag. Hier ist Eva Müller. Was kann ich für Sie tun?",
           "hint": "",
           "answers": [
-            "Guten Tag. Anja Neumann am Apparat. Was kann ich für Sie tun?",
-            "Guten Tag. Anja Neumann am Apparat. Was kann ich für Sie tun"
+            "Guten Tag. Hier ist Eva Müller. Was kann ich für Sie tun?",
+            "Guten Tag. Hier ist Eva Müller. Was kann ich für Sie tun"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 58 Guide: \"Guten Tag. Anja Neumann am Apparat. Was kann ich für Sie tun?\" = Classic office phone opening!"
+          "explanation": "From Lesson 58 Guide: \"Guten Tag. Hier ist Eva Müller. Was kann ich für Sie tun?\""
         },
         {
           "id": "L58-Q8",
           "type": "dictation",
           "tag": "Guide Example (L58 Model)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Message (`ihr` = Dativ to her!) + `nochmal anrufen` + phone goodbye!\"):",
+          "prompt": "Listen & type (\"Message + anrufen + phone goodbye!\")",
           "audio": "",
-          "audioText": "Sagen Sie ihr bitte, mein Sohn ist krank. Ich rufe später nochmal an. Auf Wiederhören!",
+          "audioText": "Sagen Sie ihr bitte, mein Sohn ist krank. Ich rufe später an. Auf Wiederhören!",
           "hint": "",
           "answers": [
-            "Sagen Sie ihr bitte, mein Sohn ist krank. Ich rufe später nochmal an. Auf Wiederhören!",
-            "Sagen Sie ihr bitte, mein Sohn ist krank. Ich rufe später nochmal an. Auf Wiederhören"
+            "Sagen Sie ihr bitte, mein Sohn ist krank. Ich rufe später an. Auf Wiederhören!",
+            "Sagen Sie ihr bitte, mein Sohn ist krank. Ich rufe später an. Auf Wiederhören"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 58 Guide: \"Sagen Sie ihr bitte, mein Sohn ist krank. Ich rufe später nochmal an. Auf Wiederhören!\" = Message (`ihr` = Dativ to her!) + `nochmal anrufen` + phone goodbye!"
+          "explanation": "From Lesson 58 Guide: \"Sagen Sie ihr bitte, mein Sohn ist krank. Ich rufe später an. Auf Wiederhören!\""
         },
         {
           "id": "L58-Q9",
@@ -10878,17 +10822,17 @@
           "id": "L58-Q10",
           "type": "dictation",
           "tag": "Video L58 Connecting",
-          "prompt": "Listen & type what the receptionist says before transferring your call:",
+          "prompt": "Listen & type what the answering machine says (Goethe A1 PDF):",
           "audio": "",
-          "audioText": "Einen Moment, bitte. Ich verbinde Sie.",
+          "audioText": "Einen Moment, bitte. Wann kann ich Sie anrufen?",
           "hint": "Two short sentences",
           "answers": [
-            "Einen Moment, bitte. Ich verbinde Sie.",
-            "Einen Moment, bitte. Ich verbinde Sie"
+            "Einen Moment, bitte. Wann kann ich Sie anrufen?",
+            "Einen Moment, bitte. Wann kann ich Sie anrufen"
           ],
           "ignoreCase": false,
           "ignorePunctuation": true,
-          "explanation": "verbinden = to connect / put someone through."
+          "explanation": "100% Goethe A1 Wortliste: \"Wann kann ich Sie anrufen?\""
         }
       ]
     },
@@ -10916,14 +10860,14 @@
           "id": "L59-Q2",
           "type": "fill_blank",
           "tag": "Worksheet L59",
-          "prompt": "Doctor writes a prescription:",
-          "sentence": "Ich ___ Ihnen Medikamente.",
+          "prompt": "Pharmacy pickup sentence (\"You get this medicine in the pharmacy.\"):",
+          "sentence": "Dieses Medikament ___ Sie in der Apotheke.",
           "hint": "",
           "answers": [
-            "verschreibe"
+            "bekommen"
           ],
           "ignoreCase": false,
-          "explanation": "\"verschreiben\" -> Ich verschreibe Ihnen Medikamente."
+          "explanation": "Verbatim Goethe A1 PDF: \"Dieses Medikament bekommen Sie in der Apotheke.\""
         },
         {
           "id": "L59-Q3",
@@ -10942,23 +10886,23 @@
           "id": "L59-Q4",
           "type": "dictation",
           "tag": "Audio Spelling",
-          "prompt": "Listen and type \"Get well soon!\" (2 words):",
+          "prompt": "Listen and type \"All the best!\" (2 words):",
           "audio": "",
-          "audioText": "Gute Besserung",
-          "hint": "Capital G & B, double s!",
+          "audioText": "Alles Gute!",
+          "hint": "Capital A & G!",
           "answers": [
-            "Gute Besserung",
-            "Gute Besserung!"
+            "Alles Gute!",
+            "Alles Gute"
           ],
           "ignoreCase": false,
           "ignorePunctuation": true,
-          "explanation": "Standard sympathetic wish for anyone sick."
+          "explanation": "Official Goethe A1 PDF phrase: Alles Gute!"
         },
         {
           "id": "L59-Q5",
           "type": "lesen",
           "tag": "Goethe Lesen (Praxis Sign)",
-          "passage": "Schild an der Arztpraxis: \"Sprechstunde: Mo–Do 8–12 & 14–17 Uhr. Freitag nur vormittags!\"",
+          "passage": "Schild an der Praxis: \"Arzt: Montag bis Donnerstag 8–12 & 14–17 Uhr. Freitag nur vormittags!\"",
           "prompt": "Richtig oder Falsch: Am Freitagnachmittag um 15 Uhr können Sie zum Arzt gehen.",
           "options": [
             "Richtig",
@@ -10986,16 +10930,16 @@
           "id": "L59-Q7",
           "type": "dictation",
           "tag": "Guide Example (Prescription)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Formal Sie imperatives!\"):",
+          "prompt": "Listen & type (\"Formal Sie imperatives!\")",
           "audio": "",
-          "audioText": "Nehmen Sie die Tabletten dreimal am Tag und bleiben Sie im Bett!",
+          "audioText": "Nehmen Sie das Medikament und bleiben Sie im Bett!",
           "hint": "",
           "answers": [
-            "Nehmen Sie die Tabletten dreimal am Tag und bleiben Sie im Bett!",
-            "Nehmen Sie die Tabletten dreimal am Tag und bleiben Sie im Bett"
+            "Nehmen Sie das Medikament und bleiben Sie im Bett!",
+            "Nehmen Sie das Medikament und bleiben Sie im Bett"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 59 Guide: \"Nehmen Sie die Tabletten dreimal am Tag und bleiben Sie im Bett!\" = Formal Sie imperatives!"
+          "explanation": "From Lesson 59 Guide: \"Nehmen Sie das Medikament und bleiben Sie im Bett!\""
         },
         {
           "id": "L59-Q8",
@@ -11005,10 +10949,10 @@
           "audio": "",
           "audioText": "",
           "options": [
-            "die Tablette",
-            "die Arztpraxis",
-            "das Rezept",
-            "die Salbe"
+            "die Medikament",
+            "die Praxis",
+            "das Medikament",
+            "die Medikament"
           ],
           "answer": 2,
           "explanation": "🟢 das Rezept (die Rezepte) means both prescription (at Apotheke) and recipe!"
@@ -11017,14 +10961,14 @@
           "id": "L59-Q9",
           "type": "fill_blank",
           "tag": "Video L59 Appointment Verb",
-          "prompt": "Complete the formal phrase for booking a doctor appointment:",
+          "prompt": "Complete the phrase for making a doctor appointment (\"make an appointment\"):",
           "sentence": "Ich möchte gern einen Termin ___.",
-          "hint": "starts with ver-",
+          "hint": "verb: machen",
           "answers": [
-            "vereinbaren"
+            "machen"
           ],
           "ignoreCase": true,
-          "explanation": "einen Termin vereinbaren = to arrange/book an appointment."
+          "explanation": "Verbatim Goethe A1 PDF: \"Am besten machen wir sofort einen Termin.\""
         },
         {
           "id": "L59-Q10",
@@ -11102,7 +11046,7 @@
           "audioText": "",
           "options": [
             "Mit freundlichen Grüßen",
-            "Tschüssi, dein Freund",
+            "Tschüss, dein Freund",
             "Bis später!"
           ],
           "answer": 0,
@@ -11166,27 +11110,27 @@
           "tag": "Guide Example (L60 Exam Model)",
           "prompt": "Listen & type the complete German sentence taught in this lesson (\"Direct polite question + formal ending!\"):",
           "audio": "",
-          "audioText": "Was kostet das pro Nacht? Bitte schicken Sie mir eine Antwort. Mit freundlichen Grüßen",
+          "audioText": "Was kostet das für eine Nacht? Bitte schicken Sie mir eine Antwort. Mit freundlichen Grüßen",
           "hint": "",
           "answers": [
-            "Was kostet das pro Nacht? Bitte schicken Sie mir eine Antwort. Mit freundlichen Grüßen",
-            "Was kostet das pro Nacht? Bitte schicken Sie mir eine Antwort. Mit freundlichen Grüßen"
+            "Was kostet das für eine Nacht? Bitte schicken Sie mir eine Antwort. Mit freundlichen Grüßen",
+            "Was kostet das für eine Nacht? Bitte schicken Sie mir eine Antwort. Mit freundlichen Grüßen"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 60 Guide: \"Was kostet das pro Nacht? Bitte schicken Sie mir eine Antwort. Mit freundlichen Grüßen\" = Direct polite question + formal ending!"
+          "explanation": "From Lesson 60 Guide: \"Was kostet das für eine Nacht? Bitte schicken Sie mir eine Antwort. Mit freundlichen Grüßen\""
         },
         {
           "id": "L60-Q8",
           "type": "fill_blank",
-          "tag": "Video L60 Pet Question",
-          "prompt": "Ask a hotel \"Are pets allowed?\" (from Video L60):",
-          "sentence": "Sind ___ erlaubt?",
-          "hint": "compound noun: Haus + Tiere",
+          "tag": "Hotel Pet Question",
+          "prompt": "Ask a hotel \"Is a dog allowed here?\" (der ___):",
+          "sentence": "Ist mein ___ erlaubt?",
+          "hint": "animal in Goethe A1 PDF: der Hund",
           "answers": [
-            "Haustiere"
+            "Hund"
           ],
           "ignoreCase": true,
-          "explanation": "das Haustier -> Pl. die Haustiere."
+          "explanation": "🔵 der Hund = dog (100% Goethe A1 Wortliste!)."
         },
         {
           "id": "L60-Q9",
@@ -11263,16 +11207,16 @@
           "id": "L61-Q3",
           "type": "dictation",
           "tag": "Audio Spelling",
-          "prompt": "Listen and type the word for \"surname / last name\" (Capital N!):",
+          "prompt": "Listen and type the official Goethe A1 word for \"surname / last name\" (Capital F!):",
           "audio": "",
-          "audioText": "Nachname",
-          "hint": "🔵 der Nachname",
+          "audioText": "Familienname",
+          "hint": "🔵 der Familienname",
           "answers": [
-            "Nachname"
+            "Familienname"
           ],
           "ignoreCase": false,
           "ignorePunctuation": true,
-          "explanation": "Vorname = First name, Nachname / Familienname = Surname."
+          "explanation": "Vorname = First name, Familienname = Surname (Goethe A1 Wortliste)."
         },
         {
           "id": "L61-Q4",
@@ -11293,10 +11237,10 @@
           "type": "schreiben_form",
           "tag": "Goethe Schreiben Teil 1",
           "prompt": "Goethe Schreiben Teil 1 Simulation (5 Gaps)",
-          "scenario": "Scenario: \"Ihre Freundin Martha Müller (aus Italien, Kellnerin von Beruf) fährt mit 2 Freundinnen (zusammen 3 Personen) nach Köln. Sie möchte am 12.08. ankommen und mit Kreditkarte bezahlen.\"",
+          "scenario": "Scenario: \"Ihre Freundin Eva Müller (aus Italien, Ärztin von Beruf) fährt mit 2 Freundinnen (zusammen 3 Personen) nach Köln. Sie möchte am 12.08. ankommen und mit Kreditkarte bezahlen.\"",
           "fields": [
             {
-              "label": "1. Nachname:",
+              "label": "1. Familienname:",
               "placeholder": "Surname",
               "answers": [
                 "Müller"
@@ -11307,7 +11251,7 @@
               "label": "2. Vorname:",
               "placeholder": "First name",
               "answers": [
-                "Martha"
+                "Eva"
               ]
             },
             {
@@ -11321,16 +11265,16 @@
               "hint": "From Italy"
             },
             {
-              "label": "4. Anzahl der Personen:",
+              "label": "4. Anzahl (Personen):",
               "placeholder": "Number",
               "answers": [
                 "3",
                 "drei"
               ],
-              "hint": "Martha + 2 friends!"
+              "hint": "Eva + 2 friends!"
             },
             {
-              "label": "5. Zahlungsart (bar / Kreditkarte):",
+              "label": "5. Zahlen (bar / Kreditkarte):",
               "placeholder": "Payment method",
               "answers": [
                 "Kreditkarte",
@@ -11344,15 +11288,14 @@
           "id": "L61-Q6",
           "type": "fill_blank",
           "tag": "Form Field: ZIP Code",
-          "prompt": "What German abbreviation stands for Postal / ZIP Code on every form?",
-          "sentence": "___ = Postleitzahl",
+          "prompt": "What 12-letter compound word means Postal / ZIP Code on every German form? (die ___)",
+          "sentence": "Wie ist Ihre ___?",
           "hint": "",
           "answers": [
-            "PLZ",
-            "plz"
+            "Postleitzahl"
           ],
           "ignoreCase": false,
-          "explanation": "PLZ = Postleitzahl (e.g. 50667 Köln)."
+          "explanation": "🔴 die Postleitzahl (Verbatim PDF: 'Wie ist Ihre Postleitzahl?')."
         },
         {
           "id": "L61-Q7",
@@ -11390,14 +11333,14 @@
           "id": "L61-Q9",
           "type": "fill_blank",
           "tag": "Worksheet L61",
-          "prompt": "Write the German word for \"destination\" on a travel form (🟢 das ___):",
-          "sentence": "Ihr ___ ist Köln.",
-          "hint": "Reise + ziel",
+          "prompt": "Write the German word for \"surname / family name\" (🔵 der ___):",
+          "sentence": "Mein ___ ist Müller.",
+          "hint": "Familien + name",
           "answers": [
-            "Reiseziel"
+            "Familienname"
           ],
           "ignoreCase": true,
-          "explanation": "das Reiseziel = travel destination."
+          "explanation": "🔵 der Familienname = surname."
         },
         {
           "id": "L61-Q10",
@@ -11425,16 +11368,16 @@
           "id": "L62-Q1",
           "type": "mcq",
           "tag": "Worksheet L62 (Article Check)",
-          "prompt": "Select the exact article + noun for \"parcel/package\":",
+          "prompt": "Select the exact article + noun for \"letter\":",
           "audio": "",
           "audioText": "",
           "options": [
-            "das Paket",
-            "der Paket",
-            "die Paket"
+            "der Brief",
+            "das Brief",
+            "die Brief"
           ],
           "answer": 0,
-          "explanation": "🟢 das Paket (die Pakete)."
+          "explanation": "🔵 der Brief (die Briefe)."
         },
         {
           "id": "L62-Q2",
@@ -11455,31 +11398,31 @@
           "id": "L62-Q3",
           "type": "mcq",
           "tag": "Worksheet L62 (Article Check)",
-          "prompt": "Select the exact article + noun for \"mailbox\":",
+          "prompt": "Select the exact article + noun for \"postage stamp\" (der Brief + die Marke):",
           "audio": "",
           "audioText": "",
           "options": [
-            "der Briefkasten",
-            "das Briefkasten",
-            "die Briefkasten"
+            "die Briefmarke",
+            "der Briefmarke",
+            "das Briefmarke"
           ],
           "answer": 0,
-          "explanation": "Compound nouns ALWAYS copy the LAST word’s gender: 🔵 der Kasten -> 🔵 der Briefkasten!"
+          "explanation": "Compound nouns ALWAYS copy the LAST word’s gender: 🔴 die Marke -> 🔴 die Briefmarke!"
         },
         {
           "id": "L62-Q4",
           "type": "dictation",
           "tag": "Audio Spelling",
-          "prompt": "Listen and type the noun \"parcel courier\" with article (2 words: der ___):",
+          "prompt": "Listen and type the noun \"the recipient\" with article (2 words: der ___):",
           "audio": "",
-          "audioText": "der Paketbote",
-          "hint": "🔵 der Paketbote",
+          "audioText": "der Empfänger",
+          "hint": "🔵 der Empfänger",
           "answers": [
-            "der Paketbote"
+            "der Empfänger"
           ],
           "ignoreCase": false,
           "ignorePunctuation": true,
-          "explanation": "🔵 der Paketbote (die Paketboten)."
+          "explanation": "🔵 der Empfänger = recipient (opposite of 🔵 der Absender)."
         },
         {
           "id": "L62-Q5",
@@ -11499,58 +11442,58 @@
         {
           "id": "L62-Q6",
           "type": "fill_blank",
-          "tag": "Registered Mail Chunk",
-          "prompt": "Send an important contract as registered mail (\"As registered mail, please!\"):",
-          "sentence": "Als ___, bitte!",
+          "tag": "Postal Stamp Chunk",
+          "prompt": "Buy a stamp at the post office (\"for this ___\"):",
+          "sentence": "Ich brauche eine Briefmarke für diesen ___.",
           "hint": "",
           "answers": [
-            "Einschreiben"
+            "Brief"
           ],
           "ignoreCase": false,
-          "explanation": "Als Einschreiben, bitte! = Registered/signed-for mail."
+          "explanation": "🔵 der Brief -> für diesen Brief!"
         },
         {
           "id": "L62-Q7",
           "type": "dictation",
           "tag": "Guide Example (L62 Grammar + Vocab)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"der Briefkasten (Akk: der stays? Wait -> Nominative after ist!) · eine Briefmarke · für diesen Brief (Akk!).\"):",
+          "prompt": "Listen & type (\"Wo ist die Post, bitte?...\")",
           "audio": "",
-          "audioText": "Wo ist hier der nächste Briefkasten? Ich brauche auch eine Briefmarke für diesen Brief.",
+          "audioText": "Wo ist die Post, bitte? Ich brauche auch eine Briefmarke für diesen Brief.",
           "hint": "",
           "answers": [
-            "Wo ist hier der nächste Briefkasten? Ich brauche auch eine Briefmarke für diesen Brief.",
-            "Wo ist hier der nächste Briefkasten? Ich brauche auch eine Briefmarke für diesen Brief"
+            "Wo ist die Post, bitte? Ich brauche auch eine Briefmarke für diesen Brief.",
+            "Wo ist die Post, bitte? Ich brauche auch eine Briefmarke für diesen Brief"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 62 Guide: \"Wo ist hier der nächste Briefkasten? Ich brauche auch eine Briefmarke für diesen Brief.\" = der Briefkasten (Akk: der stays? Wait -> Nominative after ist!) · eine Briefmarke · für diesen Brief (Akk!)."
+          "explanation": "From Lesson 62 Guide: \"Wo ist die Post, bitte? Ich brauche auch eine Briefmarke für diesen Brief.\""
         },
         {
           "id": "L62-Q8",
           "type": "dictation",
           "tag": "Guide Example (L62 Worksheet)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"🔵 der Paketbote · 🟢 das Paket!\"):",
+          "prompt": "Listen & type (\"The teacher receives an important letter today.\")",
           "audio": "",
-          "audioText": "Der Paketbote bringt heute ein großes Paket.",
+          "audioText": "Der Lehrer bekommt heute einen wichtigen Brief.",
           "hint": "",
           "answers": [
-            "Der Paketbote bringt heute ein großes Paket.",
-            "Der Paketbote bringt heute ein großes Paket"
+            "Der Lehrer bekommt heute einen wichtigen Brief.",
+            "Der Lehrer bekommt heute einen wichtigen Brief"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 62 Guide: \"Der Paketbote bringt heute ein großes Paket.\" = 🔵 der Paketbote · 🟢 das Paket!"
+          "explanation": "From Lesson 62 Guide: \"Der Lehrer bekommt heute einen wichtigen Brief.\""
         },
         {
           "id": "L62-Q9",
           "type": "fill_blank",
-          "tag": "Registered Mail Tip",
-          "prompt": "To prove legally that Deutsche Post delivered your contract cancellation, send it per:",
-          "sentence": "Schicken Sie die Kündigung als ___!",
-          "hint": "12 letters, neuter",
+          "tag": "Sender vs Recipient",
+          "prompt": "Your name is written on the letter, so you are the recipient (🔵 der ___):",
+          "sentence": "Auf dem Brief steht dein Name, also bist du der ___.",
+          "hint": "starts with E-",
           "answers": [
-            "Einschreiben"
+            "Empfänger"
           ],
           "ignoreCase": true,
-          "explanation": "das Einschreiben = registered mail with delivery proof!"
+          "explanation": "Verbatim Goethe A1 PDF: \"Auf dem Brief steht dein Name, also bist du der Empfänger.\""
         },
         {
           "id": "L62-Q10",
@@ -11574,7 +11517,7 @@
       "lessonNum": 63,
       "moduleNum": 9,
       "exam_tag": "The Bank (Auf der Bank)",
-      "intro": "Essential relocation & A1 vocabulary: Konto eröffnen, Geld überweisen, Kontoauszug, IBAN.",
+      "intro": "Essential relocation & A1 banking vocabulary: Bank, Konto, Geld überweisen, bar zahlen, Kreditkarte.",
       "ai_prompt": "/test-me quick L63",
       "exercises": [
         {
@@ -11593,134 +11536,134 @@
         {
           "id": "L63-Q2",
           "type": "mcq",
-          "tag": "Worksheet L63",
-          "prompt": "What is \"🔵 der Kontoauszug\"?",
+          "tag": "Goethe A1 Bank Word",
+          "prompt": "What does \"Geld auf ein Konto überweisen\" mean?",
           "audio": "",
           "audioText": "",
           "options": [
-            "Paper/PDF showing your bank balance & transactions",
-            "A savings account",
-            "A credit card PIN"
+            "To transfer money into a bank account",
+            "To buy a stamp at the post office",
+            "To order a cake in a café"
           ],
           "answer": 0,
-          "explanation": "🔵 der Kontoauszug = bank statement."
+          "explanation": "Verbatim Goethe A1 PDF: \"Das Geld überweisen wir am ersten März auf Ihr Konto.\""
         },
         {
           "id": "L63-Q3",
           "type": "fill_blank",
           "tag": "Worksheet L63",
-          "prompt": "Pay cashless (\"bargeldlos zahlen\"):",
-          "sentence": "Mit einer ___ kann man bargeldlos zahlen.",
+          "prompt": "Pay without cash (\"Can I pay by ___?\"):",
+          "sentence": "Kann ich auch mit ___ zahlen?",
           "hint": "",
           "answers": [
-            "Kreditkarte",
-            "EC-Karte",
-            "Karte"
+            "Karte",
+            "Kreditkarte"
           ],
           "ignoreCase": false,
-          "explanation": "🔴 die Kreditkarte (die Kreditkarten)."
+          "explanation": "Verbatim Goethe A1 PDF: \"Kann ich auch mit Karte bezahlen?\""
         },
         {
           "id": "L63-Q4",
           "type": "mcq",
           "tag": "Worksheet L63",
-          "prompt": "What two things can you open (\"eröffnen\") at a bank?",
+          "prompt": "How can you move money to another bank account (Goethe A1 PDF)?",
           "audio": "",
           "audioText": "",
           "options": [
-            "ein Girokonto oder ein Sparkonto",
-            "einen Briefkasten oder ein Paket",
-            "eine Speisekarte oder ein Gleis"
+            "Geld auf ein Konto überweisen",
+            "Geld in den Brief legen",
+            "eine Speisekarte kaufen"
           ],
           "answer": 0,
-          "explanation": "🟢 das Girokonto (checking account) / 🟢 das Sparkonto (savings account)."
+          "explanation": "Verbatim Goethe A1 PDF: \"Das Geld überweisen wir am ersten März auf Ihr Konto.\""
         },
         {
           "id": "L63-Q5",
           "type": "dictation",
           "tag": "Audio Spelling",
-          "prompt": "Listen and type \"cash\" (1 noun, Capital B!):",
+          "prompt": "Listen and type the noun \"account\" (1 noun, Capital K!):",
           "audio": "",
-          "audioText": "Bargeld",
-          "hint": "🟢 das Bargeld",
+          "audioText": "Konto",
+          "hint": "🟢 das Konto",
           "answers": [
-            "Bargeld"
+            "Konto"
           ],
           "ignoreCase": false,
           "ignorePunctuation": true,
-          "explanation": "bar (in cash) vs mit Karte."
+          "explanation": "🟢 das Konto = bank account (Goethe A1 Wortliste)."
         },
         {
           "id": "L63-Q6",
           "type": "dictation",
           "tag": "Guide Example (Relocation)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Polite opening line at Sparkasse / Deutsche Bank / Commerzbank!\"):",
+          "prompt": "Listen & type (\"I would like an account at the bank.\"):",
           "audio": "",
-          "audioText": "Ich möchte gern ein Girokonto eröffnen.",
+          "audioText": "Ich möchte gern ein Konto bei der Bank haben.",
           "hint": "",
           "answers": [
-            "Ich möchte gern ein Girokonto eröffnen.",
-            "Ich möchte gern ein Girokonto eröffnen"
+            "Ich möchte gern ein Konto bei der Bank haben.",
+            "Ich möchte gern ein Konto bei der Bank haben"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 63 Guide: \"Ich möchte gern ein Girokonto eröffnen.\" = Polite opening line at Sparkasse / Deutsche Bank / Commerzbank!"
+          "explanation": "From Lesson 63 Guide: \"Ich möchte gern ein Konto bei der Bank haben.\""
         },
         {
           "id": "L63-Q7",
           "type": "dictation",
           "tag": "Guide Example (L63 Worksheet)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Covers all 4 Worksheet L63 matches cleanly!\"):",
+          "prompt": "Listen & type (\"Official Goethe A1 PDF transfer sentence!\"):",
           "audio": "",
-          "audioText": "Mit einer Kreditkarte kann man bargeldlos zahlen, und auf dem Kontoauszug sieht man die Kontonummer.",
+          "audioText": "Das Geld überweisen wir am ersten März auf Ihr Konto.",
           "hint": "",
           "answers": [
-            "Mit einer Kreditkarte kann man bargeldlos zahlen, und auf dem Kontoauszug sieht man die Kontonummer.",
-            "Mit einer Kreditkarte kann man bargeldlos zahlen, und auf dem Kontoauszug sieht man die Kontonummer"
+            "Das Geld überweisen wir am ersten März auf Ihr Konto.",
+            "Das Geld überweisen wir am ersten März auf Ihr Konto"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 63 Guide: \"Mit einer Kreditkarte kann man bargeldlos zahlen, und auf dem Kontoauszug sieht man die Kontonummer.\" = Covers all 4 Worksheet L63 matches cleanly!"
+          "explanation": "Verbatim Goethe A1 PDF: \"Das Geld überweisen wir am ersten März auf Ihr Konto.\""
         },
         {
           "id": "L63-Q8",
           "type": "fill_blank",
-          "tag": "Video L63 Withdraw Verb",
-          "prompt": "At an ATM (\"der Geldautomat\"), what verb means \"to withdraw cash\"?",
-          "sentence": "Ich muss noch 50 Euro ___.",
-          "hint": "separable ab-...",
+          "tag": "Goethe A1 Payment",
+          "prompt": "Pay at the register (\"Where must I ___?\"):",
+          "sentence": "Wo muss ich ___?",
+          "hint": "bezahlen / zahlen",
           "answers": [
-            "abheben"
+            "bezahlen",
+            "zahlen"
           ],
           "ignoreCase": true,
-          "explanation": "abheben = withdraw cash; einzahlen = deposit; überweisen = transfer."
+          "explanation": "Verbatim Goethe A1 PDF: \"Wo muss ich bezahlen?\""
         },
         {
           "id": "L63-Q9",
           "type": "fill_blank",
-          "tag": "Video L63 Deposit Sentence",
-          "prompt": "Complete the bank counter sentence (\"deposit 100 € into my account\"):",
-          "sentence": "Ich möchte 100 Euro auf mein Konto ___.",
-          "hint": "ein- + zahlen",
+          "tag": "Goethe A1 Bank Transfer",
+          "prompt": "Complete the bank transfer sentence (\"transfer the money\"):",
+          "sentence": "Sie können das Geld auch ___.",
+          "hint": "über- + weisen",
           "answers": [
-            "einzahlen"
+            "überweisen"
           ],
           "ignoreCase": true,
-          "explanation": "auf ein Konto einzahlen = to deposit into an account."
+          "explanation": "Verbatim Goethe A1 PDF: \"Sie können das Geld auch überweisen.\""
         },
         {
           "id": "L63-Q10",
           "type": "dictation",
           "tag": "Video L63 Cash Note",
-          "prompt": "Listen & type \"I have to withdraw some money today\" from Video L63:",
+          "prompt": "Listen & type (\"Do I have to pay cash or does card also work?\"):",
           "audio": "",
-          "audioText": "Ich muss heute etwas Geld abheben.",
+          "audioText": "Muss ich bar zahlen oder geht es auch mit Karte?",
           "hint": "Capitalize Geld",
           "answers": [
-            "Ich muss heute etwas Geld abheben.",
-            "Ich muss heute etwas Geld abheben"
+            "Muss ich bar zahlen oder geht es auch mit Karte?",
+            "Muss ich bar zahlen oder geht es auch mit Karte"
           ],
           "ignoreCase": false,
           "ignorePunctuation": true,
-          "explanation": "Modal muss + infinitive abheben at the end."
+          "explanation": "Verbatim Goethe A1 PDF: \"Muss ich bar zahlen oder geht es auch mit Karte?\""
         }
       ]
     },
@@ -11728,23 +11671,23 @@
       "lessonNum": 64,
       "moduleNum": 9,
       "exam_tag": "Looking for an Apartment (Goethe Lesen)",
-      "intro": "Decode real German housing ads (3ZKB, OG, Blk., NK, Kaution) — huge for BOTH Goethe Lesen & your Germany move!",
+      "intro": "Decode real German apartment vocabulary (Wohnung, Zimmer, Küche, Bad, Balkon, Stock, Miete, Vermieter) for Goethe Lesen & your Germany move!",
       "ai_prompt": "/test-me quick L64",
       "exercises": [
         {
           "id": "L64-Q1",
           "type": "mcq",
-          "tag": "Ad Abbreviation Check",
-          "prompt": "In an apartment ad, what does \"3ZKB, 2. OG, NK\" mean?",
+          "tag": "Goethe Lesen Ad Check",
+          "prompt": "In a rental ad: \"Wohnung, 3 Zimmer, Küche, Bad, Balkon, 2. Stock, Miete 600 Euro\". How many rooms does the apartment have?",
           "audio": "",
           "audioText": "",
           "options": [
-            "3 Zimmer/Küche/Bad, 2nd Upper Floor, Nebenkosten (utilities)",
-            "3 Bedrooms only, Ground Floor, No Kitchen",
-            "3 Gardens, Garage, Included Parking"
+            "3 Zimmer (plus Küche, Bad, Balkon)",
+            "2 Zimmer",
+            "nur ein Bad"
           ],
           "answer": 0,
-          "explanation": "ZKB = Zimmer, Küche, Bad; OG = Obergeschoss; NK = Nebenkosten!"
+          "explanation": "Die Wohnung hat drei Zimmer, eine Küche, ein Bad und einen Balkon im 2. Stock!"
         },
         {
           "id": "L64-Q2",
@@ -11764,14 +11707,14 @@
           "id": "L64-Q3",
           "type": "lesen",
           "tag": "Worksheet L64 Ad Trap",
-          "passage": "Anzeige: \"Hamburg/Altona, 3ZKB, 85m², Miete: Euro 800,- mit NK, frei ab Okt.\"",
-          "prompt": "Richtig oder Falsch: Die Miete kostet 800 Euro OHNE Nebenkosten (Kaltmiete).",
+          "passage": "Anzeige: \"Wohnung in Hamburg, 3 Zimmer, 85 Quadratmeter, Balkon, Miete: 600 Euro, frei ab Mai.\"",
+          "prompt": "Richtig oder Falsch: Die Wohnung hat drei Zimmer und einen Balkon.",
           "options": [
             "Richtig",
             "Falsch"
           ],
-          "answer": 1,
-          "explanation": "Says \"800,- MIT NK\" -> utilities ARE included (Warmmiete)!"
+          "answer": 0,
+          "explanation": "Die Anzeige sagt genau: \"3 Zimmer ... Balkon\"! -> Richtig!"
         },
         {
           "id": "L64-Q4",
@@ -11808,15 +11751,15 @@
         {
           "id": "L64-Q6",
           "type": "fill_blank",
-          "tag": "Rent Breakdown: KM + NK = WM",
-          "prompt": "What does \"Warmmiete\" (WM) include in German apartment ads? Base rent (Kaltmiete) + utilities = ___",
-          "sentence": "Kaltmiete + Nebenkosten = ___",
-          "hint": "",
+          "tag": "Goethe A1 Floor Expression",
+          "prompt": "Say \"Our apartment is on the second floor\" (\"im zweiten ___\")",
+          "sentence": "Unsere Wohnung liegt im zweiten ___.",
+          "hint": "🔵 der Stock",
           "answers": [
-            "Warmmiete"
+            "Stock"
           ],
           "ignoreCase": false,
-          "explanation": "Kaltmiete (base) + Nebenkosten (utilities) = Warmmiete (total monthly rent)!"
+          "explanation": "Verbatim Goethe A1 PDF: \"Unsere Wohnung liegt im zweiten Stock.\""
         },
         {
           "id": "L64-Q7",
@@ -11837,32 +11780,33 @@
           "id": "L64-Q8",
           "type": "dictation",
           "tag": "Guide Example (Lesen Trap)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"inklusive / mit NK = Warmmiete!\"):",
+          "prompt": "Listen & type (\"The rent for this apartment is 600 euros.\"):",
           "audio": "",
-          "audioText": "Die Miete beträgt 800 Euro inklusive Nebenkosten.",
+          "audioText": "Die Miete für diese Wohnung ist 600 Euro.",
           "hint": "",
           "answers": [
-            "Die Miete beträgt 800 Euro inklusive Nebenkosten.",
-            "Die Miete beträgt 800 Euro inklusive Nebenkosten"
+            "Die Miete für diese Wohnung ist 600 Euro.",
+            "Die Miete für diese Wohnung ist 600 Euro",
+            "Die Miete für diese Wohnung ist sechshundert Euro."
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 64 Guide: \"Die Miete beträgt 800 Euro inklusive Nebenkosten.\" = inklusive / mit NK = Warmmiete!"
+          "explanation": "Verbatim Goethe A1 PDF: \"Die Miete für diese Wohnung ist 600 Euro.\""
         },
         {
           "id": "L64-Q9",
           "type": "mcq",
-          "tag": "Video L64 Abbreviations",
-          "prompt": "In a German WG/apartment listing: \"3ZKB, AB, 2. OG, 800,- mit NK\". What does \"NK\" mean?",
+          "tag": "Goethe A1 Vermieter",
+          "prompt": "What does \"vermietet\" mean in an apartment ad (\"Die Wohnung ist schon vermietet\")?",
           "audio": "",
           "audioText": "",
           "options": [
-            "Nicht kaufen",
-            "Nebenkosten (utilities & building charges)",
-            "Neuer Keller",
-            "Nur Küche"
+            "Die Wohnung ist frei.",
+            "Die Wohnung ist nicht mehr frei (already rented).",
+            "Die Wohnung hat keinen Balkon.",
+            "Die Wohnung ist teuer."
           ],
           "answer": 1,
-          "explanation": "NK = Nebenkosten (heating/water/building charges). KM + NK = Warmmiete!"
+          "explanation": "vermietet = already rented out (cannot rent it now!)."
         },
         {
           "id": "L64-Q10",
@@ -11883,21 +11827,21 @@
       "lessonNum": 65,
       "moduleNum": 9,
       "exam_tag": "Buying a Train Ticket (DB & Goethe Hören)",
-      "intro": "Master Gleis (Bahnsteig), umsteigen, Abfahrt, Ankunft, and Sparangebot — the #1 Goethe Hören Teil 1 & 3 setting!",
+      "intro": "Master Gleis (Bahnsteig), Anschluss, Abfahrt, Ankunft, and Fahrkarte — the #1 Goethe Hören Teil 1 & 3 setting!",
       "ai_prompt": "/test-me quick L65",
       "exercises": [
         {
           "id": "L65-Q1",
           "type": "lesen",
-          "tag": "Worksheet L65 Timetable",
-          "passage": "Verbindung: Abfahrt Berlin 10:39 Uhr (Gleis 2) -> Ankunft Hamburg Hbf 12:21 Uhr (Gleis 5). Umstiege: 0. Sparangebot: 49,90 Euro.",
-          "prompt": "Muss man auf dieser Fahrt umsteigen?",
+          "tag": "Goethe A1 Timetable",
+          "passage": "Verbindung: Abfahrt Berlin 10:39 Uhr (Gleis 2) -> Ankunft Hamburg 12:21 Uhr (Gleis 5). In Hannover haben Sie Anschluss.",
+          "prompt": "Wo haben die Reisenden Anschluss nach Hamburg?",
           "options": [
-            "Nein (direkt / 0 Umstiege)",
-            "Ja, zweimal"
+            "In Hannover",
+            "Auf Gleis 12"
           ],
           "answer": 0,
-          "explanation": "Umstiege: 0 -> \"Nein\", direct train!"
+          "explanation": "\"In Hannover haben Sie Anschluss.\" -> Hannover!"
         },
         {
           "id": "L65-Q2",
@@ -11946,16 +11890,16 @@
           "id": "L65-Q5",
           "type": "mcq",
           "tag": "Ticket Cost",
-          "prompt": "According to Worksheet L65, what does the \"Sparangebot\" (saver fare) cost?",
+          "prompt": "According to the timetable, what is the \"Abfahrt\" (departure time)?",
           "audio": "",
           "audioText": "",
           "options": [
-            "49,90 Euro",
-            "10,39 Euro",
-            "12,21 Euro"
+            "10:39 Uhr",
+            "12:21 Uhr",
+            "Gleis 5"
           ],
           "answer": 0,
-          "explanation": "Don’t confuse prices with train times! 49,90 €."
+          "explanation": "Don’t confuse Abfahrt (departure = 10:39) with Ankunft (arrival = 12:21)!"
         },
         {
           "id": "L65-Q6",
@@ -11976,16 +11920,16 @@
           "id": "L65-Q7",
           "type": "dictation",
           "tag": "Guide Example (Ticket Counter)",
-          "prompt": "Listen & type the complete German sentence taught in this lesson (\"Essential ticket counter question!\"):",
+          "prompt": "Listen & type (\"Essential ticket counter question!\")",
           "audio": "",
-          "audioText": "Einmal Berlin Hauptbahnhof, hin und zurück, bitte! Muss ich umsteigen?",
+          "audioText": "Einmal nach Berlin, hin und zurück, bitte!",
           "hint": "",
           "answers": [
-            "Einmal Berlin Hauptbahnhof, hin und zurück, bitte! Muss ich umsteigen?",
-            "Einmal Berlin Hauptbahnhof, hin und zurück, bitte! Muss ich umsteigen"
+            "Einmal nach Berlin, hin und zurück, bitte!",
+            "Einmal nach Berlin, hin und zurück, bitte"
           ],
           "ignoreCase": false,
-          "explanation": "From Lesson 65 Guide: \"Einmal Berlin Hauptbahnhof, hin und zurück, bitte! Muss ich umsteigen?\" = Essential ticket counter question!"
+          "explanation": "From Lesson 65 Guide: \"Einmal nach Berlin, hin und zurück, bitte!\""
         },
         {
           "id": "L65-Q8",
@@ -12006,15 +11950,15 @@
         {
           "id": "L65-Q9",
           "type": "fill_blank",
-          "tag": "Transfer Verb",
-          "prompt": "Complete the DB question (\"Do we have to change trains?\"): ",
-          "sentence": "Müssen wir in Hannover ___?",
-          "hint": "separable verb: um + steigen",
+          "tag": "Train Connection",
+          "prompt": "Complete the Goethe A1 PDF connection line (\"you have a connection to Saarbrücken\"):",
+          "sentence": "In Mannheim haben Sie ___ nach Saarbrücken.",
+          "hint": "🔵 der An + schluss",
           "answers": [
-            "umsteigen"
+            "Anschluss"
           ],
           "ignoreCase": true,
-          "explanation": "umsteigen = to transfer / change trains."
+          "explanation": "Verbatim Goethe A1 PDF: \"In Mannheim haben Sie Anschluss nach Saarbrücken.\""
         },
         {
           "id": "L65-Q10",
@@ -12060,14 +12004,14 @@
           "id": "L66-Q2",
           "type": "lesen",
           "tag": "Goethe Lesen Teil 3 (Notice)",
-          "passage": "Schild am Bahnhof: \"Schließfächer im Untergeschoss. Pro Tag 4 Euro. Bitte Kleingeld einwerfen!\"",
-          "prompt": "Richtig oder Falsch: Sie können die Schließfächer kostenlos benutzen.",
+          "passage": "Schild am Bahnhof: \"Geöffnet Montag bis Freitag 8–18 Uhr. Samstag und Sonntag geschlossen!\"",
+          "prompt": "Richtig oder Falsch: Am Sonntag ist das Geschäft geöffnet.",
           "options": [
             "Richtig",
             "Falsch"
           ],
           "answer": 1,
-          "explanation": "\"Pro Tag 4 Euro\" -> NOT free (kostenlos)!"
+          "explanation": "\"Sonntag geschlossen\" -> NOT open (geöffnet)!"
         },
         {
           "id": "L66-Q3",
@@ -12207,5 +12151,5 @@
       ]
     }
   },
-  "totalExercises": 342
+  "totalExercises": 799
 }
