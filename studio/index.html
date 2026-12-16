@@ -1796,6 +1796,51 @@
     .diag-audio-de { font-size: 0.85rem; font-weight: 700; color: #0f172a; display: block; }
     .diag-audio-en { font-size: 0.79rem; font-weight: 600; color: #334155; display: block; margin-top: 2px; line-height: 1.3; }
     .diag-audio-say { font-size: 0.73rem; font-weight: 600; color: #047857; display: block; margin-top: 2px; }
+    .word-deck-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 10px;
+      margin: 14px 0 16px;
+    }
+    .word-deck-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      box-shadow: var(--shadow-sm);
+    }
+    .word-deck-pair {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .word-deck-item {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 7px 9px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .word-deck-item-txt { min-width: 0; flex: 1; }
+    .word-deck-de { font-size: 0.9rem; font-weight: 800; color: #0f172a; line-height: 1.3; }
+    .word-deck-en { font-size: 0.8rem; font-weight: 600; color: var(--text-secondary); margin-top: 1px; }
+    .word-deck-say { font-size: 0.73rem; font-weight: 600; color: #047857; margin-top: 2px; }
+    .word-deck-ex {
+      border-top: 1px dashed var(--border);
+      padding-top: 7px;
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
     .save-star-btn, .save-star-icon {
       display: inline-flex;
       align-items: center;
@@ -5724,8 +5769,8 @@
         if (sec.table?.headers && sec.table?.rows) {
           const speakCols = sec.table.headers.map(h => {
             const hl = String(h || '').toLowerCase();
-            return /(german|chunk|example word|example sentence|must-know|spoken german|real german|separable verb|^verb$|^letter)/i.test(hl) &&
-              !/(english meaning|reliability|when|register|note|literal|pattern|what you negate)/i.test(hl);
+            return /(german|chunk|word|pair|adjective|opposite|antonym|noun|verb|phrase|sentence|question|answer|singular|plural|formal|casual|informal|infinitive|partizip|nominative|accusative|dative|present|past|perfekt|example|expression|form|symptom|advice|department|aisle|sign|field|option|greeting|farewell|letter|article|pronoun|case)/i.test(hl) &&
+              !/(english|meaning|translation|reliability|when|register|note|literal|pattern|what you negate|explanation|why|rule|usage|category|tense|person)/i.test(hl);
           });
           const meanIdx = sec.table.headers.findIndex(h => /(english|meaning)/i.test(h));
           sec.table.rows.forEach(row => {
@@ -5747,6 +5792,14 @@
             });
           });
         }
+        (sec.wordCards || []).forEach(wc => {
+          const itemsArr = Array.isArray(wc.items) ? wc.items : [{ de: wc.de, en: wc.en }];
+          itemsArr.forEach(wItem => {
+            if (!wItem?.de || !wItem?.en) return;
+            const k = String(wItem.de).replace(/[🔵🔴🟢🟡]/g, '').replace(/\([^)]*\)/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
+            if (k && !map.has(k)) map.set(k, String(wItem.en).trim());
+          });
+        });
       });
       return map;
     }
@@ -5774,7 +5827,18 @@
         }
       }
 
-      // Check SVG subtitle directly underneath or inline (= / parentheses)
+      if (rawLine?.includes('=')) {
+        const eq = rawLine.split('=').slice(1).join('=').trim();
+        if (eq) return eq;
+      }
+      const par = (rawLine?.match(/\(([^)]+)\)/) || [])[1] || '';
+      if (par && !/^\d/.test(par) && !/^(der|die|das)\s+/i.test(par)) {
+        const parSplits = par.split(/\s+\/\s+/);
+        if (parSplits.length === partsLen && parSplits[partIdx]) return parSplits[partIdx].trim();
+        return par;
+      }
+
+      // Check SVG subtitle directly underneath (font-weight 400/500 captions)
       const tn = svgNodes?.[nodeIdx];
       if (tn) {
         const tx = parseFloat(tn.getAttribute('x') || '0');
@@ -5784,7 +5848,7 @@
           const ox = parseFloat(o.getAttribute('x') || '0');
           const oy = parseFloat(o.getAttribute('y') || '0');
           const ofw = o.getAttribute('font-weight') || '';
-          return Math.abs(ox - tx) <= 12 && oy > ty && (oy - ty) <= 22 && ofw !== '800';
+          return Math.abs(ox - tx) <= 12 && oy > ty && (oy - ty) <= 22 && ofw !== '600' && ofw !== '700' && ofw !== '800';
         });
         if (nextNode) {
           const rawSub = (nextNode.textContent || '').split('·')[0].trim();
@@ -5793,13 +5857,6 @@
           if (candidate && candidate.toLowerCase() !== ks) return candidate;
         }
       }
-
-      if (rawLine?.includes('=')) {
-        const eq = rawLine.split('=').slice(1).join('=').trim();
-        if (eq) return eq;
-      }
-      const par = (rawLine?.match(/\(([^)]+)\)/) || [])[1] || '';
-      if (par && !/^\d/.test(par) && !/^(der|die|das)\s+/i.test(par)) return par;
       return '';
     }
 
@@ -5813,8 +5870,8 @@
         if (/^(der|die|das)\s+[A-ZÄÖÜ]/i.test(cand) && !cand.includes('NOT')) parenParts.push(cand);
         return '';
       });
-      // Preserve single-letter / splits ("X / Y / Z"), avoid splitting English glosses like "change/transfer"
-      const rawSplits = [...cleanedMain.split(/\s+\/\s+|·|(?<![a-zäöüß])\/(?![a-zäöüß])/), ...parenParts];
+      // Split <-> and ↔ BEFORE -> truncation so pairs like "lang <-> kurz" yield BOTH words!
+      const rawSplits = [...cleanedMain.split(/\s*(?:<->|↔|·)\s*|\s+\/\s+|(?<![a-zäöüß])\/(?![a-zäöüß])/), ...parenParts];
       const out = [];
       const seen = new Set();
       rawSplits.forEach(part => {
@@ -5961,8 +6018,8 @@
           svgNodes.forEach((tn, ni) => {
             const fw = tn.getAttribute('font-weight') || '';
             const fill = (tn.getAttribute('fill') || '').toLowerCase();
-            if (fill === '#ffffff' || fill === '#f8fafc' || fill === '#6b7280') return;
-            if (fw !== '700' && fw !== '800') return;
+            if (fill === '#ffffff' || fill === '#f8fafc' || fill === '#6b7280' || fill === '#475569' || fill === '#64748b') return;
+            if (fw !== '600' && fw !== '700' && fw !== '800') return;
             const fsVal = parseFloat(tn.getAttribute('font-size') || '12');
             if (fsVal >= 13.5 && fill === '#111827' && tn.textContent.includes('(') && !tn.textContent.includes('=') && tn.textContent.length > 48) return;
             const rawLine = (tn.textContent || '').trim();
@@ -5987,7 +6044,7 @@
             det.appendChild(sum);
             const aGrid = document.createElement('div');
             aGrid.className = 'diag-audio-grid';
-            items.slice(0, 18).forEach(entry => {
+            items.slice(0, 60).forEach(entry => {
               const phrase = entry.de;
               const meaning = entry.en;
               const card = document.createElement('div');
@@ -6034,8 +6091,8 @@
             tbl.className = 'guide-table';
             const speakCols = sec.table.headers.map(h => {
               const hl = String(h || '').toLowerCase();
-              return /(german|chunk|example word|example sentence|must-know|spoken german|real german|separable verb|^verb$|^letter)/i.test(hl) &&
-                !/(english meaning|reliability|when|register|note|literal|pattern|what you negate)/i.test(hl);
+              return /(german|chunk|word|pair|adjective|opposite|antonym|noun|verb|phrase|sentence|question|answer|singular|plural|formal|casual|informal|infinitive|partizip|nominative|accusative|dative|present|past|perfekt|example|expression|form|symptom|advice|department|aisle|sign|field|option|greeting|farewell|letter|article|pronoun|case)/i.test(hl) &&
+                !/(english|meaning|translation|reliability|when|register|note|literal|pattern|what you negate|explanation|why|rule|usage|category|tense|person)/i.test(hl);
             });
             const thead = document.createElement('thead');
             const hTr = document.createElement('tr');
@@ -6098,6 +6155,103 @@
             tbl.appendChild(tbody);
             wrap.appendChild(tbl);
             sCard.appendChild(wrap);
+          }
+
+          if (sec.wordCards?.length) {
+            const wGrid = document.createElement('div');
+            wGrid.className = 'word-deck-grid';
+            sec.wordCards.forEach(wc => {
+              const card = document.createElement('div');
+              card.className = 'word-deck-card';
+              if (wc.tag) {
+                const badge = document.createElement('div');
+                badge.style.cssText = 'display:flex;justify-content:space-between;align-items:center;gap:6px;';
+                badge.innerHTML = `<span class="pq-badge">${escHtml(wc.tag)}</span>`;
+                card.appendChild(badge);
+              }
+              const itemsArr = Array.isArray(wc.items) ? wc.items : [{ de: wc.de, en: wc.en, plural: wc.plural }];
+              const pairBox = document.createElement('div');
+              pairBox.className = 'word-deck-pair';
+              itemsArr.forEach(wItem => {
+                if (!wItem?.de) return;
+                const cleanSpeech = String(wItem.de).replace(/[🔵🔴🟢🟡]/g, '').replace(/\([^)]*\)/g, '').replace(/\s+/g, ' ').trim();
+                const sayTxt = germanSayIt(cleanSpeech.replace(/\s+\/\s+/g, ' · '));
+                const subParts = cleanSpeech.split(/\s+\/\s+/).filter(Boolean);
+                const wRow = document.createElement('div');
+                wRow.className = 'word-deck-item';
+                const leftDiv = document.createElement('div');
+                leftDiv.className = 'word-deck-item-txt';
+                leftDiv.innerHTML = `
+                  <div class="word-deck-de">${formatRichText(wItem.de)}</div>
+                  ${wItem.en ? `<div class="word-deck-en">${escHtml(wItem.en)}</div>` : ''}
+                  <div class="word-deck-say">🗣️ Say: ${escHtml(sayTxt)}</div>
+                `;
+                const actDiv = document.createElement('div');
+                actDiv.style.cssText = 'display:flex;align-items:center;gap:4px;flex-wrap:wrap;justify-content:flex-end;max-width:52%;flex-shrink:0;';
+                if (subParts.length > 1) {
+                  subParts.forEach(sp => {
+                    const hBtn = document.createElement('button');
+                    hBtn.type = 'button';
+                    hBtn.className = 'mini-hear-btn';
+                    hBtn.setAttribute('aria-label', `Hear ${sp}`);
+                    hBtn.textContent = `🔊 ${sp}`;
+                    hBtn.onclick = () => speakPhraseChip(sp, hBtn);
+                    actDiv.appendChild(hBtn);
+                  });
+                } else {
+                  const hBtn = document.createElement('button');
+                  hBtn.type = 'button';
+                  hBtn.className = 'mini-hear-btn';
+                  hBtn.setAttribute('aria-label', `Hear ${cleanSpeech}`);
+                  hBtn.textContent = '🔊 Hear';
+                  hBtn.onclick = () => speakPhraseChip(cleanSpeech, hBtn);
+                  actDiv.appendChild(hBtn);
+                }
+                actDiv.appendChild(createSaveButton({
+                  de: subParts[0] || cleanSpeech,
+                  say: germanSayIt(subParts[0] || cleanSpeech),
+                  en: String(wItem.en || '').trim(),
+                  source: `L${String(lessonNum).padStart(2, '0')} Vocab`,
+                  modNum,
+                  lessonNum
+                }, 'icon'));
+                wRow.appendChild(leftDiv);
+                wRow.appendChild(actDiv);
+                pairBox.appendChild(wRow);
+              });
+              card.appendChild(pairBox);
+              if (wc.example_de) {
+                const cleanEx = String(wc.example_de).replace(/[🔵🔴🟢🟡]/g, '').replace(/\s+/g, ' ').trim();
+                const exSay = germanSayIt(cleanEx);
+                const exBar = document.createElement('div');
+                exBar.className = 'word-deck-ex';
+                const exTxt = document.createElement('div');
+                exTxt.style.cssText = 'flex:1;min-width:0;';
+                exTxt.innerHTML = `<div style="font-weight:700;color:#0f172a;line-height:1.35;">${formatRichText(wc.example_de)}</div>${wc.example_en ? `<div style="margin-top:2px;line-height:1.3;">${escHtml(wc.example_en)}</div>` : ''}<div class="word-deck-say">🗣️ Say: ${escHtml(exSay)}</div>`;
+                const exBtns = document.createElement('div');
+                exBtns.style.cssText = 'display:flex;align-items:center;gap:4px;flex-shrink:0;';
+                const exHear = document.createElement('button');
+                exHear.type = 'button';
+                exHear.className = 'mini-hear-btn';
+                exHear.textContent = '🔊';
+                exHear.title = 'Hear complete sentence';
+                exHear.onclick = () => speakPhraseChip(cleanEx, exHear);
+                exBtns.appendChild(exHear);
+                exBtns.appendChild(createSaveButton({
+                  de: cleanEx,
+                  say: exSay,
+                  en: String(wc.example_en || '').trim(),
+                  source: `L${String(lessonNum).padStart(2, '0')} Example`,
+                  modNum,
+                  lessonNum
+                }, 'icon'));
+                exBar.appendChild(exTxt);
+                exBar.appendChild(exBtns);
+                card.appendChild(exBar);
+              }
+              wGrid.appendChild(card);
+            });
+            sCard.appendChild(wGrid);
           }
 
           if (sec.memoryTrick) {
