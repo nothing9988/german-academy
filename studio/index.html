@@ -5866,8 +5866,8 @@
 
       // 1. Hero Card (Title + Big Idea + Resources + Illustrated Visual Banner)
       const resButtons = [];
-      const shadVid = lesson.shadowing_video || mod.shadowing_video;
-      const extVid = lesson.shadowing_video ? (lesson.extra_video || null) : mod.extra_video;
+      const shadVid = lesson.shadowing_video || null;
+      const extVid = lesson.extra_video || null;
       if (lesson.url) {
         resButtons.push(`<button type="button" class="res-link-btn yt" onclick="openInChrome('${escHtml(lesson.url)}')">▶ Watch Lesson Video (L${String(lessonNum).padStart(2, '0')})</button>`);
       }
@@ -5875,12 +5875,10 @@
         resButtons.push(`<button type="button" class="res-link-btn" onclick="openInChrome('${escHtml(lesson.worksheet_url)}')">📄 Lesson Worksheet (PDF)</button>`);
       }
       if (shadVid?.url) {
-        const prefix = lesson.shadowing_video ? '🎧 Topic Shadowing: ' : `🎧 Module ${modNum} Pack: `;
-        resButtons.push(`<button type="button" class="res-link-btn" onclick="openInChrome('${escHtml(shadVid.url)}')">${prefix}${escHtml(shadVid.title || 'Shadowing Video')}</button>`);
+        resButtons.push(`<button type="button" class="res-link-btn" onclick="openInChrome('${escHtml(shadVid.url)}')">🎧 Topic Shadowing: ${escHtml(shadVid.title || 'Shadowing Video')}</button>`);
       }
       if (extVid?.url) {
-        const prefix = lesson.extra_video ? '🎬 Extra Practice: ' : `🎬 Module ${modNum} Extra: `;
-        resButtons.push(`<button type="button" class="res-link-btn" onclick="openInChrome('${escHtml(extVid.url)}')">${prefix}${escHtml(extVid.title || 'Extra Native Audio')}</button>`);
+        resButtons.push(`<button type="button" class="res-link-btn" onclick="openInChrome('${escHtml(extVid.url)}')">🎬 Extra Practice: ${escHtml(extVid.title || 'Extra Native Audio')}</button>`);
       }
 
       const hero = document.createElement('div');
